@@ -1,0 +1,332 @@
+{
+ "lx20261215002": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215001",
+  "entity_name": "KICKS CREW",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Created from crawl https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/"
+ },
+ "lx20261215004": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215003",
+  "entity_name": "Pacific Century Group",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Created from crawl https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/"
+ },
+ "lx20261215006": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215005",
+  "entity_name": "Dynasty Equity",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Created from crawl https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/"
+ },
+ "lx20261215008": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215007",
+  "entity_name": "K. Don Cornwell",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Created from crawl https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/"
+ },
+ "lx20261215010": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215001",
+  "entity_name": "KICKS CREW",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Added round Series Pre-B from crawl"
+ },
+ "lx20261215012": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215001",
+  "entity_name": "KICKS CREW",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "summary": "Added round Series A from crawl"
+ },
+ "lx20261215019": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215018",
+  "entity_name": "Everful",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Created from crawl https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "lx20261215021": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215020",
+  "entity_name": "January Capital",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Created from crawl https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "lx20261215023": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215022",
+  "entity_name": "Square Peg",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Created from crawl https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "lx20261215025": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215024",
+  "entity_name": "Sisi Song",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Created from crawl https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "lx20261215027": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215026",
+  "entity_name": "Kevin Han",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Created from crawl https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "lx20261215029": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215018",
+  "entity_name": "Everful",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "summary": "Added round Series A from crawl"
+ },
+ "lx20261215035": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "c360",
+  "entity_name": "Soolok Properties, Inc.",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Updated country from crawl"
+ },
+ "lx20261215037": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215036",
+  "entity_name": "Pili AdheSeal Inc",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215039": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215038",
+  "entity_name": "Saltric Power",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215041": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215040",
+  "entity_name": "DOST-PCIEERD",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215043": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215042",
+  "entity_name": "Kier Leopando",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215045": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215044",
+  "entity_name": "Mark Kennedy Bantugon",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215047": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "person",
+  "entity_id": "px20261215046",
+  "entity_name": "Patrick De Guzman",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Created from crawl https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "lx20261215049": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "c360",
+  "entity_name": "Soolok Properties, Inc.",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Added round DOST-PCIEERD Startup Grant Fund from crawl"
+ },
+ "lx20261215051": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215036",
+  "entity_name": "Pili AdheSeal Inc",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Added round DOST-PCIEERD Startup Grant Fund from crawl"
+ },
+ "lx20261215053": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215038",
+  "entity_name": "Saltric Power",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Added round DOST-PCIEERD Startup Grant Fund from crawl"
+ },
+ "lx20261215055": {
+  "action": "extract",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "c360",
+  "entity_name": "Soolok Properties, Inc.",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "summary": "Added round Startup QC grant from crawl"
+ },
+ "lx20261215065": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215064",
+  "entity_name": "Hilom Medical Health Services",
+  "source_url": "https://www.startup.ph/startups/hilom-medical-health-services/",
+  "summary": "Created from crawl https://www.startup.ph/startups/hilom-medical-health-services/"
+ },
+ "lx20261215068": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215067",
+  "entity_name": "JAYPEES",
+  "source_url": "https://www.startup.ph/startups/jaypees/",
+  "summary": "Created from crawl https://www.startup.ph/startups/jaypees/"
+ },
+ "lx20261215071": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215070",
+  "entity_name": "InTheArkhe",
+  "source_url": "https://www.startup.ph/startups/inthearkhe/",
+  "summary": "Created from crawl https://www.startup.ph/startups/inthearkhe/"
+ },
+ "lx20261215074": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215073",
+  "entity_name": "New Leaf Home Assist",
+  "source_url": "https://www.startup.ph/startups/new-leaf-home-assist/",
+  "summary": "Created from crawl https://www.startup.ph/startups/new-leaf-home-assist/"
+ },
+ "lx20261215077": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215076",
+  "entity_name": "Proficio",
+  "source_url": "https://www.startup.ph/startups/proficio-2026/",
+  "summary": "Created from crawl https://www.startup.ph/startups/proficio-2026/"
+ },
+ "lx20261215080": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215079",
+  "entity_name": "KorekTax",
+  "source_url": "https://www.startup.ph/startups/korektax/",
+  "summary": "Created from crawl https://www.startup.ph/startups/korektax/"
+ },
+ "lx20261215083": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215082",
+  "entity_name": "Tayotayo Work Philippines",
+  "source_url": "https://www.startup.ph/startups/tayotayo-work-philippines/",
+  "summary": "Created from crawl https://www.startup.ph/startups/tayotayo-work-philippines/"
+ },
+ "lx20261215086": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215085",
+  "entity_name": "FranchiseNegosyo",
+  "source_url": "https://www.startup.ph/startups/franchisenegosyo/",
+  "summary": "Created from crawl https://www.startup.ph/startups/franchisenegosyo/"
+ },
+ "lx20261215089": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215088",
+  "entity_name": "Corecandle",
+  "source_url": "https://www.startup.ph/startups/corecandle/",
+  "summary": "Created from crawl https://www.startup.ph/startups/corecandle/"
+ },
+ "lx20261215092": {
+  "action": "create",
+  "at": "2026-12-15T07:58:59Z",
+  "changes": null,
+  "entity": "company",
+  "entity_id": "cx20261215091",
+  "entity_name": "Learning Hall PH",
+  "source_url": "https://www.startup.ph/startups/learning-hall-ph/",
+  "summary": "Created from crawl https://www.startup.ph/startups/learning-hall-ph/"
+ }
+}

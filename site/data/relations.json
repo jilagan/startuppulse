@@ -1,0 +1,3682 @@
+{
+ "r1": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c11",
+  "type": "investment"
+ },
+ "r10": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r100": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r101": {
+  "from": "c109",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r102": {
+  "from": "c110",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r103": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r104": {
+  "from": "c112",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r105": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r106": {
+  "from": "c116",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r107": {
+  "from": "c117",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r108": {
+  "from": "c118",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r109": {
+  "from": "c145",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r11": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r110": {
+  "from": "c120",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r111": {
+  "from": "c121",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r112": {
+  "from": "c122",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r113": {
+  "from": "c123",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r114": {
+  "from": "c124",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r115": {
+  "from": "c125",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r116": {
+  "from": "c126",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r117": {
+  "from": "c127",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r118": {
+  "from": "c128",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r119": {
+  "from": "c129",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r12": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c22",
+  "type": "investment"
+ },
+ "r120": {
+  "from": "c131",
+  "origin": "old portfolio table",
+  "to": "c39",
+  "type": "investment"
+ },
+ "r121": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c133",
+  "type": "investment"
+ },
+ "r122": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c108",
+  "type": "investment"
+ },
+ "r123": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c31",
+  "type": "investment"
+ },
+ "r124": {
+  "from": "c136",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r125": {
+  "from": "c117",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r126": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c137",
+  "type": "investment"
+ },
+ "r127": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c138",
+  "type": "investment"
+ },
+ "r128": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c139",
+  "type": "investment"
+ },
+ "r129": {
+  "from": "c142",
+  "origin": "old portfolio table",
+  "to": "c60",
+  "type": "investment"
+ },
+ "r13": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c23",
+  "type": "investment"
+ },
+ "r130": {
+  "from": "c144",
+  "origin": "old portfolio table",
+  "to": "c11",
+  "type": "investment"
+ },
+ "r131": {
+  "from": "c145",
+  "origin": "old portfolio table",
+  "to": "c11",
+  "type": "investment"
+ },
+ "r132": {
+  "from": "c146",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r133": {
+  "from": "c147",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r134": {
+  "from": "c148",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r135": {
+  "from": "c149",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r136": {
+  "from": "c150",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r137": {
+  "from": "c241",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r138": {
+  "from": "c152",
+  "origin": "old portfolio table",
+  "to": "c150",
+  "type": "investment"
+ },
+ "r139": {
+  "from": "c153",
+  "origin": "old portfolio table",
+  "to": "c241",
+  "type": "investment"
+ },
+ "r14": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c24",
+  "type": "investment"
+ },
+ "r140": {
+  "from": "c154",
+  "origin": "old portfolio table",
+  "to": "c241",
+  "type": "investment"
+ },
+ "r141": {
+  "from": "c155",
+  "origin": "old portfolio table",
+  "to": "c241",
+  "type": "investment"
+ },
+ "r142": {
+  "from": "c525",
+  "origin": "old portfolio table",
+  "to": "c39",
+  "type": "investment"
+ },
+ "r143": {
+  "from": "c156",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r144": {
+  "from": "c157",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r145": {
+  "from": "c158",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r146": {
+  "from": "c159",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r147": {
+  "from": "c160",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r148": {
+  "from": "c161",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r149": {
+  "from": "c162",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r15": {
+  "date": "2025-10-12",
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c25",
+  "type": "investment"
+ },
+ "r150": {
+  "from": "c100",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r151": {
+  "from": "c163",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r152": {
+  "from": "c199",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r153": {
+  "from": "c165",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r154": {
+  "from": "c166",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r155": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c167",
+  "type": "investment"
+ },
+ "r156": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c168",
+  "type": "investment"
+ },
+ "r157": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c169",
+  "type": "investment"
+ },
+ "r158": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c170",
+  "type": "investment"
+ },
+ "r159": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c171",
+  "type": "investment"
+ },
+ "r16": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c27",
+  "type": "investment"
+ },
+ "r160": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c172",
+  "type": "investment"
+ },
+ "r161": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c173",
+  "type": "investment"
+ },
+ "r162": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c174",
+  "type": "investment"
+ },
+ "r163": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c175",
+  "type": "investment"
+ },
+ "r164": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c176",
+  "type": "investment"
+ },
+ "r165": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c177",
+  "type": "investment"
+ },
+ "r166": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c178",
+  "type": "investment"
+ },
+ "r167": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c179",
+  "type": "investment"
+ },
+ "r168": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c180",
+  "type": "investment"
+ },
+ "r169": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c181",
+  "type": "investment"
+ },
+ "r17": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c28",
+  "type": "investment"
+ },
+ "r170": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c182",
+  "type": "investment"
+ },
+ "r171": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c183",
+  "type": "investment"
+ },
+ "r172": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c184",
+  "type": "investment"
+ },
+ "r173": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c185",
+  "type": "investment"
+ },
+ "r174": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c186",
+  "type": "investment"
+ },
+ "r175": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c187",
+  "type": "investment"
+ },
+ "r176": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c188",
+  "type": "investment"
+ },
+ "r177": {
+  "from": "c108",
+  "origin": "old portfolio table",
+  "to": "c4",
+  "type": "investment"
+ },
+ "r178": {
+  "from": "c11",
+  "origin": "old portfolio table",
+  "to": "c107",
+  "type": "investment"
+ },
+ "r179": {
+  "from": "c191",
+  "origin": "old portfolio table",
+  "to": "c107",
+  "type": "investment"
+ },
+ "r18": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c29",
+  "type": "investment"
+ },
+ "r180": {
+  "from": "c192",
+  "origin": "old portfolio table",
+  "to": "c191",
+  "type": "investment"
+ },
+ "r181": {
+  "from": "c193",
+  "origin": "old portfolio table",
+  "to": "c191",
+  "type": "investment"
+ },
+ "r182": {
+  "from": "c194",
+  "origin": "old portfolio table",
+  "to": "c191",
+  "type": "investment"
+ },
+ "r183": {
+  "from": "c195",
+  "origin": "old portfolio table",
+  "to": "c191",
+  "type": "investment"
+ },
+ "r184": {
+  "from": "c196",
+  "origin": "old portfolio table",
+  "to": "c191",
+  "type": "investment"
+ },
+ "r185": {
+  "from": "c191",
+  "origin": "old portfolio table",
+  "to": "c197",
+  "type": "investment"
+ },
+ "r186": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c136",
+  "type": "investment"
+ },
+ "r187": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c107",
+  "type": "investment"
+ },
+ "r188": {
+  "from": "c75",
+  "origin": "old portfolio table",
+  "to": "c137",
+  "type": "investment"
+ },
+ "r189": {
+  "from": "c100",
+  "origin": "old portfolio table",
+  "to": "c122",
+  "type": "investment"
+ },
+ "r19": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c30",
+  "type": "investment"
+ },
+ "r190": {
+  "from": "c101",
+  "origin": "old portfolio table",
+  "to": "c122",
+  "type": "investment"
+ },
+ "r191": {
+  "from": "c198",
+  "origin": "old portfolio table",
+  "to": "c91",
+  "type": "investment"
+ },
+ "r192": {
+  "from": "c199",
+  "origin": "old portfolio table",
+  "to": "c91",
+  "type": "investment"
+ },
+ "r193": {
+  "from": "c200",
+  "origin": "old portfolio table",
+  "to": "c91",
+  "type": "investment"
+ },
+ "r194": {
+  "from": "c201",
+  "origin": "old portfolio table",
+  "to": "c91",
+  "type": "investment"
+ },
+ "r195": {
+  "from": "c93",
+  "origin": "old portfolio table",
+  "to": "c202",
+  "type": "investment"
+ },
+ "r196": {
+  "from": "c93",
+  "origin": "old portfolio table",
+  "to": "c203",
+  "type": "investment"
+ },
+ "r197": {
+  "from": "c93",
+  "origin": "old portfolio table",
+  "to": "c204",
+  "type": "investment"
+ },
+ "r198": {
+  "from": "c79",
+  "origin": "old portfolio table",
+  "to": "c204",
+  "type": "investment"
+ },
+ "r199": {
+  "from": "c132",
+  "origin": "old portfolio table",
+  "to": "c204",
+  "type": "investment"
+ },
+ "r2": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c12",
+  "type": "investment"
+ },
+ "r20": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c31",
+  "type": "investment"
+ },
+ "r200": {
+  "from": "c206",
+  "origin": "old portfolio table",
+  "to": "c202",
+  "type": "investment"
+ },
+ "r201": {
+  "from": "c207",
+  "origin": "old portfolio table",
+  "to": "c202",
+  "type": "investment"
+ },
+ "r202": {
+  "from": "c208",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r203": {
+  "from": "c160",
+  "origin": "old portfolio table",
+  "to": "c66",
+  "type": "investment"
+ },
+ "r204": {
+  "from": "c747",
+  "origin": "old portfolio table",
+  "to": "c66",
+  "type": "investment"
+ },
+ "r205": {
+  "from": "c144",
+  "origin": "old portfolio table",
+  "to": "c210",
+  "type": "investment"
+ },
+ "r206": {
+  "from": "c211",
+  "origin": "old portfolio table",
+  "to": "c86",
+  "type": "investment"
+ },
+ "r207": {
+  "from": "c212",
+  "origin": "old portfolio table",
+  "to": "c210",
+  "type": "investment"
+ },
+ "r208": {
+  "from": "c213",
+  "origin": "old portfolio table",
+  "to": "c210",
+  "type": "investment"
+ },
+ "r209": {
+  "from": "c215",
+  "origin": "old portfolio table",
+  "to": "c210",
+  "type": "investment"
+ },
+ "r21": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c32",
+  "type": "investment"
+ },
+ "r210": {
+  "from": "c216",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r211": {
+  "from": "c117",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r212": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r213": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r214": {
+  "from": "c220",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r215": {
+  "from": "c221",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r216": {
+  "from": "c222",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r217": {
+  "from": "c223",
+  "origin": "old portfolio table",
+  "to": "c217",
+  "type": "investment"
+ },
+ "r218": {
+  "from": "c75",
+  "origin": "old portfolio table",
+  "to": "c224",
+  "type": "investment"
+ },
+ "r219": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c224",
+  "type": "investment"
+ },
+ "r22": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r220": {
+  "from": "c226",
+  "origin": "old portfolio table",
+  "to": "c224",
+  "type": "investment"
+ },
+ "r221": {
+  "from": "c227",
+  "origin": "old portfolio table",
+  "to": "c224",
+  "type": "investment"
+ },
+ "r222": {
+  "from": "c136",
+  "origin": "old portfolio table",
+  "to": "c224",
+  "type": "investment"
+ },
+ "r223": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c202",
+  "type": "investment"
+ },
+ "r224": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c203",
+  "type": "investment"
+ },
+ "r225": {
+  "from": "c115",
+  "origin": "old portfolio table",
+  "to": "c204",
+  "type": "investment"
+ },
+ "r226": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c64",
+  "type": "investment"
+ },
+ "r227": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c229",
+  "type": "investment"
+ },
+ "r228": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c230",
+  "type": "investment"
+ },
+ "r229": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c231",
+  "type": "investment"
+ },
+ "r23": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c34",
+  "type": "investment"
+ },
+ "r230": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c232",
+  "type": "investment"
+ },
+ "r231": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c233",
+  "type": "investment"
+ },
+ "r232": {
+  "from": "c219",
+  "origin": "old portfolio table",
+  "to": "c234",
+  "type": "investment"
+ },
+ "r233": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c219",
+  "type": "investment"
+ },
+ "r234": {
+  "from": "c222",
+  "origin": "old portfolio table",
+  "to": "c219",
+  "type": "investment"
+ },
+ "r235": {
+  "from": "c236",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r236": {
+  "from": "c237",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r237": {
+  "from": "c238",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r238": {
+  "from": "c239",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r239": {
+  "from": "c240",
+  "origin": "old portfolio table",
+  "to": "c63",
+  "type": "investment"
+ },
+ "r24": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c35",
+  "type": "investment"
+ },
+ "r240": {
+  "from": "c747",
+  "origin": "old portfolio table",
+  "to": "c63",
+  "type": "investment"
+ },
+ "r241": {
+  "from": "c160",
+  "origin": "old portfolio table",
+  "to": "c63",
+  "type": "investment"
+ },
+ "r242": {
+  "from": "c241",
+  "origin": "old portfolio table",
+  "to": "c63",
+  "type": "investment"
+ },
+ "r243": {
+  "from": "c118",
+  "origin": "old portfolio table",
+  "to": "c63",
+  "type": "investment"
+ },
+ "r244": {
+  "from": "c243",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r245": {
+  "from": "c244",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r246": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r247": {
+  "from": "c245",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r248": {
+  "from": "c246",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r249": {
+  "from": "c247",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r25": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r250": {
+  "from": "c127",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r251": {
+  "from": "c249",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r252": {
+  "from": "c250",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r253": {
+  "from": "c251",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r254": {
+  "from": "c252",
+  "origin": "old portfolio table",
+  "to": "c34",
+  "type": "investment"
+ },
+ "r255": {
+  "from": "c253",
+  "origin": "old portfolio table",
+  "to": "c34",
+  "type": "investment"
+ },
+ "r256": {
+  "from": "c254",
+  "origin": "old portfolio table",
+  "to": "c34",
+  "type": "investment"
+ },
+ "r257": {
+  "from": "c77",
+  "origin": "old portfolio table",
+  "to": "c255",
+  "type": "investment"
+ },
+ "r258": {
+  "from": "c77",
+  "origin": "old portfolio table",
+  "to": "c256",
+  "type": "investment"
+ },
+ "r259": {
+  "from": "c77",
+  "origin": "old portfolio table",
+  "to": "c257",
+  "type": "investment"
+ },
+ "r26": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c37",
+  "type": "investment"
+ },
+ "r260": {
+  "from": "c162",
+  "origin": "old portfolio table",
+  "to": "c43",
+  "type": "investment"
+ },
+ "r261": {
+  "from": "c162",
+  "origin": "old portfolio table",
+  "to": "c258",
+  "type": "investment"
+ },
+ "r262": {
+  "from": "c259",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r263": {
+  "from": "c261",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r264": {
+  "from": "c262",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r265": {
+  "from": "c263",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r266": {
+  "from": "c264",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r267": {
+  "from": "c211",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r268": {
+  "from": "c265",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r269": {
+  "from": "c266",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r27": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c38",
+  "type": "investment"
+ },
+ "r270": {
+  "from": "c86",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r271": {
+  "from": "c267",
+  "origin": "old portfolio table",
+  "to": "c41",
+  "type": "investment"
+ },
+ "r272": {
+  "from": "c268",
+  "origin": "old portfolio table",
+  "to": "c41",
+  "type": "investment"
+ },
+ "r273": {
+  "from": "c269",
+  "origin": "old portfolio table",
+  "to": "c41",
+  "type": "investment"
+ },
+ "r274": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c44",
+  "type": "investment"
+ },
+ "r275": {
+  "from": "c126",
+  "origin": "old portfolio table",
+  "to": "c44",
+  "type": "investment"
+ },
+ "r276": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c44",
+  "type": "investment"
+ },
+ "r277": {
+  "from": "c211",
+  "origin": "old portfolio table",
+  "to": "c35",
+  "type": "investment"
+ },
+ "r278": {
+  "from": "c207",
+  "origin": "old portfolio table",
+  "to": "c203",
+  "type": "investment"
+ },
+ "r279": {
+  "from": "c270",
+  "origin": "old portfolio table",
+  "to": "c203",
+  "type": "investment"
+ },
+ "r28": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c39",
+  "type": "investment"
+ },
+ "r280": {
+  "from": "c271",
+  "origin": "old portfolio table",
+  "to": "c75",
+  "type": "investment"
+ },
+ "r281": {
+  "from": "c272",
+  "origin": "old portfolio table",
+  "to": "c75",
+  "type": "investment"
+ },
+ "r282": {
+  "from": "c273",
+  "origin": "old portfolio table",
+  "to": "c75",
+  "type": "investment"
+ },
+ "r283": {
+  "from": "c252",
+  "origin": "old portfolio table",
+  "to": "c274",
+  "type": "investment"
+ },
+ "r284": {
+  "from": "c275",
+  "origin": "old portfolio table",
+  "to": "c274",
+  "type": "investment"
+ },
+ "r285": {
+  "from": "c276",
+  "origin": "old portfolio table",
+  "to": "c274",
+  "type": "investment"
+ },
+ "r286": {
+  "from": "c269",
+  "origin": "old portfolio table",
+  "to": "c274",
+  "type": "investment"
+ },
+ "r287": {
+  "from": "c207",
+  "origin": "old portfolio table",
+  "to": "c204",
+  "type": "investment"
+ },
+ "r288": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c62",
+  "type": "investment"
+ },
+ "r289": {
+  "from": "c292",
+  "origin": "old portfolio table",
+  "to": "c13",
+  "type": "investment"
+ },
+ "r29": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c40",
+  "type": "investment"
+ },
+ "r290": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c13",
+  "type": "investment"
+ },
+ "r291": {
+  "from": "c77",
+  "origin": "old portfolio table",
+  "to": "c334",
+  "type": "investment"
+ },
+ "r292": {
+  "from": "c270",
+  "origin": "old portfolio table",
+  "to": "c334",
+  "type": "investment"
+ },
+ "r293": {
+  "from": "c51",
+  "origin": "old portfolio table",
+  "to": "c334",
+  "type": "investment"
+ },
+ "r294": {
+  "from": "c337",
+  "origin": "old portfolio table",
+  "to": "c334",
+  "type": "investment"
+ },
+ "r295": {
+  "from": "c338",
+  "origin": "old portfolio table",
+  "to": "c334",
+  "type": "investment"
+ },
+ "r296": {
+  "from": "c339",
+  "origin": "old portfolio table",
+  "to": "c138",
+  "type": "investment"
+ },
+ "r297": {
+  "from": "c340",
+  "origin": "old portfolio table",
+  "to": "c138",
+  "type": "investment"
+ },
+ "r298": {
+  "from": "c341",
+  "origin": "old portfolio table",
+  "to": "c138",
+  "type": "investment"
+ },
+ "r299": {
+  "from": "c262",
+  "origin": "old portfolio table",
+  "to": "c342",
+  "type": "investment"
+ },
+ "r3": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c13",
+  "type": "investment"
+ },
+ "r30": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c41",
+  "type": "investment"
+ },
+ "r300": {
+  "from": "c262",
+  "origin": "old portfolio table",
+  "to": "c343",
+  "type": "investment"
+ },
+ "r301": {
+  "from": "c344",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "investment"
+ },
+ "r302": {
+  "from": "c345",
+  "origin": "old portfolio table",
+  "to": "c159",
+  "type": "investment"
+ },
+ "r303": {
+  "from": "c346",
+  "origin": "old portfolio table",
+  "to": "c76",
+  "type": "investment"
+ },
+ "r304": {
+  "from": "c347",
+  "origin": "old portfolio table",
+  "to": "c76",
+  "type": "investment"
+ },
+ "r305": {
+  "from": "c349",
+  "origin": "old portfolio table",
+  "to": "c350",
+  "type": "investment"
+ },
+ "r306": {
+  "from": "c349",
+  "origin": "old portfolio table",
+  "to": "c351",
+  "type": "investment"
+ },
+ "r307": {
+  "from": "c352",
+  "origin": "old portfolio table",
+  "to": "c299",
+  "type": "investment"
+ },
+ "r308": {
+  "from": "c93",
+  "origin": "old portfolio table",
+  "to": "c360",
+  "type": "investment"
+ },
+ "r309": {
+  "from": "c100",
+  "origin": "old portfolio table",
+  "to": "c318",
+  "type": "investment"
+ },
+ "r31": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c42",
+  "type": "investment"
+ },
+ "r310": {
+  "from": "c365",
+  "origin": "old portfolio table",
+  "to": "c318",
+  "type": "investment"
+ },
+ "r311": {
+  "from": "c366",
+  "origin": "old portfolio table",
+  "to": "c318",
+  "type": "investment"
+ },
+ "r312": {
+  "from": "c367",
+  "origin": "old portfolio table",
+  "to": "c318",
+  "type": "investment"
+ },
+ "r313": {
+  "from": "c368",
+  "origin": "old portfolio table",
+  "to": "c28",
+  "type": "investment"
+ },
+ "r314": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c369",
+  "type": "investment"
+ },
+ "r315": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c370",
+  "type": "investment"
+ },
+ "r316": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c371",
+  "type": "investment"
+ },
+ "r317": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c197",
+  "type": "investment"
+ },
+ "r318": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c10",
+  "type": "investment"
+ },
+ "r319": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c372",
+  "type": "investment"
+ },
+ "r32": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c43",
+  "type": "investment"
+ },
+ "r320": {
+  "from": "c381",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r321": {
+  "from": "c382",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r322": {
+  "from": "c268",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r323": {
+  "from": "c269",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r324": {
+  "from": "c383",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r325": {
+  "from": "c384",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r326": {
+  "from": "c385",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r327": {
+  "from": "c386",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r328": {
+  "from": "c387",
+  "origin": "old portfolio table",
+  "to": "c374",
+  "type": "investment"
+ },
+ "r329": {
+  "from": "c392",
+  "origin": "old portfolio table",
+  "to": "c326",
+  "type": "investment"
+ },
+ "r33": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c44",
+  "type": "investment"
+ },
+ "r330": {
+  "from": "c395",
+  "origin": "old portfolio table",
+  "to": "c375",
+  "type": "investment"
+ },
+ "r331": {
+  "from": "c396",
+  "origin": "old portfolio table",
+  "to": "c375",
+  "type": "investment"
+ },
+ "r332": {
+  "from": "c397",
+  "origin": "old portfolio table",
+  "to": "c375",
+  "type": "investment"
+ },
+ "r333": {
+  "from": "c398",
+  "origin": "old portfolio table",
+  "to": "c375",
+  "type": "investment"
+ },
+ "r334": {
+  "from": "c399",
+  "origin": "old portfolio table",
+  "to": "c375",
+  "type": "investment"
+ },
+ "r335": {
+  "from": "c349",
+  "origin": "old portfolio table",
+  "to": "c137",
+  "type": "investment"
+ },
+ "r336": {
+  "from": "c349",
+  "origin": "old portfolio table",
+  "to": "c400",
+  "type": "investment"
+ },
+ "r337": {
+  "from": "c401",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r338": {
+  "from": "c402",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r339": {
+  "from": "c403",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r34": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c45",
+  "type": "investment"
+ },
+ "r340": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c404",
+  "type": "investment"
+ },
+ "r341": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r342": {
+  "from": "c406",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r343": {
+  "from": "c407",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r344": {
+  "from": "c408",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r345": {
+  "from": "c409",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r346": {
+  "from": "c410",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r347": {
+  "from": "c411",
+  "origin": "old portfolio table",
+  "to": "c405",
+  "type": "investment"
+ },
+ "r348": {
+  "from": "c401",
+  "origin": "old portfolio table",
+  "to": "c448",
+  "type": "investment"
+ },
+ "r349": {
+  "from": "c401",
+  "origin": "old portfolio table",
+  "to": "c449",
+  "type": "investment"
+ },
+ "r35": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c46",
+  "type": "investment"
+ },
+ "r350": {
+  "from": "c450",
+  "origin": "old portfolio table",
+  "to": "c432",
+  "type": "investment"
+ },
+ "r351": {
+  "from": "c451",
+  "origin": "old portfolio table",
+  "to": "c432",
+  "type": "investment"
+ },
+ "r352": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c326",
+  "type": "investment"
+ },
+ "r353": {
+  "from": "c408",
+  "origin": "old portfolio table",
+  "to": "c326",
+  "type": "investment"
+ },
+ "r354": {
+  "from": "c392",
+  "origin": "old portfolio table",
+  "to": "c453",
+  "type": "investment"
+ },
+ "r355": {
+  "from": "c392",
+  "origin": "old portfolio table",
+  "to": "c454",
+  "type": "investment"
+ },
+ "r356": {
+  "from": "c392",
+  "origin": "old portfolio table",
+  "to": "c455",
+  "type": "investment"
+ },
+ "r357": {
+  "from": "c474",
+  "origin": "old portfolio table",
+  "to": "c464",
+  "type": "investment"
+ },
+ "r358": {
+  "from": "c475",
+  "origin": "old portfolio table",
+  "to": "c464",
+  "type": "investment"
+ },
+ "r359": {
+  "from": "c476",
+  "origin": "old portfolio table",
+  "to": "c469",
+  "type": "investment"
+ },
+ "r36": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c47",
+  "type": "investment"
+ },
+ "r360": {
+  "from": "c100",
+  "origin": "old portfolio table",
+  "to": "c469",
+  "type": "investment"
+ },
+ "r361": {
+  "from": "c477",
+  "origin": "old portfolio table",
+  "to": "c469",
+  "type": "investment"
+ },
+ "r362": {
+  "from": "c478",
+  "origin": "old portfolio table",
+  "to": "c469",
+  "type": "investment"
+ },
+ "r363": {
+  "from": "c479",
+  "origin": "old portfolio table",
+  "to": "c469",
+  "type": "investment"
+ },
+ "r364": {
+  "from": "c480",
+  "origin": "old portfolio table",
+  "to": "c380",
+  "type": "investment"
+ },
+ "r365": {
+  "from": "c264",
+  "origin": "old portfolio table",
+  "to": "c380",
+  "type": "investment"
+ },
+ "r366": {
+  "from": "c132",
+  "origin": "old portfolio table",
+  "to": "c468",
+  "type": "investment"
+ },
+ "r367": {
+  "from": "c466",
+  "origin": "old portfolio table",
+  "to": "c464",
+  "type": "investment"
+ },
+ "r368": {
+  "from": "c494",
+  "origin": "old portfolio table",
+  "to": "c487",
+  "type": "investment"
+ },
+ "r369": {
+  "from": "c111",
+  "origin": "old portfolio table",
+  "to": "c487",
+  "type": "investment"
+ },
+ "r37": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r370": {
+  "from": "c500",
+  "origin": "old portfolio table",
+  "to": "c496",
+  "type": "investment"
+ },
+ "r371": {
+  "from": "c501",
+  "origin": "old portfolio table",
+  "to": "c496",
+  "type": "investment"
+ },
+ "r372": {
+  "from": "c502",
+  "origin": "old portfolio table",
+  "to": "c496",
+  "type": "investment"
+ },
+ "r373": {
+  "from": "c503",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r374": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c505",
+  "type": "investment"
+ },
+ "r375": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c506",
+  "type": "investment"
+ },
+ "r376": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c507",
+  "type": "investment"
+ },
+ "r377": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c508",
+  "type": "investment"
+ },
+ "r378": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c509",
+  "type": "investment"
+ },
+ "r379": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c510",
+  "type": "investment"
+ },
+ "r38": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c50",
+  "type": "investment"
+ },
+ "r380": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c511",
+  "type": "investment"
+ },
+ "r381": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c512",
+  "type": "investment"
+ },
+ "r382": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c513",
+  "type": "investment"
+ },
+ "r383": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c514",
+  "type": "investment"
+ },
+ "r384": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c486",
+  "type": "investment"
+ },
+ "r385": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c519",
+  "type": "investment"
+ },
+ "r386": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c376",
+  "type": "investment"
+ },
+ "r387": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c520",
+  "type": "investment"
+ },
+ "r388": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c521",
+  "type": "investment"
+ },
+ "r389": {
+  "from": "c518",
+  "origin": "old portfolio table",
+  "to": "c522",
+  "type": "investment"
+ },
+ "r39": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c51",
+  "type": "investment"
+ },
+ "r390": {
+  "from": "c523",
+  "origin": "old portfolio table",
+  "to": "c492",
+  "type": "investment"
+ },
+ "r391": {
+  "from": "c268",
+  "origin": "old portfolio table",
+  "to": "c492",
+  "type": "investment"
+ },
+ "r392": {
+  "from": "c524",
+  "origin": "old portfolio table",
+  "to": "c492",
+  "type": "investment"
+ },
+ "r393": {
+  "from": "c525",
+  "origin": "old portfolio table",
+  "to": "c492",
+  "type": "investment"
+ },
+ "r394": {
+  "from": "c526",
+  "origin": "old portfolio table",
+  "to": "c492",
+  "type": "investment"
+ },
+ "r395": {
+  "from": "c288",
+  "origin": "old portfolio table",
+  "to": "c519",
+  "type": "investment"
+ },
+ "r396": {
+  "from": "c474",
+  "origin": "old portfolio table",
+  "to": "c519",
+  "type": "investment"
+ },
+ "r397": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c527",
+  "type": "investment"
+ },
+ "r398": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c528",
+  "type": "investment"
+ },
+ "r399": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c529",
+  "type": "investment"
+ },
+ "r4": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c14",
+  "type": "investment"
+ },
+ "r40": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c52",
+  "type": "investment"
+ },
+ "r400": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c530",
+  "type": "investment"
+ },
+ "r401": {
+  "from": "c225",
+  "origin": "old portfolio table",
+  "to": "c64",
+  "type": "investment"
+ },
+ "r402": {
+  "from": "c531",
+  "origin": "old portfolio table",
+  "to": "c258",
+  "type": "investment"
+ },
+ "r403": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c532",
+  "type": "investment"
+ },
+ "r404": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c533",
+  "type": "investment"
+ },
+ "r405": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c534",
+  "type": "investment"
+ },
+ "r406": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c535",
+  "type": "investment"
+ },
+ "r407": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c536",
+  "type": "investment"
+ },
+ "r408": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c537",
+  "type": "investment"
+ },
+ "r409": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c538",
+  "type": "investment"
+ },
+ "r41": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c53",
+  "type": "investment"
+ },
+ "r410": {
+  "from": "c546",
+  "origin": "old portfolio table",
+  "to": "c545",
+  "type": "investment"
+ },
+ "r411": {
+  "from": "c547",
+  "origin": "old portfolio table",
+  "to": "c545",
+  "type": "investment"
+ },
+ "r412": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c545",
+  "type": "investment"
+ },
+ "r413": {
+  "from": "c549",
+  "origin": "old portfolio table",
+  "to": "c545",
+  "type": "investment"
+ },
+ "r414": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c551",
+  "type": "investment"
+ },
+ "r415": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c552",
+  "type": "investment"
+ },
+ "r416": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c553",
+  "type": "investment"
+ },
+ "r417": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c554",
+  "type": "investment"
+ },
+ "r418": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c555",
+  "type": "investment"
+ },
+ "r419": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c556",
+  "type": "investment"
+ },
+ "r42": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c54",
+  "type": "investment"
+ },
+ "r420": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c557",
+  "type": "investment"
+ },
+ "r421": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c558",
+  "type": "investment"
+ },
+ "r422": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c559",
+  "type": "investment"
+ },
+ "r423": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c560",
+  "type": "investment"
+ },
+ "r424": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c561",
+  "type": "investment"
+ },
+ "r425": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c562",
+  "type": "investment"
+ },
+ "r426": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c563",
+  "type": "investment"
+ },
+ "r427": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c564",
+  "type": "investment"
+ },
+ "r428": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c565",
+  "type": "investment"
+ },
+ "r429": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c566",
+  "type": "investment"
+ },
+ "r43": {
+  "from": "c63",
+  "origin": "old portfolio table",
+  "to": "c55",
+  "type": "investment"
+ },
+ "r430": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c567",
+  "type": "investment"
+ },
+ "r431": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c568",
+  "type": "investment"
+ },
+ "r432": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c569",
+  "type": "investment"
+ },
+ "r433": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c570",
+  "type": "investment"
+ },
+ "r434": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c571",
+  "type": "investment"
+ },
+ "r435": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c572",
+  "type": "investment"
+ },
+ "r436": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c573",
+  "type": "investment"
+ },
+ "r437": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c574",
+  "type": "investment"
+ },
+ "r438": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c575",
+  "type": "investment"
+ },
+ "r439": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c576",
+  "type": "investment"
+ },
+ "r44": {
+  "from": "c63",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r440": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c577",
+  "type": "investment"
+ },
+ "r441": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c578",
+  "type": "investment"
+ },
+ "r442": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c579",
+  "type": "investment"
+ },
+ "r443": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c580",
+  "type": "investment"
+ },
+ "r444": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c581",
+  "type": "investment"
+ },
+ "r445": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c582",
+  "type": "investment"
+ },
+ "r446": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c583",
+  "type": "investment"
+ },
+ "r447": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c584",
+  "type": "investment"
+ },
+ "r448": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c585",
+  "type": "investment"
+ },
+ "r449": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c586",
+  "type": "investment"
+ },
+ "r45": {
+  "from": "c63",
+  "origin": "old portfolio table",
+  "to": "c57",
+  "type": "investment"
+ },
+ "r450": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c587",
+  "type": "investment"
+ },
+ "r451": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c588",
+  "type": "investment"
+ },
+ "r452": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c589",
+  "type": "investment"
+ },
+ "r453": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c590",
+  "type": "investment"
+ },
+ "r454": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c591",
+  "type": "investment"
+ },
+ "r455": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c592",
+  "type": "investment"
+ },
+ "r456": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c593",
+  "type": "investment"
+ },
+ "r457": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c594",
+  "type": "investment"
+ },
+ "r458": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c595",
+  "type": "investment"
+ },
+ "r459": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c596",
+  "type": "investment"
+ },
+ "r46": {
+  "from": "c63",
+  "origin": "old portfolio table",
+  "to": "c58",
+  "type": "investment"
+ },
+ "r460": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c597",
+  "type": "investment"
+ },
+ "r461": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c598",
+  "type": "investment"
+ },
+ "r462": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c599",
+  "type": "investment"
+ },
+ "r463": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c600",
+  "type": "investment"
+ },
+ "r464": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c601",
+  "type": "investment"
+ },
+ "r465": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c602",
+  "type": "investment"
+ },
+ "r466": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c603",
+  "type": "investment"
+ },
+ "r467": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c604",
+  "type": "investment"
+ },
+ "r468": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c605",
+  "type": "investment"
+ },
+ "r469": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c606",
+  "type": "investment"
+ },
+ "r47": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c10",
+  "type": "investment"
+ },
+ "r470": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c607",
+  "type": "investment"
+ },
+ "r471": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c608",
+  "type": "investment"
+ },
+ "r472": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c609",
+  "type": "investment"
+ },
+ "r473": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c610",
+  "type": "investment"
+ },
+ "r474": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c611",
+  "type": "investment"
+ },
+ "r475": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c612",
+  "type": "investment"
+ },
+ "r476": {
+  "from": "c548",
+  "origin": "old portfolio table",
+  "to": "c613",
+  "type": "investment"
+ },
+ "r477": {
+  "from": "c629",
+  "origin": "old portfolio table",
+  "to": "c588",
+  "type": "investment"
+ },
+ "r478": {
+  "from": "c630",
+  "origin": "old portfolio table",
+  "to": "c588",
+  "type": "investment"
+ },
+ "r479": {
+  "from": "c631",
+  "origin": "old portfolio table",
+  "to": "c588",
+  "type": "investment"
+ },
+ "r48": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c56",
+  "type": "investment"
+ },
+ "r480": {
+  "from": "c632",
+  "origin": "old portfolio table",
+  "to": "c588",
+  "type": "investment"
+ },
+ "r481": {
+  "date": "2025-10-12",
+  "from": "c642",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r482": {
+  "date": "2025-10-12",
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c25",
+  "type": "investment"
+ },
+ "r483": {
+  "date": "2025-10-12",
+  "from": "c643",
+  "origin": "old portfolio table",
+  "to": "c53",
+  "type": "investment"
+ },
+ "r484": {
+  "date": "2025-10-12",
+  "from": "c644",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r485": {
+  "date": "2025-10-12",
+  "from": "c207",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r486": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c371",
+  "type": "investment"
+ },
+ "r487": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c659",
+  "type": "investment"
+ },
+ "r488": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r489": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c660",
+  "type": "investment"
+ },
+ "r49": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c12",
+  "type": "investment"
+ },
+ "r490": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c661",
+  "type": "investment"
+ },
+ "r491": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c662",
+  "type": "investment"
+ },
+ "r492": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c663",
+  "type": "investment"
+ },
+ "r493": {
+  "from": "c657",
+  "origin": "old portfolio table",
+  "to": "c351",
+  "type": "investment"
+ },
+ "r494": {
+  "from": "c664",
+  "origin": "old portfolio table",
+  "to": "c659",
+  "type": "investment"
+ },
+ "r495": {
+  "from": "c66",
+  "origin": "old portfolio table",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r496": {
+  "date": "2025-10-12",
+  "from": "c378",
+  "origin": "old portfolio table",
+  "to": "c670",
+  "type": "acquisition"
+ },
+ "r497": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c27",
+  "type": "investment"
+ },
+ "r498": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c659",
+  "type": "investment"
+ },
+ "r499": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c43",
+  "type": "investment"
+ },
+ "r5": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c15",
+  "type": "investment"
+ },
+ "r50": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r500": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r501": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c666",
+  "type": "investment"
+ },
+ "r502": {
+  "date": "2025-10-12",
+  "from": "c665",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r503": {
+  "date": "2025-10-12",
+  "from": "c674",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r504": {
+  "date": "2025-10-12",
+  "from": "c160",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r505": {
+  "date": "2025-10-12",
+  "from": "c675",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r506": {
+  "date": "2025-10-12",
+  "from": "c676",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r507": {
+  "date": "2025-10-12",
+  "from": "c677",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r508": {
+  "date": "2025-10-12",
+  "from": "c678",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r509": {
+  "date": "2025-10-12",
+  "from": "c680",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r51": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c21",
+  "type": "investment"
+ },
+ "r510": {
+  "date": "2025-10-12",
+  "from": "c681",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r511": {
+  "date": "2025-10-12",
+  "from": "c682",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r512": {
+  "date": "2025-10-12",
+  "from": "c683",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r513": {
+  "date": "2025-10-12",
+  "from": "c684",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r514": {
+  "date": "2025-10-12",
+  "from": "c685",
+  "origin": "old portfolio table",
+  "source_url": "https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "to": "c542",
+  "type": "investment"
+ },
+ "r515": {
+  "from": "c686",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r516": {
+  "from": "c388",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r517": {
+  "from": "c688",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r518": {
+  "from": "c689",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r519": {
+  "from": "c664",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r52": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c27",
+  "type": "investment"
+ },
+ "r520": {
+  "from": "c690",
+  "origin": "old portfolio table",
+  "to": "c668",
+  "type": "investment"
+ },
+ "r521": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c10",
+  "type": "investment"
+ },
+ "r522": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c698",
+  "type": "investment"
+ },
+ "r523": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c143",
+  "type": "investment"
+ },
+ "r524": {
+  "date": "2025-10-12",
+  "from": "c62",
+  "origin": "old portfolio table",
+  "source_url": "https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
+  "to": "c700",
+  "type": "investment"
+ },
+ "r525": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c701",
+  "type": "investment"
+ },
+ "r526": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c203",
+  "type": "investment"
+ },
+ "r527": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c703",
+  "type": "investment"
+ },
+ "r528": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c704",
+  "type": "investment"
+ },
+ "r529": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c706",
+  "type": "investment"
+ },
+ "r53": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r530": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c707",
+  "type": "investment"
+ },
+ "r531": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c708",
+  "type": "investment"
+ },
+ "r532": {
+  "date": "2025-10-12",
+  "from": "c62",
+  "origin": "old portfolio table",
+  "source_url": "https://www.main.ph/selected-invested-companies",
+  "to": "c709",
+  "type": "investment"
+ },
+ "r533": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c711",
+  "type": "investment"
+ },
+ "r534": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c712",
+  "type": "investment"
+ },
+ "r535": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c715",
+  "type": "investment"
+ },
+ "r536": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c716",
+  "type": "investment"
+ },
+ "r537": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c717",
+  "type": "investment"
+ },
+ "r538": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c719",
+  "type": "investment"
+ },
+ "r539": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c720",
+  "type": "investment"
+ },
+ "r54": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r540": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c15",
+  "type": "investment"
+ },
+ "r541": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c515",
+  "type": "investment"
+ },
+ "r542": {
+  "date": "2025-10-12",
+  "from": "c132",
+  "origin": "old portfolio table",
+  "source_url": "https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
+  "to": "c700",
+  "type": "investment"
+ },
+ "r543": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c202",
+  "type": "investment"
+ },
+ "r544": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c728",
+  "type": "investment"
+ },
+ "r545": {
+  "date": "2025-10-14",
+  "from": "c768",
+  "origin": "old portfolio table",
+  "to": "c724",
+  "type": "investment"
+ },
+ "r546": {
+  "date": "2025-10-14",
+  "from": "c769",
+  "origin": "old portfolio table",
+  "to": "c724",
+  "type": "investment"
+ },
+ "r547": {
+  "date": "2025-10-14",
+  "from": "c770",
+  "origin": "old portfolio table",
+  "to": "c724",
+  "type": "founding"
+ },
+ "r548": {
+  "date": "2025-10-14",
+  "from": "c207",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "founding"
+ },
+ "r549": {
+  "date": "2025-10-14",
+  "from": "c79",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "founding"
+ },
+ "r55": {
+  "from": "c65",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r550": {
+  "date": "2025-10-14",
+  "from": "c391",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "founding"
+ },
+ "r551": {
+  "date": "2025-10-14",
+  "from": "c773",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "investment"
+ },
+ "r552": {
+  "from": "c388",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "investment"
+ },
+ "r553": {
+  "from": "c774",
+  "origin": "old portfolio table",
+  "to": "c338",
+  "type": "investment"
+ },
+ "r554": {
+  "date": "2025-10-14",
+  "from": "c66",
+  "origin": "old portfolio table",
+  "to": "c723",
+  "type": "investment"
+ },
+ "r555": {
+  "date": "2025-10-14",
+  "from": "c775",
+  "origin": "old portfolio table",
+  "to": "c723",
+  "type": "investment"
+ },
+ "r556": {
+  "from": "c194",
+  "origin": "old portfolio table",
+  "to": "c698",
+  "type": "investment"
+ },
+ "r557": {
+  "date": "2025-10-14",
+  "from": "c778",
+  "origin": "old portfolio table",
+  "to": "c667",
+  "type": "founding"
+ },
+ "r558": {
+  "date": "2025-10-14",
+  "from": "c258",
+  "origin": "old portfolio table",
+  "to": "c667",
+  "type": "founding"
+ },
+ "r559": {
+  "date": "2025-10-14",
+  "from": "c729",
+  "origin": "old portfolio table",
+  "to": "c667",
+  "type": "investment"
+ },
+ "r56": {
+  "from": "c67",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r560": {
+  "from": "c503",
+  "origin": "old portfolio table",
+  "to": "c654",
+  "type": "investment"
+ },
+ "r561": {
+  "from": "c241",
+  "origin": "old portfolio table",
+  "to": "c654",
+  "type": "investment"
+ },
+ "r562": {
+  "from": "c780",
+  "origin": "old portfolio table",
+  "to": "c654",
+  "type": "investment"
+ },
+ "r563": {
+  "from": "c781",
+  "origin": "old portfolio table",
+  "to": "c654",
+  "type": "investment"
+ },
+ "r564": {
+  "date": "2025-10-14",
+  "from": "c769",
+  "origin": "old portfolio table",
+  "to": "c723",
+  "type": "investment"
+ },
+ "r565": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c811",
+  "type": "investment"
+ },
+ "r566": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c812",
+  "type": "investment"
+ },
+ "r567": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c813",
+  "type": "investment"
+ },
+ "r568": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c814",
+  "type": "investment"
+ },
+ "r569": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c816",
+  "type": "investment"
+ },
+ "r57": {
+  "from": "c62",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r570": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c817",
+  "type": "investment"
+ },
+ "r571": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c818",
+  "type": "investment"
+ },
+ "r572": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c819",
+  "type": "investment"
+ },
+ "r573": {
+  "from": "c777",
+  "origin": "old portfolio table",
+  "to": "c820",
+  "type": "investment"
+ },
+ "r574": {
+  "date": "2025-10-14",
+  "from": "c771",
+  "origin": "old change log",
+  "to": "c61",
+  "type": "investment"
+ },
+ "r575": {
+  "date": "2025-10-14",
+  "from": "c338",
+  "origin": "old change log",
+  "to": "c388",
+  "type": "partnership"
+ },
+ "r576": {
+  "date": "2025-10-14",
+  "from": "c338",
+  "origin": "old change log",
+  "to": "c774",
+  "type": "partnership"
+ },
+ "r577": {
+  "date": "2025-10-16",
+  "from": "c782",
+  "origin": "old change log",
+  "to": "c439",
+  "type": "investment"
+ },
+ "r58": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r59": {
+  "from": "c66",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r6": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c16",
+  "type": "investment"
+ },
+ "r60": {
+  "from": "c67",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r61": {
+  "from": "c73",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r62": {
+  "from": "c74",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r63": {
+  "from": "c75",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r64": {
+  "from": "c76",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r65": {
+  "from": "c77",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r66": {
+  "from": "c79",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r67": {
+  "from": "c80",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r68": {
+  "from": "c81",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r69": {
+  "from": "c82",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r7": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c17",
+  "type": "investment"
+ },
+ "r70": {
+  "from": "c83",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r71": {
+  "from": "c84",
+  "origin": "old portfolio table",
+  "to": "c69",
+  "type": "investment"
+ },
+ "r72": {
+  "from": "c85",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r73": {
+  "from": "c86",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r74": {
+  "from": "c87",
+  "origin": "old portfolio table",
+  "to": "c68",
+  "type": "investment"
+ },
+ "r75": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c43",
+  "type": "investment"
+ },
+ "r76": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c36",
+  "type": "investment"
+ },
+ "r77": {
+  "from": "c89",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r78": {
+  "from": "c504",
+  "origin": "old portfolio table",
+  "to": "c88",
+  "type": "investment"
+ },
+ "r79": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c20",
+  "type": "investment"
+ },
+ "r8": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c18",
+  "type": "investment"
+ },
+ "r80": {
+  "from": "c61",
+  "origin": "old portfolio table",
+  "to": "c33",
+  "type": "investment"
+ },
+ "r81": {
+  "from": "c91",
+  "origin": "old portfolio table",
+  "to": "c38",
+  "type": "investment"
+ },
+ "r82": {
+  "from": "c92",
+  "origin": "old portfolio table",
+  "to": "c38",
+  "type": "investment"
+ },
+ "r83": {
+  "from": "c93",
+  "origin": "old portfolio table",
+  "to": "c70",
+  "type": "investment"
+ },
+ "r84": {
+  "from": "c94",
+  "origin": "old portfolio table",
+  "to": "c45",
+  "type": "investment"
+ },
+ "r85": {
+  "from": "c95",
+  "origin": "old portfolio table",
+  "to": "c45",
+  "type": "investment"
+ },
+ "r86": {
+  "from": "c96",
+  "origin": "old portfolio table",
+  "to": "c45",
+  "type": "investment"
+ },
+ "r87": {
+  "from": "c75",
+  "origin": "old portfolio table",
+  "to": "c46",
+  "type": "investment"
+ },
+ "r88": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c47",
+  "type": "investment"
+ },
+ "r89": {
+  "from": "c98",
+  "origin": "old portfolio table",
+  "to": "c22",
+  "type": "investment"
+ },
+ "r9": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c19",
+  "type": "investment"
+ },
+ "r90": {
+  "from": "c100",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r91": {
+  "from": "c101",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r92": {
+  "from": "c102",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r93": {
+  "from": "c103",
+  "origin": "old portfolio table",
+  "to": "c49",
+  "type": "investment"
+ },
+ "r94": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c53",
+  "type": "investment"
+ },
+ "r95": {
+  "from": "c105",
+  "origin": "old portfolio table",
+  "to": "c53",
+  "type": "investment"
+ },
+ "r96": {
+  "from": "c64",
+  "origin": "old portfolio table",
+  "to": "c52",
+  "type": "investment"
+ },
+ "r97": {
+  "from": "c106",
+  "origin": "old portfolio table",
+  "to": "c52",
+  "type": "investment"
+ },
+ "r98": {
+  "from": "c107",
+  "origin": "old portfolio table",
+  "to": "c52",
+  "type": "investment"
+ },
+ "r99": {
+  "from": "c60",
+  "origin": "old portfolio table",
+  "to": "c10",
+  "type": "investment"
+ },
+ "rx20261215013": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-30",
+  "from": "c61",
+  "note": "round led by Kickstart Ventures, the corporate venture arm of Globe",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "to": "cx20261215001",
+  "type": "investment"
+ },
+ "rx20261215014": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "c100",
+  "note": "Existing backers Gobi Partners and Pacific Century Group participated",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "to": "cx20261215001",
+  "type": "investment"
+ },
+ "rx20261215015": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "cx20261215003",
+  "note": "Existing backers Gobi Partners and Pacific Century Group participated",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "to": "cx20261215001",
+  "type": "investment"
+ },
+ "rx20261215016": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "cx20261215005",
+  "note": "as did K. Don Cornwell of Dynasty Equity",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/",
+  "to": "cx20261215001",
+  "type": "investment"
+ },
+ "rx20261215030": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-19",
+  "from": "c243",
+  "note": "Series A co-led by Vertex Ventures Southeast Asia & India and January Capital, with Square Peg and Lightspeed",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "to": "cx20261215018",
+  "type": "investment"
+ },
+ "rx20261215031": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-19",
+  "from": "cx20261215020",
+  "note": "Series A co-led by Vertex Ventures Southeast Asia & India and January Capital, with Square Peg and Lightspeed",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "to": "cx20261215018",
+  "type": "investment"
+ },
+ "rx20261215032": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-19",
+  "from": "cx20261215022",
+  "note": "Series A co-led by Vertex Ventures Southeast Asia & India and January Capital, with Square Peg and Lightspeed",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "to": "cx20261215018",
+  "type": "investment"
+ },
+ "rx20261215033": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-19",
+  "from": "c281",
+  "note": "Series A co-led by Vertex Ventures Southeast Asia & India and January Capital, with Square Peg and Lightspeed",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/",
+  "to": "cx20261215018",
+  "type": "investment"
+ },
+ "rx20261215056": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-09",
+  "from": "cx20261215040",
+  "note": "signed Startup Grant Fund agreement (grant)",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "c360",
+  "type": "investment"
+ },
+ "rx20261215057": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-09",
+  "from": "cx20261215040",
+  "note": "signed Startup Grant Fund agreement (grant)",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "cx20261215036",
+  "type": "investment"
+ },
+ "rx20261215058": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "date": "2026-11-09",
+  "from": "cx20261215040",
+  "note": "signed Startup Grant Fund agreement (grant)",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "cx20261215038",
+  "type": "investment"
+ },
+ "rx20261215059": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "c627",
+  "note": "Soolok was incubated by Ateneo BUILD",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "c360",
+  "type": "partnership"
+ },
+ "rx20261215060": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "c628",
+  "note": "incubated through the Ateneo Blue Nest program",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "cx20261215036",
+  "type": "partnership"
+ },
+ "rx20261215061": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "c628",
+  "note": "AIPO has supported Patrick through its incubation program",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "cx20261215038",
+  "type": "partnership"
+ },
+ "rx20261215062": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "from": "c207",
+  "note": "part of the 13th cohort of the IdeaSpace Accelerator",
+  "origin": "crawl",
+  "retrieved": "2026-12-15",
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund",
+  "to": "c360",
+  "type": "partnership"
+ }
+}

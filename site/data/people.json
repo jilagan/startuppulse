@@ -1,0 +1,5147 @@
+{
+ "p1": {
+  "created_at": "2025-10-11T07:44:50Z",
+  "legacy_id": 1,
+  "linkedin": "https://www.linkedin.com/in/bing-tan-1a727a/",
+  "name": "Bing Tan",
+  "roles": [
+   {
+    "company_id": "c70",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p10": {
+  "created_at": "2025-10-11T09:01:59Z",
+  "legacy_id": 10,
+  "name": "Wei Zhou",
+  "roles": [
+   {
+    "company_id": "c38",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p107": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 107,
+  "name": "Miguel Gemotra",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p108": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 108,
+  "name": "Bryan Giger",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p109": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 109,
+  "name": "Martin Gomez",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p110": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 110,
+  "name": "Weston Lim",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p111": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 111,
+  "name": "JB Tiu",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p112": {
+  "created_at": "2025-10-11T13:04:49Z",
+  "legacy_id": 112,
+  "name": "Philly Tan",
+  "origin": "Extracted from Dashlabs.ai news articles",
+  "roles": [
+   {
+    "company_id": "c224",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p113": {
+  "created_at": "2025-10-11T13:11:59Z",
+  "legacy_id": 113,
+  "linkedin": "https://www.linkedin.com/in/lisa-gokongwei-cheng-37a04b46/",
+  "name": "Lisa Gokongwei-Cheng",
+  "origin": "Extracted from Kaya Founders news articles",
+  "roles": [
+   {
+    "company_id": "c64",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p114": {
+  "created_at": "2025-10-11T13:11:59Z",
+  "legacy_id": 114,
+  "linkedin": "https://www.linkedin.com/in/constantin-robertz-299a288/",
+  "name": "Constantin Robertz",
+  "origin": "Extracted from Kaya Founders news articles",
+  "roles": [
+   {
+    "company_id": "c64",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p115": {
+  "created_at": "2025-10-11T13:14:53Z",
+  "legacy_id": 115,
+  "name": "Teruhide Sato",
+  "origin": "Extracted from BEENEXT news articles",
+  "roles": [
+   {
+    "company_id": "c219",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p116": {
+  "created_at": "2025-10-11T13:20:12Z",
+  "legacy_id": 116,
+  "name": "Farbod Shoraka",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c176",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p117": {
+  "created_at": "2025-10-11T13:20:12Z",
+  "legacy_id": 117,
+  "name": "Gregg Weisstein and David Daneshgar",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c176",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p118": {
+  "created_at": "2025-10-11T13:22:06Z",
+  "legacy_id": 118,
+  "name": "Frederic Levy",
+  "origin": "Extracted from Toki news articles",
+  "roles": [
+   {
+    "company_id": "c36",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p119": {
+  "created_at": "2025-10-11T13:22:06Z",
+  "legacy_id": 119,
+  "name": "Zoe Ocampo",
+  "origin": "Extracted from Toki news articles",
+  "roles": [
+   {
+    "company_id": "c36",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p120": {
+  "created_at": "2025-10-11T13:25:14Z",
+  "legacy_id": 120,
+  "name": "Saeed Amidi",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c213",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p121": {
+  "created_at": "2025-10-11T13:31:57Z",
+  "legacy_id": 121,
+  "name": "Christo Georgiev",
+  "origin": "Extracted from LenderLink news articles",
+  "roles": [
+   {
+    "company_id": "c52",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p122": {
+  "created_at": "2025-10-11T13:31:57Z",
+  "legacy_id": 122,
+  "name": "Dimitar Manolov",
+  "origin": "Extracted from LenderLink news articles",
+  "roles": [
+   {
+    "company_id": "c52",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p123": {
+  "created_at": "2025-10-11T13:31:57Z",
+  "legacy_id": 123,
+  "name": "Dimo Hristov",
+  "origin": "Extracted from LenderLink news articles",
+  "roles": [
+   {
+    "company_id": "c52",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p124": {
+  "created_at": "2025-10-11T13:31:57Z",
+  "legacy_id": 124,
+  "name": "Petya Dimitrova",
+  "origin": "Extracted from LenderLink news articles",
+  "roles": [
+   {
+    "company_id": "c52",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p125": {
+  "created_at": "2025-10-11T13:32:57Z",
+  "legacy_id": 125,
+  "name": "Adrien Jorge",
+  "origin": "Extracted from Propseller news articles",
+  "roles": [
+   {
+    "company_id": "c55",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p126": {
+  "created_at": "2025-10-11T13:39:02Z",
+  "legacy_id": 126,
+  "name": "John Gokongwei Jr.",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c225",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p127": {
+  "created_at": "2025-10-11T13:48:38Z",
+  "legacy_id": 127,
+  "name": "Rebecca Kersch",
+  "origin": "Extracted from TANGGapp news articles",
+  "roles": [
+   {
+    "company_id": "c143",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p128": {
+  "created_at": "2025-10-11T13:52:20Z",
+  "legacy_id": 128,
+  "linkedin": "https://www.linkedin.com/in/dennis-velasco/",
+  "name": "Dennis Velasco",
+  "origin": "Extracted from Prosperna news articles",
+  "roles": [
+   {
+    "company_id": "c34",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p129": {
+  "created_at": "2025-10-11T13:53:14Z",
+  "legacy_id": 129,
+  "name": "Sir Patrick Manson",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c142",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p130": {
+  "created_at": "2025-10-11T13:54:08Z",
+  "legacy_id": 130,
+  "name": "Jotham Ty",
+  "origin": "Extracted from Gappify news articles",
+  "roles": [
+   {
+    "company_id": "c50",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p131": {
+  "created_at": "2025-10-11T13:54:59Z",
+  "legacy_id": 131,
+  "name": "Mel Nava",
+  "origin": "Extracted from 1Export news articles",
+  "roles": [
+   {
+    "company_id": "c10",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p132": {
+  "created_at": "2025-10-11T13:58:45Z",
+  "legacy_id": 132,
+  "name": "Diego Lorenzo",
+  "origin": "Extracted from Pickup Coffee news articles",
+  "roles": [
+   {
+    "company_id": "c33",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p133": {
+  "created_at": "2025-10-11T13:58:45Z",
+  "legacy_id": 133,
+  "name": "Jaime Gonzalez",
+  "origin": "Extracted from Pickup Coffee news articles",
+  "roles": [
+   {
+    "company_id": "c33",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p134": {
+  "created_at": "2025-10-11T13:58:45Z",
+  "legacy_id": 134,
+  "name": "Jamie Fernandez",
+  "origin": "Extracted from Pickup Coffee news articles",
+  "roles": [
+   {
+    "company_id": "c33",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p135": {
+  "created_at": "2025-10-11T14:00:37Z",
+  "legacy_id": 135,
+  "name": "Moses Lo",
+  "origin": "Extracted from Xendit news articles",
+  "roles": [
+   {
+    "company_id": "c41",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p136": {
+  "created_at": "2025-10-11T14:00:37Z",
+  "legacy_id": 136,
+  "name": "Tessa Wijaya",
+  "origin": "Extracted from Xendit news articles",
+  "roles": [
+   {
+    "company_id": "c41",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p137": {
+  "created_at": "2025-10-11T14:01:14Z",
+  "legacy_id": 137,
+  "name": "Justin Arcenas",
+  "origin": "Extracted from RuralNet news articles",
+  "roles": [
+   {
+    "company_id": "c44",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p138": {
+  "created_at": "2025-10-11T14:02:31Z",
+  "legacy_id": 138,
+  "name": "Nina Ellaine Dizon-Cabrera",
+  "origin": "Extracted from Colourette Cosmetics news articles",
+  "roles": [
+   {
+    "company_id": "c35",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p139": {
+  "created_at": "2025-10-11T14:05:55Z",
+  "legacy_id": 139,
+  "name": "Michael Jiang",
+  "origin": "Extracted from Fitscovery news articles",
+  "roles": [
+   {
+    "company_id": "c203",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p140": {
+  "created_at": "2025-10-11T14:29:24Z",
+  "legacy_id": 140,
+  "name": "Nichel Gaba",
+  "origin": "Extracted from PDAX news articles",
+  "roles": [
+   {
+    "company_id": "c274",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p141": {
+  "created_at": "2025-10-11T14:40:11Z",
+  "legacy_id": 141,
+  "name": "Arthur Hayes",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c276",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p142": {
+  "created_at": "2025-10-11T14:40:11Z",
+  "legacy_id": 142,
+  "name": "Ben Delo",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c276",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p143": {
+  "created_at": "2025-10-11T14:40:11Z",
+  "legacy_id": 143,
+  "name": "and Samuel Reed",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c276",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p144": {
+  "created_at": "2025-10-11T14:47:11Z",
+  "legacy_id": 144,
+  "name": "Ray StataMatthew Lorber",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c175",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p145": {
+  "created_at": "2025-10-11T15:28:03Z",
+  "legacy_id": 145,
+  "name": "Dan Wright",
+  "origin": "Extracted from Armada Brands news articles",
+  "roles": [
+   {
+    "company_id": "c13",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p146": {
+  "created_at": "2025-10-11T15:32:20Z",
+  "legacy_id": 146,
+  "name": "Ragde Falcis",
+  "origin": "Extracted from ChatGenie news articles",
+  "roles": [
+   {
+    "company_id": "c334",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p147": {
+  "created_at": "2025-10-11T16:04:31Z",
+  "legacy_id": 147,
+  "name": "Raj Nandwani",
+  "origin": "Extracted from Sourcy website",
+  "roles": [
+   {
+    "company_id": "c139",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p148": {
+  "aliases": [
+   "Kim Yao"
+  ],
+  "created_at": "2025-10-11T16:04:31Z",
+  "legacy_id": 148,
+  "name": "Kimberly Yao",
+  "origin": "Extracted from Sourcy website",
+  "roles": [
+   {
+    "company_id": "c139",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c469",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p149": {
+  "created_at": "2025-10-11T16:09:25Z",
+  "legacy_id": 149,
+  "name": "Amanda D’Ambra",
+  "origin": "Extracted from Arise news articles",
+  "roles": [
+   {
+    "company_id": "c76",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p150": {
+  "created_at": "2025-10-11T16:09:25Z",
+  "legacy_id": 150,
+  "name": "Joan Zhang",
+  "origin": "Extracted from Arise news articles",
+  "roles": [
+   {
+    "company_id": "c76",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p151": {
+  "created_at": "2025-10-11T16:16:26Z",
+  "legacy_id": 151,
+  "linkedin": "https://sg.linkedin.com/in/vicknesh-r-pillay",
+  "name": "Vicknesh R Pillay",
+  "origin": "Extracted from TNB Aura news articles",
+  "roles": [
+   {
+    "company_id": "c349",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p152": {
+  "created_at": "2025-10-11T16:18:53Z",
+  "legacy_id": 152,
+  "name": "Jerome Uy",
+  "origin": "Extracted from MedGrocer news articles",
+  "roles": [
+   {
+    "company_id": "c299",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p153": {
+  "created_at": "2025-10-11T23:33:26Z",
+  "legacy_id": 153,
+  "name": "Bryan Kier",
+  "origin": "Extracted from Soolok Properties, Inc. news articles",
+  "roles": [
+   {
+    "company_id": "c360",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p154": {
+  "created_at": "2025-10-11T23:52:39Z",
+  "legacy_id": 154,
+  "name": "Domíngo RóxasAntonio de Ayala",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c352",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p155": {
+  "created_at": "2025-10-11T23:58:05Z",
+  "legacy_id": 155,
+  "name": "Christian Clapton Edison O.",
+  "origin": "Extracted from Kahero Apps, Inc. news articles",
+  "roles": [
+   {
+    "company_id": "c359",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p156": {
+  "created_at": "2025-10-11T23:58:05Z",
+  "legacy_id": 156,
+  "name": "Melody Paurillo",
+  "origin": "Extracted from Kahero Apps, Inc. news articles",
+  "roles": [
+   {
+    "company_id": "c359",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p157": {
+  "created_at": "2025-10-12T00:05:24Z",
+  "legacy_id": 157,
+  "name": "Arup Maity",
+  "origin": "Extracted from Xamun Technologies, Inc. news articles",
+  "roles": [
+   {
+    "company_id": "c361",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p158": {
+  "created_at": "2025-10-12T00:08:06Z",
+  "legacy_id": 158,
+  "name": "Michael Coombes and James Atkins",
+  "origin": "Web Search",
+  "roles": []
+ },
+ "p159": {
+  "created_at": "2025-10-12T00:21:26Z",
+  "legacy_id": 159,
+  "name": "Tom Kim",
+  "origin": "Extracted from Transportify news articles",
+  "roles": [
+   {
+    "company_id": "c318",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p160": {
+  "created_at": "2025-10-12T00:38:08Z",
+  "legacy_id": 160,
+  "name": "Nigel Lirio",
+  "origin": "Extracted from MedHyve news articles",
+  "roles": [
+   {
+    "company_id": "c28",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p161": {
+  "created_at": "2025-10-12T00:43:05Z",
+  "legacy_id": 161,
+  "linkedin": "https://www.linkedin.com/in/nix-nolledo-84491211/",
+  "name": "Nix Nolledo",
+  "origin": "Extracted from Xurpas news articles",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Co-Founder",
+     "CEO",
+     "President",
+     "Founder"
+    ]
+   },
+   {
+    "company_id": "c669",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p162": {
+  "created_at": "2025-10-12T01:46:29Z",
+  "legacy_id": 162,
+  "name": "Luke Anear",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c374",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p163": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 163,
+  "name": "Charles Oh",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p164": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 164,
+  "name": "Jeffrey Mark Garcia",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p165": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 165,
+  "name": "Elaine Morales",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p166": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 166,
+  "name": "David James Salazar",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p167": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 167,
+  "name": "Jason Magbanua",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p168": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 168,
+  "name": "Liza Laya",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p169": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 169,
+  "name": "Miguel Santos",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p170": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 170,
+  "name": "Jason Uy",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p171": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 171,
+  "name": "Margo Midwinter",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p172": {
+  "created_at": "2025-10-12T01:52:28Z",
+  "legacy_id": 172,
+  "name": "Sophie Rafols",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p173": {
+  "created_at": "2025-10-12T01:53:04Z",
+  "legacy_id": 173,
+  "name": "Bryl Lim",
+  "origin": "Extracted from PocketDevs news articles",
+  "roles": [
+   {
+    "company_id": "c330",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p174": {
+  "created_at": "2025-10-12T01:54:46Z",
+  "legacy_id": 174,
+  "name": "John Dang",
+  "origin": "Extracted from ZipMatch news articles",
+  "roles": [
+   {
+    "company_id": "c326",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p175": {
+  "created_at": "2025-10-12T01:54:46Z",
+  "legacy_id": 175,
+  "name": "Chow Paredes",
+  "origin": "Extracted from ZipMatch news articles",
+  "roles": [
+   {
+    "company_id": "c326",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p177": {
+  "created_at": "2025-10-12T02:24:53Z",
+  "legacy_id": 177,
+  "name": "Georg Steiger",
+  "origin": "Extracted from BillEase news articles",
+  "roles": [
+   {
+    "company_id": "c375",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p178": {
+  "created_at": "2025-10-12T02:24:53Z",
+  "legacy_id": 178,
+  "name": "Huyen Nguyen",
+  "origin": "Extracted from BillEase news articles",
+  "roles": [
+   {
+    "company_id": "c375",
+    "roles": [
+     "COO"
+    ]
+   }
+  ]
+ },
+ "p179": {
+  "created_at": "2025-10-12T02:24:53Z",
+  "legacy_id": 179,
+  "name": "Ritche Weekun",
+  "origin": "Extracted from BillEase news articles",
+  "roles": [
+   {
+    "company_id": "c375",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p180": {
+  "created_at": "2025-10-12T02:24:53Z",
+  "legacy_id": 180,
+  "name": "Garret Go",
+  "origin": "Extracted from BillEase news articles",
+  "roles": [
+   {
+    "company_id": "c375",
+    "roles": [
+     "CFO"
+    ]
+   }
+  ]
+ },
+ "p182": {
+  "created_at": "2025-10-12T03:13:20Z",
+  "legacy_id": 182,
+  "name": "Brian Dy",
+  "origin": "Extracted from Kickstart Ventures news articles",
+  "roles": [
+   {
+    "company_id": "c61",
+    "roles": [
+     "Research Manager"
+    ]
+   }
+  ]
+ },
+ "p183": {
+  "created_at": "2025-10-12T03:13:20Z",
+  "legacy_id": 183,
+  "linkedin": "https://www.linkedin.com/in/joanyao/",
+  "name": "Joan Yao",
+  "origin": "Extracted from Kickstart Ventures news articles",
+  "roles": [
+   {
+    "company_id": "c61",
+    "roles": [
+     "Vice-President of Investments",
+     "General Partner"
+    ]
+   }
+  ]
+ },
+ "p185": {
+  "created_at": "2025-10-12T03:16:31Z",
+  "legacy_id": 185,
+  "name": "Christina Cai",
+  "origin": "Extracted from Lydia AI news articles",
+  "roles": [
+   {
+    "company_id": "c405",
+    "roles": [
+     "Co-Founder",
+     "COO"
+    ]
+   }
+  ]
+ },
+ "p186": {
+  "created_at": "2025-10-12T03:16:31Z",
+  "legacy_id": 186,
+  "name": "Anthony Lee",
+  "origin": "Extracted from Lydia AI news articles",
+  "roles": [
+   {
+    "company_id": "c405",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p187": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 187,
+  "name": "Gian Dela Rama",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c69",
+    "roles": [
+     "Chief Product and AI Officer"
+    ]
+   }
+  ]
+ },
+ "p188": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 188,
+  "name": "Anthony Oundjian",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c413",
+    "roles": [
+     "Managing Director and Senior Partner",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p189": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 189,
+  "name": "Victor Genuino",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c414",
+    "roles": [
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p190": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 190,
+  "name": "Lito Villanueva",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c415",
+    "roles": [
+     "Chief Innovations & Inclusion Officer",
+     "Executive Vice President"
+    ]
+   }
+  ]
+ },
+ "p191": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 191,
+  "name": "Monchito Ibrahim",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c416",
+    "roles": [
+     "Lead Convenor"
+    ]
+   }
+  ]
+ },
+ "p192": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 192,
+  "name": "Dr. Gonzalo Varela",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c417",
+    "roles": [
+     "Lead Economist",
+     "Program Leader"
+    ]
+   }
+  ]
+ },
+ "p193": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 193,
+  "name": "Usec. David Almirol",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c418",
+    "roles": [
+     "Undersecretary for E-Government"
+    ]
+   }
+  ]
+ },
+ "p194": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 194,
+  "name": "Frank Vibar",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c419",
+    "roles": [
+     "Chief Information Officer"
+    ]
+   }
+  ]
+ },
+ "p195": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 195,
+  "name": "Philip Amores",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c420",
+    "roles": [
+     "Vice President for People and Culture"
+    ]
+   }
+  ]
+ },
+ "p196": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 196,
+  "name": "Unni Pillai",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c421",
+    "roles": [
+     "Head of Technology"
+    ]
+   }
+  ]
+ },
+ "p197": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 197,
+  "name": "Dr. Alexander Titov",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c422",
+    "roles": [
+     "Co-founder",
+     "Deputy Secretary General"
+    ]
+   }
+  ]
+ },
+ "p198": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 198,
+  "name": "Pushkar Misra",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c423",
+    "roles": [
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p199": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 199,
+  "name": "Macario S. Fojas",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c424",
+    "roles": [
+     "Co-founder",
+     "President"
+    ]
+   }
+  ]
+ },
+ "p2": {
+  "created_at": "2025-10-11T07:44:50Z",
+  "legacy_id": 2,
+  "linkedin": "https://www.linkedin.com/in/hubert-yap-9b613589/",
+  "name": "Hubert Yap",
+  "roles": [
+   {
+    "company_id": "c70",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "Chief Platform Officer"
+    ]
+   }
+  ]
+ },
+ "p20": {
+  "created_at": "2025-10-11T09:55:03Z",
+  "legacy_id": 20,
+  "name": "Charles Lee",
+  "roles": [
+   {
+    "company_id": "c106",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p200": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 200,
+  "name": "Reynaldo Lugtu",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c425",
+    "roles": [
+     "Founder",
+     "CEO",
+     "CTO"
+    ]
+   }
+  ]
+ },
+ "p201": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 201,
+  "name": "Fleire Castro",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c426",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p202": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 202,
+  "name": "Eli Harrell",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c427",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p203": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 203,
+  "name": "Neelam Gopwani",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c428",
+    "roles": [
+     "President"
+    ]
+   }
+  ]
+ },
+ "p204": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 204,
+  "name": "Jun Padilla",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c429",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p205": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 205,
+  "name": "Mae Rivera-Moreno",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c430",
+    "roles": [
+     "President",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p206": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 206,
+  "name": "Dave Overton",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c431",
+    "roles": [
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p207": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 207,
+  "name": "James Mendoza",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c432",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p208": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 208,
+  "name": "Pia Azarcon",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c433",
+    "roles": [
+     "Director",
+     "Managing Partner Consulting"
+    ]
+   }
+  ]
+ },
+ "p209": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 209,
+  "name": "Ambe Tierro",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c434",
+    "roles": [
+     "Country Managing Director",
+     "Technology Centers Lead"
+    ]
+   }
+  ]
+ },
+ "p21": {
+  "created_at": "2025-10-11T09:55:03Z",
+  "legacy_id": 21,
+  "name": "Jaclyn Tan",
+  "roles": [
+   {
+    "company_id": "c106",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p210": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 210,
+  "name": "Larah Sta. Maria",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c435",
+    "roles": [
+     "Vice President"
+    ]
+   }
+  ]
+ },
+ "p211": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 211,
+  "name": "Sir Winston Malapad",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c436",
+    "roles": [
+     "Talent Acquisition and HR Director for Process Excellence Reporting and Data Analytics"
+    ]
+   }
+  ]
+ },
+ "p212": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 212,
+  "name": "Kherk Roldan",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c438",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p214": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 214,
+  "name": "Ferdinand Gutierrez",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c440",
+    "roles": [
+     "Principal"
+    ]
+   }
+  ]
+ },
+ "p215": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 215,
+  "name": "Gilles Hage",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c441",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p216": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 216,
+  "name": "Cliff Eala",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c442",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p217": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 217,
+  "name": "Marvin Galang",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c443",
+    "roles": [
+     "Co-founder"
+    ]
+   }
+  ]
+ },
+ "p218": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 218,
+  "name": "Kanishka Kumar Sinha",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c444",
+    "roles": [
+     "Top 50 Global AI Leader"
+    ]
+   }
+  ]
+ },
+ "p219": {
+  "created_at": "2025-10-12T03:39:40Z",
+  "legacy_id": 219,
+  "linkedin": "https://www.linkedin.com/in/francovarona/",
+  "name": "Franco Varona",
+  "origin": "Extracted from article: https://sandbox.saascon.ph/",
+  "roles": [
+   {
+    "company_id": "c60",
+    "roles": [
+     "Managing Partner",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p22": {
+  "created_at": "2025-10-11T09:55:03Z",
+  "legacy_id": 22,
+  "name": "Ridwan Hafiz",
+  "roles": [
+   {
+    "company_id": "c106",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p222": {
+  "created_at": "2025-10-12T03:45:10Z",
+  "legacy_id": 222,
+  "name": "Yinglan Tan",
+  "origin": "Extracted from Insignia Ventures Partners news articles",
+  "roles": [
+   {
+    "company_id": "c401",
+    "roles": [
+     "Founding Managing Partner"
+    ]
+   }
+  ]
+ },
+ "p223": {
+  "created_at": "2025-10-12T03:49:08Z",
+  "legacy_id": 223,
+  "name": "James Tristan Mendoza",
+  "origin": "Extracted from MaroonStudios news articles",
+  "roles": [
+   {
+    "company_id": "c432",
+    "roles": [
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p224": {
+  "created_at": "2025-10-12T03:49:08Z",
+  "legacy_id": 224,
+  "name": "Emilio Vicente Gomez",
+  "origin": "Extracted from MaroonStudios news articles",
+  "roles": [
+   {
+    "company_id": "c432",
+    "roles": [
+     "Vice President of Technology"
+    ]
+   }
+  ]
+ },
+ "p225": {
+  "created_at": "2025-10-12T03:57:01Z",
+  "legacy_id": 225,
+  "name": "Toffee Perez",
+  "origin": "Web Search",
+  "roles": [
+   {
+    "company_id": "c361",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p226": {
+  "created_at": "2025-10-12T06:07:13Z",
+  "legacy_id": 226,
+  "name": "Anson Uy",
+  "origin": "Extracted from Sagesoft Solutions news articles",
+  "roles": [
+   {
+    "company_id": "c450",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p227": {
+  "created_at": "2025-10-12T06:12:22Z",
+  "legacy_id": 227,
+  "name": "Rocco Lopez Puno",
+  "origin": "Extracted from TANGGapp news articles",
+  "roles": [
+   {
+    "company_id": "c143",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p228": {
+  "created_at": "2025-10-12T06:35:22Z",
+  "legacy_id": 228,
+  "name": "Ryan Teo",
+  "origin": "Extracted from Dr Clear Aligners news articles",
+  "roles": [
+   {
+    "company_id": "c448",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p229": {
+  "created_at": "2025-10-12T06:35:22Z",
+  "legacy_id": 229,
+  "name": "Kevin Lim",
+  "origin": "Extracted from Dr Clear Aligners news articles",
+  "roles": [
+   {
+    "company_id": "c448",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p23": {
+  "created_at": "2025-10-11T09:55:03Z",
+  "legacy_id": 23,
+  "name": "Xi Liu",
+  "roles": [
+   {
+    "company_id": "c106",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p230": {
+  "created_at": "2025-10-12T06:35:22Z",
+  "legacy_id": 230,
+  "name": "Jayden Cheng",
+  "origin": "Extracted from Dr Clear Aligners news articles",
+  "roles": [
+   {
+    "company_id": "c448",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p232": {
+  "created_at": "2025-10-12T06:51:26Z",
+  "legacy_id": 232,
+  "name": "Macy Castillo",
+  "origin": "Extracted from article: https://www.rappler.com/technology/filipino-startups-forbes-asia-100-watch-list/",
+  "roles": [
+   {
+    "company_id": "c456",
+    "roles": [
+     "Founder",
+     "Leader"
+    ]
+   }
+  ]
+ },
+ "p233": {
+  "created_at": "2025-10-12T06:51:26Z",
+  "legacy_id": 233,
+  "name": "Gus Poston",
+  "origin": "Extracted from article: https://www.rappler.com/technology/filipino-startups-forbes-asia-100-watch-list/",
+  "roles": [
+   {
+    "company_id": "c457",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p234": {
+  "created_at": "2025-10-12T06:51:26Z",
+  "legacy_id": 234,
+  "name": "Nathan Taylor",
+  "origin": "Extracted from article: https://www.rappler.com/technology/filipino-startups-forbes-asia-100-watch-list/",
+  "roles": [
+   {
+    "company_id": "c458",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p235": {
+  "created_at": "2025-10-12T06:51:26Z",
+  "legacy_id": 235,
+  "name": "Jean Henri Lhuillier",
+  "origin": "Extracted from article: https://www.rappler.com/technology/filipino-startups-forbes-asia-100-watch-list/",
+  "roles": [
+   {
+    "company_id": "c458",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p236": {
+  "created_at": "2025-10-12T07:02:48Z",
+  "legacy_id": 236,
+  "name": "Kiyanush Braun",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-invests-in-gorocky",
+  "roles": [
+   {
+    "company_id": "c459",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p237": {
+  "created_at": "2025-10-12T07:02:48Z",
+  "legacy_id": 237,
+  "name": "Joaqui Palana",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-invests-in-gorocky",
+  "roles": [
+   {
+    "company_id": "c459",
+    "roles": [
+     "Chief Commercial Officer"
+    ]
+   }
+  ]
+ },
+ "p239": {
+  "created_at": "2025-10-12T07:03:45Z",
+  "legacy_id": 239,
+  "name": "Amanda Cua",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-q1-2023-update",
+  "roles": [
+   {
+    "company_id": "c468",
+    "roles": [
+     "CEO",
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p24": {
+  "created_at": "2025-10-11T10:00:44Z",
+  "legacy_id": 24,
+  "name": "King Alandy Dy",
+  "roles": [
+   {
+    "company_id": "c22",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ],
+  "title": "CEO"
+ },
+ "p240": {
+  "created_at": "2025-10-12T07:03:45Z",
+  "legacy_id": 240,
+  "name": "Wendy Qian",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-q1-2023-update",
+  "roles": [
+   {
+    "company_id": "c468",
+    "roles": []
+   }
+  ]
+ },
+ "p242": {
+  "created_at": "2025-10-12T07:03:45Z",
+  "legacy_id": 242,
+  "name": "Hsu Ken Ooi",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-q1-2023-update",
+  "roles": [
+   {
+    "company_id": "c106",
+    "roles": [
+     "Managing Partner"
+    ]
+   }
+  ]
+ },
+ "p243": {
+  "created_at": "2025-10-12T07:03:45Z",
+  "legacy_id": 243,
+  "name": "Josef",
+  "origin": "Extracted from article: https://bukoventures.substack.com/p/buko-ventures-q1-2023-update",
+  "roles": [
+   {
+    "company_id": "c471",
+    "roles": []
+   }
+  ]
+ },
+ "p244": {
+  "created_at": "2025-10-12T07:04:34Z",
+  "legacy_id": 244,
+  "name": "Kevin Hoang",
+  "origin": "Extracted from AcadArena news articles",
+  "roles": [
+   {
+    "company_id": "c464",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p245": {
+  "created_at": "2025-10-12T07:04:34Z",
+  "legacy_id": 245,
+  "name": "Ariane Lim",
+  "origin": "Extracted from AcadArena news articles",
+  "roles": [
+   {
+    "company_id": "c464",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p246": {
+  "created_at": "2025-10-12T07:07:06Z",
+  "legacy_id": 246,
+  "name": "Iacopo Rovere",
+  "origin": "Extracted from CloudEats news articles",
+  "roles": [
+   {
+    "company_id": "c469",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p247": {
+  "created_at": "2025-10-12T07:14:26Z",
+  "legacy_id": 247,
+  "name": "Daniel Callaghan",
+  "origin": "Extracted from Veremark news articles",
+  "roles": [
+   {
+    "company_id": "c380",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p248": {
+  "created_at": "2025-10-12T07:17:04Z",
+  "legacy_id": 248,
+  "name": "Peter Thiel",
+  "origin": "Extracted from article: https://medium.com/@backscoop/the-philippines-is-it-seas-next-superstar-economy-5179bf379d6a",
+  "roles": [
+   {
+    "company_id": "c110",
+    "roles": [
+     "Investor"
+    ]
+   }
+  ]
+ },
+ "p249": {
+  "created_at": "2025-10-12T07:17:04Z",
+  "legacy_id": 249,
+  "name": "Justin Mateen",
+  "origin": "Extracted from article: https://medium.com/@backscoop/the-philippines-is-it-seas-next-superstar-economy-5179bf379d6a",
+  "roles": [
+   {
+    "company_id": "c482",
+    "roles": [
+     "Investor"
+    ]
+   }
+  ]
+ },
+ "p25": {
+  "created_at": "2025-10-11T10:00:44Z",
+  "legacy_id": 25,
+  "name": "Rui Aguiar",
+  "roles": [
+   {
+    "company_id": "c22",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ],
+  "title": "CTO"
+ },
+ "p250": {
+  "created_at": "2025-10-12T07:39:09Z",
+  "legacy_id": 250,
+  "name": "Sparky Perreras",
+  "origin": "Extracted from PearlPay news articles",
+  "roles": [
+   {
+    "company_id": "c493",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p253": {
+  "created_at": "2025-10-12T07:59:19Z",
+  "legacy_id": 253,
+  "name": "Victor Rivera",
+  "origin": "Extracted from Avion School news articles",
+  "roles": [
+   {
+    "company_id": "c487",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p254": {
+  "created_at": "2025-10-12T07:59:19Z",
+  "legacy_id": 254,
+  "name": "John Young",
+  "origin": "Extracted from Avion School news articles",
+  "roles": [
+   {
+    "company_id": "c487",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "COO"
+    ]
+   }
+  ]
+ },
+ "p255": {
+  "created_at": "2025-10-12T08:00:07Z",
+  "legacy_id": 255,
+  "name": "JC Bisnar",
+  "origin": "Extracted from Investagrams news articles",
+  "roles": [
+   {
+    "company_id": "c488",
+    "roles": [
+     "Chief Executive Officer",
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p257": {
+  "created_at": "2025-10-12T08:02:34Z",
+  "legacy_id": 257,
+  "name": "Gabriel",
+  "origin": "Extracted from article: https://speedrun.a16z.com/companies/clout-kitchen",
+  "roles": [
+   {
+    "company_id": "c496",
+    "roles": [
+     "Co-Founder",
+     "CTO"
+    ]
+   }
+  ]
+ },
+ "p258": {
+  "aliases": [
+   "Justin",
+   "Justin Banusing"
+  ],
+  "created_at": "2025-10-12T08:04:34Z",
+  "legacy_id": 258,
+  "name": "Justin Gorriceta-Banusing",
+  "origin": "Extracted from Clout Kitchen news articles",
+  "roles": [
+   {
+    "company_id": "c464",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c496",
+    "roles": [
+     "CEO",
+     "Founder",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p259": {
+  "created_at": "2025-10-12T08:04:34Z",
+  "legacy_id": 259,
+  "name": "Marcel Feldkamp",
+  "origin": "Extracted from Clout Kitchen news articles",
+  "roles": [
+   {
+    "company_id": "c496",
+    "roles": [
+     "Co-Founder",
+     "CBO"
+    ]
+   }
+  ]
+ },
+ "p26": {
+  "created_at": "2025-10-11T10:00:44Z",
+  "legacy_id": 26,
+  "name": "Jeff Tan",
+  "roles": [
+   {
+    "company_id": "c22",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ],
+  "title": "COO"
+ },
+ "p260": {
+  "created_at": "2025-10-12T08:12:31Z",
+  "legacy_id": 260,
+  "name": "Steven Cohen",
+  "origin": "Extracted from Point72 news articles",
+  "roles": [
+   {
+    "company_id": "c504",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p261": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 261,
+  "name": "Mike Villareal",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c515",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p262": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 262,
+  "name": "Keisha Lao",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c515",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p263": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 263,
+  "name": "Andie Cruz",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c515",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p264": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 264,
+  "name": "Don Pansacola",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c31",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p265": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 265,
+  "name": "Aldrich Tan",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c31",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p266": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 266,
+  "name": "David Marquez",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c516",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p267": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 267,
+  "name": "Josh Supan",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c516",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p268": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 268,
+  "name": "Joseph Tan",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c517",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p269": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 269,
+  "name": "Emmanuel Rodriguez",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c517",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p27": {
+  "created_at": "2025-10-11T10:00:44Z",
+  "legacy_id": 27,
+  "name": "Jig Young",
+  "roles": [
+   {
+    "company_id": "c22",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ],
+  "title": "CPO"
+ },
+ "p270": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 270,
+  "name": "Jaime Hing",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p271": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 271,
+  "name": "Paul Rivera",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c306",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p273": {
+  "created_at": "2025-10-12T08:14:06Z",
+  "legacy_id": 273,
+  "name": "Danny Castonguay",
+  "origin": "Extracted from article: https://trilz.beehiiv.com/p/9-philippinebased-startups-made-yc?fbclid=IwY2xjawNYQohleHRuA2FlbQIxMQBicmlkETFma3N4aXNhWDJzTnIxMFJYAR6aHaaRDbA0BAtew2ZTIRrdc6k4eAK8d9lbauoIx6oO73AELWBPOi0HdJmFxA_aem_eHlJxQUeo2rAB--D_scL2A",
+  "roles": [
+   {
+    "company_id": "c306",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p274": {
+  "created_at": "2025-10-12T08:22:19Z",
+  "legacy_id": 274,
+  "name": "Mikee Villareal",
+  "origin": "Extracted from MadEats news articles",
+  "roles": [
+   {
+    "company_id": "c515",
+    "roles": [
+     "CEO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p28": {
+  "created_at": "2025-10-11T10:08:02Z",
+  "legacy_id": 28,
+  "name": "Patrick Gentry",
+  "roles": [
+   {
+    "company_id": "c69",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p283": {
+  "created_at": "2025-10-12T08:49:44Z",
+  "legacy_id": 283,
+  "name": "Baltsar Sahlin",
+  "origin": "Extracted from Mynt (Globe Fintech Innovations Inc.) news articles",
+  "roles": [
+   {
+    "company_id": "c492",
+    "roles": [
+     "CEO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p284": {
+  "created_at": "2025-10-12T08:53:09Z",
+  "legacy_id": 284,
+  "name": "Renz Chong",
+  "origin": "Extracted from BreederDAO news articles",
+  "roles": [
+   {
+    "company_id": "c519",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p285": {
+  "created_at": "2025-10-12T08:53:09Z",
+  "legacy_id": 285,
+  "name": "Jeth Ang",
+  "origin": "Extracted from BreederDAO news articles",
+  "roles": [
+   {
+    "company_id": "c519",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p286": {
+  "created_at": "2025-10-12T08:53:09Z",
+  "legacy_id": 286,
+  "name": "Nicolo Odulio",
+  "origin": "Extracted from BreederDAO news articles",
+  "roles": [
+   {
+    "company_id": "c519",
+    "roles": [
+     "Co-Founder",
+     "Smart Contract Expert"
+    ]
+   }
+  ]
+ },
+ "p287": {
+  "created_at": "2025-10-12T08:57:46Z",
+  "legacy_id": 287,
+  "name": "Tjaart van der Walt",
+  "origin": "Extracted from Tyme news articles",
+  "roles": [
+   {
+    "company_id": "c258",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p288": {
+  "created_at": "2025-10-12T08:57:46Z",
+  "legacy_id": 288,
+  "name": "Coen Jonker",
+  "origin": "Extracted from Tyme news articles",
+  "roles": [
+   {
+    "company_id": "c258",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p29": {
+  "created_at": "2025-10-11T10:08:52Z",
+  "legacy_id": 29,
+  "name": "Francis Plaza",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p290": {
+  "created_at": "2025-10-12T09:53:19Z",
+  "legacy_id": 290,
+  "name": "Ma. Cristina A. Roque",
+  "origin": "Extracted from article: https://startupgenome.com/ecosystems/manila",
+  "roles": [
+   {
+    "company_id": "c540",
+    "roles": [
+     "Secretary"
+    ]
+   }
+  ]
+ },
+ "p291": {
+  "created_at": "2025-10-12T10:10:40Z",
+  "legacy_id": 291,
+  "name": "Fernando Jude Garcia",
+  "origin": "Extracted from Xurpas news articles",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "General Manager",
+     "XAIL"
+    ]
+   }
+  ]
+ },
+ "p293": {
+  "created_at": "2025-10-12T10:29:33Z",
+  "legacy_id": 293,
+  "name": "Paul A. Pajo",
+  "origin": "Extracted from Embiggen news articles",
+  "roles": [
+   {
+    "company_id": "c614",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p294": {
+  "created_at": "2025-10-12T10:32:12Z",
+  "legacy_id": 294,
+  "name": "Xavier Marzan",
+  "origin": "Extracted from article: https://embiggengroup.com/embiggen-v/",
+  "roles": [
+   {
+    "company_id": "c492",
+    "roles": [
+     "Former CEO"
+    ]
+   },
+   {
+    "company_id": "c616",
+    "roles": [
+     "Former CEO"
+    ]
+   },
+   {
+    "company_id": "c619",
+    "roles": [
+     "Ex-CEO"
+    ]
+   },
+   {
+    "company_id": "c620",
+    "roles": [
+     "Ex-CorpDev/M&A"
+    ]
+   },
+   {
+    "company_id": "c614",
+    "roles": [
+     "Fintech maestro",
+     "Operator advisor",
+     "Venture builder",
+     "Deal maven"
+    ]
+   },
+   {
+    "company_id": "c671",
+    "roles": [
+     "Leader"
+    ]
+   }
+  ]
+ },
+ "p295": {
+  "created_at": "2025-10-12T10:32:12Z",
+  "legacy_id": 295,
+  "name": "Miguel Testa",
+  "origin": "Extracted from article: https://embiggengroup.com/embiggen-v/",
+  "roles": [
+   {
+    "company_id": "c617",
+    "roles": [
+     "Former VP Engineering-AI"
+    ]
+   },
+   {
+    "company_id": "c618",
+    "roles": [
+     "Software Engineer"
+    ]
+   },
+   {
+    "company_id": "c614",
+    "roles": [
+     "HealthTech & AI Virtuoso"
+    ]
+   }
+  ]
+ },
+ "p296": {
+  "aliases": [
+   "Rolan Marco U. Garcia"
+  ],
+  "created_at": "2025-10-12T10:32:12Z",
+  "legacy_id": 296,
+  "linkedin": "https://sg.linkedin.com/in/rolanmarcogarcia",
+  "name": "Rolan Marco Garcia",
+  "origin": "Extracted from article: https://embiggengroup.com/embiggen-v/",
+  "roles": [
+   {
+    "company_id": "c622",
+    "roles": [
+     "Asia Pacific partner"
+    ]
+   },
+   {
+    "company_id": "c614",
+    "roles": [
+     "Founding CEO",
+     "Innovation Authority",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p297": {
+  "created_at": "2025-10-12T10:34:19Z",
+  "legacy_id": 297,
+  "name": "Amal Enan",
+  "origin": "Extracted from 500 Global news articles",
+  "roles": [
+   {
+    "company_id": "c408",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p298": {
+  "created_at": "2025-10-12T10:34:19Z",
+  "legacy_id": 298,
+  "name": "Mareme Dieng",
+  "origin": "Extracted from 500 Global news articles",
+  "roles": [
+   {
+    "company_id": "c408",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p299": {
+  "created_at": "2025-10-12T12:03:54Z",
+  "legacy_id": 299,
+  "name": "Dr Czarina Saloma-Akpedonu",
+  "origin": "Extracted from Ateneo Business Insights Laboratory for Development news articles",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p3": {
+  "created_at": "2025-10-11T07:44:50Z",
+  "legacy_id": 3,
+  "name": "Ibba Bernardo",
+  "roles": [
+   {
+    "company_id": "c70",
+    "roles": [
+     "Co-Founder",
+     "Founder",
+     "Chief Marketing Officer"
+    ]
+   }
+  ]
+ },
+ "p30": {
+  "created_at": "2025-10-11T10:08:52Z",
+  "legacy_id": 30,
+  "name": "Edwin Lacierda",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p300": {
+  "created_at": "2025-10-12T12:03:54Z",
+  "legacy_id": 300,
+  "name": "Dr Maria Luz Vilches",
+  "origin": "Extracted from Ateneo Business Insights Laboratory for Development news articles",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p301": {
+  "created_at": "2025-10-12T12:03:54Z",
+  "legacy_id": 301,
+  "name": "Dr Roberto Galang",
+  "origin": "Extracted from Ateneo Business Insights Laboratory for Development news articles",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p302": {
+  "created_at": "2025-10-12T12:03:54Z",
+  "legacy_id": 302,
+  "name": "Dr Randy Tuaño",
+  "origin": "Extracted from Ateneo Business Insights Laboratory for Development news articles",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p304": {
+  "aliases": [
+   "Father Roberto Yap SJ"
+  ],
+  "created_at": "2025-10-12T12:05:26Z",
+  "legacy_id": 304,
+  "name": "Fr Roberto Yap SJ",
+  "origin": "Extracted from Ateneo Business Insights Laboratory for Development news articles",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "President"
+    ]
+   },
+   {
+    "company_id": "c626",
+    "roles": [
+     "President, Ateneo de Manila University"
+    ]
+   }
+  ]
+ },
+ "p305": {
+  "created_at": "2025-10-12T12:08:57Z",
+  "legacy_id": 305,
+  "name": "Roberto Galang",
+  "origin": "Extracted from Ateneo de Manila University news articles",
+  "roles": [
+   {
+    "company_id": "c626",
+    "roles": [
+     "Dean, John Gokongwei School of Management"
+    ]
+   }
+  ]
+ },
+ "p306": {
+  "created_at": "2025-10-12T12:08:57Z",
+  "legacy_id": 306,
+  "name": "Ana Tan",
+  "origin": "Extracted from Ateneo de Manila University news articles",
+  "roles": [
+   {
+    "company_id": "c626",
+    "roles": [
+     "Director, Ateneo Center for Social Entrepreneurship"
+    ]
+   }
+  ]
+ },
+ "p307": {
+  "created_at": "2025-10-12T12:08:57Z",
+  "legacy_id": 307,
+  "name": "Jose M. Cruz SJ",
+  "origin": "Extracted from Ateneo de Manila University news articles",
+  "roles": [
+   {
+    "company_id": "c626",
+    "roles": [
+     "Vice President, Ateneo de Manila University"
+    ]
+   }
+  ]
+ },
+ "p308": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 308,
+  "name": "Punit Soni",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p309": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 309,
+  "name": "Jallel Harrati",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "Vice President of Sales"
+    ]
+   }
+  ]
+ },
+ "p31": {
+  "created_at": "2025-10-11T10:08:52Z",
+  "legacy_id": 31,
+  "name": "Jaime Hing III",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p310": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 310,
+  "name": "Jatin Chhugani",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "Vice President of Engineering"
+    ]
+   }
+  ]
+ },
+ "p311": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 311,
+  "name": "Demetra Airaudi",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "Senior Vice President of Marketing"
+    ]
+   }
+  ]
+ },
+ "p312": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 312,
+  "name": "Aden Fine",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "General Counsel"
+    ]
+   }
+  ]
+ },
+ "p313": {
+  "created_at": "2025-10-12T12:11:22Z",
+  "legacy_id": 313,
+  "name": "Jonathan Antonio",
+  "origin": "Extracted from Suki AI news articles",
+  "roles": [
+   {
+    "company_id": "c588",
+    "roles": [
+     "Vice President of Infrastructure"
+    ]
+   }
+  ]
+ },
+ "p314": {
+  "created_at": "2025-10-12T12:36:01Z",
+  "legacy_id": 314,
+  "name": "Jen Bilango",
+  "origin": "Extracted from Coins.ph news articles",
+  "roles": [
+   {
+    "company_id": "c38",
+    "roles": [
+     "PH Country Manager"
+    ]
+   }
+  ]
+ },
+ "p315": {
+  "created_at": "2025-10-12T12:37:42Z",
+  "legacy_id": 315,
+  "linkedin": "https://www.linkedin.com/in/claireongcangco/",
+  "name": "Claire Ongcangco",
+  "origin": "Extracted from article: https://www.tatlerasia.com/power-purpose/wealth/parlon-founder-kristine-claire-ongcangco",
+  "roles": [
+   {
+    "company_id": "c633",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   },
+   {
+    "company_id": "c634",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p316": {
+  "created_at": "2025-10-12T12:37:42Z",
+  "legacy_id": 316,
+  "linkedin": "https://www.linkedin.com/in/mccornejo/",
+  "name": "Miko Cornejo",
+  "origin": "Extracted from article: https://www.tatlerasia.com/power-purpose/wealth/parlon-founder-kristine-claire-ongcangco",
+  "roles": [
+   {
+    "company_id": "c633",
+    "roles": [
+     "Co-Founder",
+     "CTO"
+    ]
+   },
+   {
+    "company_id": "c634",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p317": {
+  "created_at": "2025-10-12T13:43:05Z",
+  "legacy_id": 317,
+  "linkedin": "https://www.linkedin.com/in/jessdemesa/",
+  "name": "Jessica de Mesa-Lim",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c460",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p318": {
+  "created_at": "2025-10-12T13:43:05Z",
+  "legacy_id": 318,
+  "linkedin": "https://ph.linkedin.com/in/victorslim",
+  "name": "Victor Seunglee Lim",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c25",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p319": {
+  "created_at": "2025-10-12T13:48:48Z",
+  "legacy_id": 319,
+  "name": "Dr. Annelle Raphayette T. Chua",
+  "origin": "Extracted from article: https://www.clarity.io/blog/breathe-metro-manila-pushes-for-metro-wide-air-quality-monitoring-using-real-time-data",
+  "roles": [
+   {
+    "company_id": "c647",
+    "roles": [
+     "Head of the Innovation Flagship Program",
+     "Focal for Environmental Quality and Health"
+    ]
+   }
+  ]
+ },
+ "p32": {
+  "created_at": "2025-10-11T10:08:52Z",
+  "legacy_id": 32,
+  "name": "Luis Sia",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p320": {
+  "created_at": "2025-10-12T13:48:48Z",
+  "legacy_id": 320,
+  "name": "Dr. James Bernard Simpas",
+  "origin": "Extracted from article: https://www.clarity.io/blog/breathe-metro-manila-pushes-for-metro-wide-air-quality-monitoring-using-real-time-data",
+  "roles": [
+   {
+    "company_id": "c648",
+    "roles": [
+     "Head of the Air Quality Dynamics Laboratory"
+    ]
+   }
+  ]
+ },
+ "p321": {
+  "created_at": "2025-10-12T13:48:48Z",
+  "legacy_id": 321,
+  "name": "Joseph Benjamin R. Ilagan",
+  "origin": "Extracted from article: https://www.clarity.io/blog/breathe-metro-manila-pushes-for-metro-wide-air-quality-monitoring-using-real-time-data",
+  "roles": [
+   {
+    "company_id": "c627",
+    "roles": [
+     "Director"
+    ]
+   }
+  ]
+ },
+ "p322": {
+  "created_at": "2025-10-12T13:48:48Z",
+  "legacy_id": 322,
+  "name": "Engr. Ethel Garcia",
+  "origin": "Extracted from article: https://www.clarity.io/blog/breathe-metro-manila-pushes-for-metro-wide-air-quality-monitoring-using-real-time-data",
+  "roles": [
+   {
+    "company_id": "c650",
+    "roles": [
+     "Regional Account Manager for SEA and Oceania"
+    ]
+   }
+  ]
+ },
+ "p323": {
+  "created_at": "2025-10-12T14:03:53Z",
+  "legacy_id": 323,
+  "linkedin": "https://www.linkedin.com/in/danielsommer/",
+  "name": "Dan Sommer",
+  "origin": "Extracted from EDGE Tutor news articles",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "CEO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p324": {
+  "created_at": "2025-10-12T14:03:53Z",
+  "legacy_id": 324,
+  "linkedin": "https://www.linkedin.com/in/david-berger-bcre-pro-5a9784266/",
+  "name": "David Berger",
+  "origin": "Extracted from EDGE Tutor news articles",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p325": {
+  "created_at": "2025-10-12T14:03:53Z",
+  "legacy_id": 325,
+  "name": "Jamie Farrell",
+  "origin": "Extracted from EDGE Tutor news articles",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p326": {
+  "created_at": "2025-10-12T14:03:53Z",
+  "legacy_id": 326,
+  "name": "Ahmed Haque",
+  "origin": "Extracted from EDGE Tutor news articles",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p327": {
+  "created_at": "2025-10-12T14:03:53Z",
+  "legacy_id": 327,
+  "name": "Bill Trenchard",
+  "origin": "Extracted from EDGE Tutor news articles",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Board Member"
+    ]
+   }
+  ]
+ },
+ "p328": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 328,
+  "linkedin": "https://ph.linkedin.com/in/cecilia-calvo-lewis-3291bb2b",
+  "name": "Cecilia Calvo-Lewis",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "COO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p329": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 329,
+  "name": "JC Mamigo",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Global Business Development"
+    ]
+   }
+  ]
+ },
+ "p33": {
+  "created_at": "2025-10-11T10:10:41Z",
+  "legacy_id": 33,
+  "name": "Rexy Dorado",
+  "roles": [
+   {
+    "company_id": "c68",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p330": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 330,
+  "name": "Rob Lewis",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Training & Quality"
+    ]
+   }
+  ]
+ },
+ "p331": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 331,
+  "name": "Nadine Delos Reyes",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Tutor Operations"
+    ]
+   }
+  ]
+ },
+ "p332": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 332,
+  "name": "Rose Cabacungan-Balane",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Accounts"
+    ]
+   }
+  ]
+ },
+ "p333": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 333,
+  "name": "Josephine Bacsain",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "People Operations"
+    ]
+   }
+  ]
+ },
+ "p334": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 334,
+  "name": "Sihaf Aakil",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Tech and Product"
+    ]
+   }
+  ]
+ },
+ "p335": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 335,
+  "name": "Marc Anthony Gan",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Finance"
+    ]
+   }
+  ]
+ },
+ "p336": {
+  "created_at": "2025-10-12T14:07:57Z",
+  "legacy_id": 336,
+  "name": "Patrick Cariño",
+  "origin": "Extracted from article: https://www.edgetutor.co/about",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "Lesson Support"
+    ]
+   }
+  ]
+ },
+ "p337": {
+  "created_at": "2025-10-12T14:17:48Z",
+  "legacy_id": 337,
+  "name": "Reymund Rollan",
+  "origin": "Extracted from Growsari news articles",
+  "roles": [
+   {
+    "company_id": "c659",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p338": {
+  "created_at": "2025-10-12T14:17:48Z",
+  "legacy_id": 338,
+  "linkedin": "https://nz.linkedin.com/in/siddharthakongara/?_l=en",
+  "name": "Siddhartha Kongara",
+  "origin": "Extracted from Growsari news articles",
+  "roles": [
+   {
+    "company_id": "c659",
+    "roles": [
+     "Chief Technology Officer"
+    ]
+   }
+  ]
+ },
+ "p339": {
+  "created_at": "2025-10-12T14:22:12Z",
+  "legacy_id": 339,
+  "name": "Marc-Olivier Caillot",
+  "origin": "Extracted from Lhoopa news articles",
+  "roles": [
+   {
+    "company_id": "c542",
+    "roles": [
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p340": {
+  "created_at": "2025-10-12T14:22:12Z",
+  "legacy_id": 340,
+  "name": "Sabrina Tan",
+  "origin": "Extracted from Lhoopa news articles",
+  "roles": [
+   {
+    "company_id": "c542",
+    "roles": [
+     "President",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p341": {
+  "created_at": "2025-10-12T14:32:57Z",
+  "legacy_id": 341,
+  "name": "Marilen Tantamco",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c665",
+    "roles": [
+     "Portfolio Director"
+    ]
+   },
+   {
+    "company_id": "c669",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p342": {
+  "created_at": "2025-10-12T14:32:57Z",
+  "legacy_id": 342,
+  "linkedin": "https://ph.linkedin.com/in/manny-ayala",
+  "name": "Manny Ayala",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c669",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p343": {
+  "created_at": "2025-10-12T14:32:57Z",
+  "legacy_id": 343,
+  "linkedin": "https://www.linkedin.com/in/mellissa-limcaoco-617244/",
+  "name": "Mellissa Limcaoco",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c669",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p344": {
+  "created_at": "2025-10-12T14:32:57Z",
+  "legacy_id": 344,
+  "name": "Jojo Flores",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c672",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p345": {
+  "aliases": [
+   "Dr. David R. Hardoon"
+  ],
+  "created_at": "2025-10-12T14:32:57Z",
+  "legacy_id": 345,
+  "name": "David Hardoon",
+  "origin": "Text Extraction",
+  "roles": [
+   {
+    "company_id": "c673",
+    "roles": [
+     "CEO",
+     "Chief Executive Officer"
+    ]
+   }
+  ]
+ },
+ "p346": {
+  "created_at": "2025-10-12T14:34:01Z",
+  "legacy_id": 346,
+  "linkedin": "https://ph.linkedin.com/in/lance-gokongwei-609357251",
+  "name": "Lance Gokongwei",
+  "origin": "Extracted from GoTyme news articles",
+  "roles": [
+   {
+    "company_id": "c667",
+    "roles": [
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p347": {
+  "created_at": "2025-10-12T14:34:01Z",
+  "legacy_id": 347,
+  "name": "Nate Clarke",
+  "origin": "Extracted from GoTyme news articles",
+  "roles": [
+   {
+    "company_id": "c667",
+    "roles": [
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p348": {
+  "created_at": "2025-10-12T14:34:01Z",
+  "legacy_id": 348,
+  "linkedin": "https://www.linkedin.com/in/albertofgotymebank/",
+  "name": "Albert Tinio",
+  "origin": "Extracted from GoTyme news articles",
+  "roles": [
+   {
+    "company_id": "c667",
+    "roles": [
+     "Co-CEO",
+     "Chief Commercial Officer"
+    ]
+   }
+  ]
+ },
+ "p349": {
+  "created_at": "2025-10-12T14:34:01Z",
+  "legacy_id": 349,
+  "name": "Lhecks De Castro",
+  "origin": "Extracted from GoTyme news articles",
+  "roles": [
+   {
+    "company_id": "c667",
+    "roles": [
+     "Finance Director"
+    ]
+   }
+  ]
+ },
+ "p350": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 350,
+  "name": "Jean-Marc Arbogast",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   },
+   {
+    "company_id": "c674",
+    "roles": [
+     "Country Manager for the Philippines"
+    ]
+   }
+  ]
+ },
+ "p351": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 351,
+  "name": "Paul Santos",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c66",
+    "roles": [
+     "Managing Partner"
+    ]
+   },
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p352": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 352,
+  "name": "Steve Melhuish",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c679",
+    "roles": [
+     "Co-founder"
+    ]
+   },
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p353": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 353,
+  "name": "Ron Hose",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c38",
+    "roles": [
+     "Co-founder"
+    ]
+   },
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p354": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 354,
+  "name": "Suzanne Gaboury",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c683",
+    "roles": [
+     "Director General for Private Sector Operations"
+    ]
+   },
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p355": {
+  "created_at": "2025-10-12T14:39:55Z",
+  "legacy_id": 355,
+  "name": "Suresh Samuel",
+  "origin": "Extracted from article: https://www.lhoopa.com/press/lhoopa-secures-us-80-million-in-equity-and-debt-to-reduce-affordable-housing-backlog-in-southeast-asia",
+  "roles": [
+   {
+    "company_id": "c685",
+    "roles": [
+     "Managing Director",
+     "Head of Fintech Investments"
+    ]
+   },
+   {
+    "company_id": "c542",
+    "roles": [
+     "Partner"
+    ]
+   }
+  ]
+ },
+ "p357": {
+  "created_at": "2025-10-12T14:42:58Z",
+  "legacy_id": 357,
+  "name": "Nicolas Paris",
+  "origin": "Extracted from Aboitiz Data Innovation news articles",
+  "roles": [
+   {
+    "company_id": "c673",
+    "roles": [
+     "Chief Data & Technology Officer"
+    ]
+   }
+  ]
+ },
+ "p358": {
+  "created_at": "2025-10-12T14:49:12Z",
+  "legacy_id": 358,
+  "linkedin": "https://in.linkedin.com/in/chaitanyapeddi",
+  "name": "Chaitanya Peddi",
+  "origin": "Extracted from Darwinbox news articles",
+  "roles": [
+   {
+    "company_id": "c668",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p359": {
+  "created_at": "2025-10-12T14:49:12Z",
+  "legacy_id": 359,
+  "name": "Jayant Paleti",
+  "origin": "Extracted from Darwinbox news articles",
+  "roles": [
+   {
+    "company_id": "c668",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p36": {
+  "created_at": "2025-10-11T10:12:35Z",
+  "legacy_id": 36,
+  "name": "Nishant D’Souza",
+  "roles": [
+   {
+    "company_id": "c20",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p360": {
+  "created_at": "2025-10-12T14:49:12Z",
+  "legacy_id": 360,
+  "name": "Rohit Chennamaneni",
+  "origin": "Extracted from Darwinbox news articles",
+  "roles": [
+   {
+    "company_id": "c668",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p361": {
+  "created_at": "2025-10-12T15:25:27Z",
+  "legacy_id": 361,
+  "linkedin": "https://ph.linkedin.com/in/lvillacin",
+  "name": "Lance Villacin",
+  "origin": "Extracted from article: https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
+  "roles": [
+   {
+    "company_id": "c700",
+    "roles": [
+     "CEO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p362": {
+  "created_at": "2025-10-12T15:25:27Z",
+  "legacy_id": 362,
+  "linkedin": "https://www.linkedin.com/in/kirsten-marini-sy-078a0830a/",
+  "name": "Kirsten Marini Sy",
+  "origin": "Extracted from article: https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
+  "roles": [
+   {
+    "company_id": "c700",
+    "roles": [
+     "Co-Founder",
+     "Chief Product Officer"
+    ]
+   }
+  ]
+ },
+ "p363": {
+  "created_at": "2025-10-13T00:30:14Z",
+  "legacy_id": 363,
+  "linkedin": "https://www.linkedin.com/in/dagondon/",
+  "name": "Niel Dagondon",
+  "origin": "Extracted from Edusuite news articles",
+  "roles": [
+   {
+    "company_id": "c706",
+    "roles": [
+     "Founder",
+     "Chief Executive Officer"
+    ]
+   }
+  ]
+ },
+ "p364": {
+  "created_at": "2025-10-13T00:30:14Z",
+  "legacy_id": 364,
+  "linkedin": "https://www.linkedin.com/in/calenlegaspi/",
+  "name": "Calen Legaspi",
+  "origin": "Extracted from Edusuite news articles",
+  "roles": [
+   {
+    "company_id": "c706",
+    "roles": [
+     "Chief Technology Officer"
+    ]
+   }
+  ]
+ },
+ "p365": {
+  "created_at": "2025-10-13T00:32:47Z",
+  "legacy_id": 365,
+  "linkedin": "https://www.linkedin.com/in/wdamarillo/",
+  "name": "Winston Damarillo",
+  "origin": "Extracted from Talino news articles",
+  "roles": [
+   {
+    "company_id": "c704",
+    "roles": [
+     "Executive Chairman",
+     "Founder",
+     "Executive Chairman of Amihan Global Strategies",
+     "Chief Executive Officer"
+    ]
+   },
+   {
+    "company_id": "c724",
+    "roles": [
+     "President",
+     "Chief Executive Officer"
+    ]
+   },
+   {
+    "company_id": "c723",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p366": {
+  "created_at": "2025-10-13T00:52:49Z",
+  "legacy_id": 366,
+  "linkedin": "https://www.linkedin.com/in/vice-catudio-35368339/",
+  "name": "Vice Catudio",
+  "origin": "Extracted from Higala news articles",
+  "roles": [
+   {
+    "company_id": "c724",
+    "roles": [
+     "President",
+     "Chief Revenue Officer"
+    ]
+   }
+  ]
+ },
+ "p367": {
+  "created_at": "2025-10-13T05:34:29Z",
+  "legacy_id": 367,
+  "name": "Aaron Foo",
+  "origin": "PDF Extraction",
+  "roles": [
+   {
+    "company_id": "c729",
+    "roles": [
+     "Chief Product Officer"
+    ]
+   }
+  ]
+ },
+ "p368": {
+  "created_at": "2025-10-13T05:34:29Z",
+  "legacy_id": 368,
+  "name": "Helen Wong",
+  "origin": "PDF Extraction",
+  "roles": [
+   {
+    "company_id": "c730",
+    "roles": [
+     "Managing Partner"
+    ]
+   }
+  ]
+ },
+ "p369": {
+  "created_at": "2025-10-13T05:34:29Z",
+  "legacy_id": 369,
+  "linkedin": "https://sg.linkedin.com/in/guillem-segarra",
+  "name": "Guillem Segarra",
+  "origin": "PDF Extraction",
+  "roles": [
+   {
+    "company_id": "c731",
+    "roles": [
+     "Principal"
+    ]
+   }
+  ]
+ },
+ "p370": {
+  "created_at": "2025-10-13T05:34:29Z",
+  "legacy_id": 370,
+  "name": "Sherisa Nuesa",
+  "origin": "PDF Extraction",
+  "roles": [
+   {
+    "company_id": "c732",
+    "roles": [
+     "Chairperson"
+    ]
+   }
+  ]
+ },
+ "p371": {
+  "created_at": "2025-10-13T13:01:04Z",
+  "legacy_id": 371,
+  "name": "Candice Wu",
+  "origin": "Extracted from article: https://hiveenergyph.webflow.io/",
+  "roles": []
+ },
+ "p372": {
+  "created_at": "2025-10-13T13:01:04Z",
+  "legacy_id": 372,
+  "name": "Kelly Williams",
+  "origin": "Extracted from article: https://hiveenergyph.webflow.io/",
+  "roles": []
+ },
+ "p373": {
+  "created_at": "2025-10-13T13:01:04Z",
+  "legacy_id": 373,
+  "name": "Koray Okumus",
+  "origin": "Extracted from article: https://hiveenergyph.webflow.io/",
+  "roles": []
+ },
+ "p374": {
+  "created_at": "2025-10-13T14:23:45Z",
+  "legacy_id": 374,
+  "name": "Coy Navarro",
+  "origin": "PDF Extraction",
+  "roles": [
+   {
+    "company_id": "c75",
+    "roles": [
+     "Principal Investment Associate"
+    ]
+   }
+  ]
+ },
+ "p375": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 375,
+  "name": "Kyla Badillo",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c413",
+    "roles": [
+     "Associate",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p376": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 376,
+  "name": "Lance Katigbak",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c413",
+    "roles": [
+     "Principal",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p377": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 377,
+  "name": "Julian Cua",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c413",
+    "roles": [
+     "Managing Director and Partner",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p378": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 378,
+  "name": "Clara Elizalde",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c60",
+    "roles": [
+     "Value Creation Associate",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p379": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 379,
+  "name": "Jelmer Ikink",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c60",
+    "roles": [
+     "Managing Partner",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p38": {
+  "created_at": "2025-10-11T10:13:47Z",
+  "legacy_id": 38,
+  "name": "Henry Motte de la Motte",
+  "roles": [
+   {
+    "company_id": "c19",
+    "roles": [
+     "CEO",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p380": {
+  "created_at": "2025-10-13T15:04:33Z",
+  "legacy_id": 380,
+  "linkedin": "https://www.linkedin.com/in/beamantecon/",
+  "name": "Bea Mantecon",
+  "origin": "Screenshot Extraction",
+  "roles": [
+   {
+    "company_id": "c60",
+    "roles": [
+     "Director of Value Creation",
+     "Author"
+    ]
+   }
+  ]
+ },
+ "p389": {
+  "created_at": "2025-10-14T04:54:45Z",
+  "legacy_id": 389,
+  "name": "Mike Maté",
+  "origin": "Extracted from Kickstart Ventures news articles",
+  "roles": [
+   {
+    "company_id": "c61",
+    "roles": [
+     "Vice-President of Investments",
+     "General Partner"
+    ]
+   },
+   {
+    "company_id": "cx20261215001",
+    "roles": [
+     "Board Member"
+    ]
+   }
+  ],
+  "updated_at": "2026-12-15T07:58:59Z"
+ },
+ "p39": {
+  "created_at": "2025-10-11T10:16:41Z",
+  "legacy_id": 39,
+  "name": "Jesse Manalansan",
+  "roles": [
+   {
+    "company_id": "c51",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p390": {
+  "created_at": "2025-10-14T05:23:43Z",
+  "legacy_id": 390,
+  "linkedin": "https://www.linkedin.com/in/ericmanlunas/",
+  "name": "Eric Manlunas",
+  "origin": "Extracted from BayaniPay news articles",
+  "roles": [
+   {
+    "company_id": "c723",
+    "roles": [
+     "Founder",
+     "Managing Partner"
+    ]
+   }
+  ]
+ },
+ "p391": {
+  "created_at": "2025-10-14T05:29:30Z",
+  "legacy_id": 391,
+  "linkedin": "https://www.linkedin.com/in/ronbaetiong/",
+  "name": "Ron Baetiong",
+  "origin": "Extracted from Podcast Network Asia news articles",
+  "roles": [
+   {
+    "company_id": "c708",
+    "roles": [
+     "Chief Executive Officer",
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p392": {
+  "created_at": "2025-10-14T05:31:51Z",
+  "legacy_id": 392,
+  "name": "Trish Rodriguez",
+  "origin": "Extracted from Taxumo news articles",
+  "roles": [
+   {
+    "company_id": "c698",
+    "roles": [
+     "Marketing Officer"
+    ]
+   }
+  ]
+ },
+ "p393": {
+  "aliases": [
+   "Dexter Ligot - Gordon",
+   "Dexter Gordon"
+  ],
+  "created_at": "2025-10-16T08:00:01Z",
+  "legacy_id": 393,
+  "name": "Dexter Ligot-Gordon",
+  "origin": "Extracted from article: https://technode.global/2023/11/08/filipino-startup-swarm-raises-1-1m-in-pre-seed-funding-round/",
+  "roles": [
+   {
+    "company_id": "c306",
+    "roles": [
+     "Founder"
+    ]
+   },
+   {
+    "company_id": "c439",
+    "roles": [
+     "Co-Founder",
+     "Chief Executive Officer",
+     "Co-founder"
+    ]
+   }
+  ]
+ },
+ "p394": {
+  "created_at": "2025-10-16T08:00:01Z",
+  "legacy_id": 394,
+  "name": "Shiyan Koh",
+  "origin": "Extracted from article: https://technode.global/2023/11/08/filipino-startup-swarm-raises-1-1m-in-pre-seed-funding-round/",
+  "roles": [
+   {
+    "company_id": "c244",
+    "roles": [
+     "General Partner"
+    ]
+   }
+  ]
+ },
+ "p395": {
+  "created_at": "2025-10-16T08:00:01Z",
+  "legacy_id": 395,
+  "name": "Jie Lun Ong",
+  "origin": "Extracted from article: https://technode.global/2023/11/08/filipino-startup-swarm-raises-1-1m-in-pre-seed-funding-round/",
+  "roles": [
+   {
+    "company_id": "c672",
+    "roles": [
+     "Senior Director, Ventures"
+    ]
+   }
+  ]
+ },
+ "p4": {
+  "created_at": "2025-10-11T08:15:09Z",
+  "legacy_id": 4,
+  "name": "Brian Cu",
+  "roles": [
+   {
+    "company_id": "c43",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p40": {
+  "created_at": "2025-10-11T10:16:41Z",
+  "legacy_id": 40,
+  "name": "Earvin Ang",
+  "roles": [
+   {
+    "company_id": "c51",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p400": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 400,
+  "name": "Andre Yap",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c783",
+    "roles": [
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p401": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 401,
+  "name": "Jack Madrid",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c784",
+    "roles": [
+     "Chief Executive Officer",
+     "President",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p402": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 402,
+  "name": "Jojo Concepcion",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c810",
+    "roles": [
+     "Chairman"
+    ]
+   }
+  ]
+ },
+ "p403": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 403,
+  "name": "Jim Ayala",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c786",
+    "roles": [
+     "Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p404": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 404,
+  "name": "Jojo Malolos",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c56",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p405": {
+  "created_at": "2025-10-17T12:20:13Z",
+  "legacy_id": 405,
+  "name": "Barry O'Reilly",
+  "origin": "Extracted from article: https://ignitehouse.vc/100x/",
+  "roles": [
+   {
+    "company_id": "c787",
+    "roles": [
+     "Co-Founder",
+     "CIO"
+    ]
+   }
+  ]
+ },
+ "p408": {
+  "created_at": "2025-10-19T04:48:37Z",
+  "legacy_id": 408,
+  "name": "Francisco Dennis Manzano",
+  "origin": "Extracted from Manila Angel Investors Network (MAIN) news articles",
+  "roles": [
+   {
+    "company_id": "c62",
+    "roles": [
+     "President",
+     "Convenor"
+    ]
+   }
+  ]
+ },
+ "p409": {
+  "created_at": "2025-10-19T04:48:37Z",
+  "legacy_id": 409,
+  "name": "Tina Nepomuceno - Di Cicco",
+  "origin": "Extracted from Manila Angel Investors Network (MAIN) news articles",
+  "roles": [
+   {
+    "company_id": "c62",
+    "roles": [
+     "Trustee",
+     "Board Member",
+     "Committee Chair of Women In Investing"
+    ]
+   }
+  ]
+ },
+ "p41": {
+  "created_at": "2025-10-11T10:17:09Z",
+  "legacy_id": 41,
+  "name": "EJ Arboleda",
+  "roles": [
+   {
+    "company_id": "c698",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p410": {
+  "created_at": "2025-10-19T04:48:37Z",
+  "legacy_id": 410,
+  "name": "Lionel Victor Leonio Belen",
+  "origin": "Extracted from Manila Angel Investors Network (MAIN) news articles",
+  "roles": [
+   {
+    "company_id": "c62",
+    "roles": [
+     "Treasurer",
+     "Executive Director"
+    ]
+   }
+  ]
+ },
+ "p411": {
+  "created_at": "2025-10-19T04:48:37Z",
+  "legacy_id": 411,
+  "name": "Quenby Tiu Go",
+  "origin": "Extracted from Manila Angel Investors Network (MAIN) news articles",
+  "roles": [
+   {
+    "company_id": "c62",
+    "roles": [
+     "Honorary Trustee",
+     "Executive Director"
+    ]
+   }
+  ]
+ },
+ "p412": {
+  "created_at": "2025-10-19T04:53:41Z",
+  "legacy_id": 412,
+  "name": "Joana Alberto",
+  "origin": "Extracted from IGNITE HOUSE OF INNOVATION news articles",
+  "roles": [
+   {
+    "company_id": "c783",
+    "roles": [
+     "Managing Partner"
+    ]
+   }
+  ]
+ },
+ "p413": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 413,
+  "name": "Jonathan Gerard Gurango",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Chairman",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p414": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 414,
+  "name": "Alexander D. Corpuz",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "President",
+     "CFO",
+     "CIO"
+    ]
+   }
+  ]
+ },
+ "p415": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 415,
+  "name": "Atty. Mark Gorriceta",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Corporate Secretary",
+     "Chief Legal Officer"
+    ]
+   }
+  ]
+ },
+ "p416": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 416,
+  "name": "Atty. Ann Camille S. Ecleo",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Interim Chief Compliance Officer",
+     "Interim Chief Risk Officer"
+    ]
+   }
+  ]
+ },
+ "p417": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 417,
+  "name": "Jonathan Jack Madrid",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Independent Director",
+     "President of IBPAP"
+    ]
+   }
+  ]
+ },
+ "p418": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 418,
+  "name": "Christopher P. Monterola",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Independent Director"
+    ]
+   }
+  ]
+ },
+ "p419": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 419,
+  "name": "Raymond Gerard Racaza",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Co-Founder",
+     "Former COO",
+     "Former CEO"
+    ]
+   }
+  ]
+ },
+ "p42": {
+  "created_at": "2025-10-11T10:17:09Z",
+  "legacy_id": 42,
+  "linkedin": "https://www.linkedin.com/in/gingerarboleda/",
+  "name": "Ginger Arboleda",
+  "roles": [
+   {
+    "company_id": "c698",
+    "roles": [
+     "COO"
+    ]
+   }
+  ]
+ },
+ "p420": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 420,
+  "name": "Jose Vicente Colayco",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Former Chief Business Development Officer"
+    ]
+   }
+  ]
+ },
+ "p421": {
+  "created_at": "2025-10-19T05:09:37Z",
+  "legacy_id": 421,
+  "name": "Alfonso Antonio Tagaysay",
+  "roles": [
+   {
+    "company_id": "c777",
+    "roles": [
+     "Former Chief Marketing Officer"
+    ]
+   }
+  ]
+ },
+ "p43": {
+  "created_at": "2025-10-11T10:18:39Z",
+  "legacy_id": 43,
+  "linkedin": "https://www.linkedin.com/in/paulo-campos-7030a660/",
+  "name": "Paulo Campos",
+  "roles": [
+   {
+    "company_id": "c39",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c64",
+    "roles": [
+     "Co-Founder",
+     "Founding Managing Partner",
+     "Angel Investor"
+    ]
+   }
+  ]
+ },
+ "p44": {
+  "created_at": "2025-10-11T10:21:46Z",
+  "legacy_id": 44,
+  "name": "Ögehan Saral",
+  "roles": [
+   {
+    "company_id": "c132",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p45": {
+  "created_at": "2025-10-11T10:33:51Z",
+  "legacy_id": 45,
+  "linkedin": "https://ph.linkedin.com/in/minettenavarrete",
+  "name": "Minette Navarrete",
+  "roles": [
+   {
+    "company_id": "c61",
+    "roles": [
+     "Co-Founder",
+     "President"
+    ]
+   }
+  ]
+ },
+ "p53": {
+  "created_at": "2025-10-11T10:46:18Z",
+  "legacy_id": 53,
+  "linkedin": "https://www.linkedin.com/in/renecuartero/",
+  "name": "Rene Cuartero",
+  "roles": [
+   {
+    "company_id": "c11",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p54": {
+  "created_at": "2025-10-11T10:46:39Z",
+  "legacy_id": 54,
+  "name": "Allen Lau",
+  "roles": [
+   {
+    "company_id": "c40",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p55": {
+  "created_at": "2025-10-11T10:46:39Z",
+  "legacy_id": 55,
+  "name": "Ivan Yuen",
+  "roles": [
+   {
+    "company_id": "c40",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p56": {
+  "created_at": "2025-10-11T10:49:11Z",
+  "legacy_id": 56,
+  "name": "Vinod Khosla",
+  "roles": [
+   {
+    "company_id": "c150",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p57": {
+  "created_at": "2025-10-11T10:49:42Z",
+  "legacy_id": 57,
+  "name": "Pony Ma",
+  "roles": [
+   {
+    "company_id": "c241",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p58": {
+  "created_at": "2025-10-11T10:49:42Z",
+  "legacy_id": 58,
+  "name": "Tony Zhang",
+  "roles": [
+   {
+    "company_id": "c241",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p59": {
+  "created_at": "2025-10-11T10:49:42Z",
+  "legacy_id": 59,
+  "name": "Xu Chenye",
+  "roles": [
+   {
+    "company_id": "c241",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p60": {
+  "created_at": "2025-10-11T10:49:42Z",
+  "legacy_id": 60,
+  "name": "Charles Chen",
+  "roles": [
+   {
+    "company_id": "c241",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p61": {
+  "created_at": "2025-10-11T10:49:42Z",
+  "legacy_id": 61,
+  "name": "Zeng Liqing",
+  "roles": [
+   {
+    "company_id": "c241",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p71": {
+  "created_at": "2025-10-11T11:00:35Z",
+  "legacy_id": 71,
+  "name": "Alexander Friedhoff",
+  "origin": "Extracted from etaily news articles",
+  "roles": [
+   {
+    "company_id": "c21",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p72": {
+  "created_at": "2025-10-11T11:58:57Z",
+  "legacy_id": 72,
+  "linkedin": "https://www.linkedin.com/in/gregkrasnov/",
+  "name": "Greg Krasnov",
+  "origin": "Extracted from Tonik Financial news articles",
+  "roles": [
+   {
+    "company_id": "c88",
+    "roles": [
+     "Founder",
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ]
+ },
+ "p73": {
+  "created_at": "2025-10-11T12:01:15Z",
+  "legacy_id": 73,
+  "name": "Manny V. Pangilinan",
+  "origin": "Extracted from IdeaSpace news articles",
+  "roles": [
+   {
+    "company_id": "c115",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c207",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c93",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p74": {
+  "created_at": "2025-10-11T12:08:06Z",
+  "legacy_id": 74,
+  "name": "Fred Wilson",
+  "origin": "Extracted from Union Square Ventures news articles",
+  "roles": [
+   {
+    "company_id": "c148",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p75": {
+  "created_at": "2025-10-11T12:08:06Z",
+  "legacy_id": 75,
+  "name": "Andrew Weissman",
+  "origin": "Extracted from Union Square Ventures news articles",
+  "roles": [
+   {
+    "company_id": "c148",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p76": {
+  "created_at": "2025-10-11T12:10:50Z",
+  "legacy_id": 76,
+  "name": "Dr. Qutaiba Al Ali",
+  "origin": "Extracted from Yellowfin Capital news articles",
+  "roles": [
+   {
+    "company_id": "c144",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p77": {
+  "created_at": "2025-10-11T12:10:50Z",
+  "legacy_id": 77,
+  "name": "Ali Fouad",
+  "origin": "Extracted from Yellowfin Capital news articles",
+  "roles": [
+   {
+    "company_id": "c144",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p78": {
+  "created_at": "2025-10-11T12:14:01Z",
+  "legacy_id": 78,
+  "name": "Patrick Collison",
+  "origin": "Extracted from Stripe news articles",
+  "roles": [
+   {
+    "company_id": "c108",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p79": {
+  "created_at": "2025-10-11T12:14:01Z",
+  "legacy_id": 79,
+  "name": "John Collison",
+  "origin": "Extracted from Stripe news articles",
+  "roles": [
+   {
+    "company_id": "c108",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p80": {
+  "created_at": "2025-10-11T12:14:41Z",
+  "legacy_id": 80,
+  "name": "Jay Haendler",
+  "origin": "Extracted from Founders Launchpad news articles",
+  "roles": [
+   {
+    "company_id": "c107",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p81": {
+  "created_at": "2025-10-11T12:14:41Z",
+  "legacy_id": 81,
+  "name": "Simon Bauer",
+  "origin": "Extracted from Founders Launchpad news articles",
+  "roles": [
+   {
+    "company_id": "c107",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p82": {
+  "created_at": "2025-10-11T12:14:41Z",
+  "legacy_id": 82,
+  "name": "Thomas Abentung",
+  "origin": "Extracted from Founders Launchpad news articles",
+  "roles": [
+   {
+    "company_id": "c107",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p83": {
+  "created_at": "2025-10-11T12:17:43Z",
+  "legacy_id": 83,
+  "name": "Tim Draper",
+  "origin": "Extracted from Draper Startup House news articles",
+  "roles": [
+   {
+    "company_id": "c191",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p84": {
+  "created_at": "2025-10-11T12:22:34Z",
+  "legacy_id": 84,
+  "name": "Jaemin Park",
+  "origin": "Extracted from Nibertex news articles",
+  "roles": [
+   {
+    "company_id": "c137",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p85": {
+  "created_at": "2025-10-11T12:23:56Z",
+  "legacy_id": 85,
+  "name": "Carlo Delantar",
+  "origin": "Extracted from Gobi Core news articles",
+  "roles": [
+   {
+    "company_id": "c122",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p86": {
+  "created_at": "2025-10-11T12:23:56Z",
+  "legacy_id": 86,
+  "name": "Jason Gaisano",
+  "origin": "Extracted from Gobi Core news articles",
+  "roles": [
+   {
+    "company_id": "c122",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p87": {
+  "created_at": "2025-10-11T12:25:50Z",
+  "legacy_id": 87,
+  "name": "W.A. Hofmeyr",
+  "origin": "Extracted from Naspers news articles",
+  "roles": [
+   {
+    "company_id": "c91",
+    "roles": [
+     "Co-Founder"
+    ]
+   },
+   {
+    "company_id": "c198",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p88": {
+  "created_at": "2025-10-11T12:30:03Z",
+  "legacy_id": 88,
+  "name": "Jeffrey Reyes",
+  "origin": "Extracted from Twala news articles",
+  "roles": [
+   {
+    "company_id": "c204",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p89": {
+  "created_at": "2025-10-11T12:30:03Z",
+  "legacy_id": 89,
+  "name": "Alexander Paul Quinit",
+  "origin": "Extracted from Twala news articles",
+  "roles": [
+   {
+    "company_id": "c204",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p9": {
+  "created_at": "2025-10-11T08:58:35Z",
+  "legacy_id": 9,
+  "name": "Steven A. Cohen",
+  "roles": [
+   {
+    "company_id": "c504",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p90": {
+  "created_at": "2025-10-11T12:30:03Z",
+  "legacy_id": 90,
+  "name": "Edilberto Salvador",
+  "origin": "Extracted from Twala news articles",
+  "roles": [
+   {
+    "company_id": "c204",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p91": {
+  "created_at": "2025-10-11T12:30:03Z",
+  "legacy_id": 91,
+  "name": "Charlie Coroza",
+  "origin": "Extracted from Twala news articles",
+  "roles": [
+   {
+    "company_id": "c204",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p93": {
+  "created_at": "2025-10-11T12:34:07Z",
+  "legacy_id": 93,
+  "name": "Roland",
+  "origin": "Extracted from Kumu news articles",
+  "roles": [
+   {
+    "company_id": "c68",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p94": {
+  "created_at": "2025-10-11T12:46:50Z",
+  "legacy_id": 94,
+  "name": "قتيبة العلي",
+  "origin": "Extracted from The Digital Hotelier news articles",
+  "roles": [
+   {
+    "company_id": "c210",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p95": {
+  "created_at": "2025-10-11T12:49:09Z",
+  "legacy_id": 95,
+  "name": "Ali Partovi",
+  "origin": "Extracted from Ali Partovi news articles",
+  "roles": [
+   {
+    "company_id": "c98",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p97": {
+  "created_at": "2025-10-11T12:52:57Z",
+  "legacy_id": 97,
+  "name": "Saul Molla",
+  "origin": "Extracted from Flowerstore news articles",
+  "roles": [
+   {
+    "company_id": "c49",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ]
+ },
+ "p98": {
+  "created_at": "2025-10-11T12:56:38Z",
+  "legacy_id": 98,
+  "name": "Camille Ang",
+  "origin": "Extracted from Hive Health news articles",
+  "roles": [
+   {
+    "company_id": "c217",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "p99": {
+  "created_at": "2025-10-11T12:56:38Z",
+  "legacy_id": 99,
+  "name": "Jiawen Tang",
+  "origin": "Extracted from Hive Health news articles",
+  "roles": [
+   {
+    "company_id": "c217",
+    "roles": [
+     "Co-Founder",
+     "Founder"
+    ]
+   }
+  ]
+ },
+ "px20261215007": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "K. Don Cornwell",
+  "origin": "crawl:startup.ph",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "cx20261215005",
+    "roles": [
+     "Investor"
+    ]
+   }
+  ],
+  "source_url": "https://www.startup.ph/kicks-crew-raises-15m-led-by-globes-kickstart-ventures-to-take-authentication-beyond-sneakers/"
+ },
+ "px20261215024": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "Sisi Song",
+  "origin": "crawl:startup.ph",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "cx20261215018",
+    "roles": [
+     "Co-Founder",
+     "CEO"
+    ]
+   }
+  ],
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "px20261215026": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "Kevin Han",
+  "origin": "crawl:startup.ph",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "cx20261215018",
+    "roles": [
+     "Co-Founder"
+    ]
+   }
+  ],
+  "source_url": "https://www.startup.ph/everful-raises-48-5m-series-a-co-led-by-vertex-southeast-asia-for-ai-agents-that-source-from-factories/"
+ },
+ "px20261215042": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "Kier Leopando",
+  "origin": "crawl:aipo.ateneo.edu",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "c360",
+    "roles": [
+     "Founder",
+     "President"
+    ]
+   }
+  ],
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "px20261215044": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "Mark Kennedy Bantugon",
+  "origin": "crawl:aipo.ateneo.edu",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "cx20261215036",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ],
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ },
+ "px20261215046": {
+  "created_at": "2026-12-15T07:58:59Z",
+  "name": "Patrick De Guzman",
+  "origin": "crawl:aipo.ateneo.edu",
+  "retrieved": "2026-12-15",
+  "roles": [
+   {
+    "company_id": "cx20261215038",
+    "roles": [
+     "Founder"
+    ]
+   }
+  ],
+  "source_url": "https://aipo.ateneo.edu/post/three-ateneo-incubated-startups-secure-dost-pcieerd-s-startup-grant-fund"
+ }
+}

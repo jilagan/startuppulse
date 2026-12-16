@@ -1,0 +1,38 @@
+{
+ "exported_at": "2026-12-16T08:08:34+00:00",
+ "source": "StartupPulse live artifact 67d53ad8-71d6-4d7a-bbcf-4f0d121d0722",
+ "collections": {
+  "companies": {
+   "count": 739,
+   "last_updated": "2026-12-15T10:33:49.635951Z"
+  },
+  "people": {
+   "count": 347,
+   "last_updated": "2026-12-15T08:00:36.931169Z"
+  },
+  "relations": {
+   "count": 592,
+   "last_updated": "2026-12-15T08:00:37.091493Z"
+  },
+  "sources": {
+   "count": 420,
+   "last_updated": "2026-12-15T08:00:59.974084Z"
+  },
+  "news": {
+   "count": 173,
+   "last_updated": "2026-12-15T08:00:36.861484Z"
+  },
+  "legacylog": {
+   "count": 442,
+   "last_updated": "2026-12-15T07:32:34.656128Z"
+  },
+  "log": {
+   "count": 33,
+   "last_updated": "2026-12-15T08:00:36.736414Z"
+  },
+  "meta": {
+   "count": 1,
+   "last_updated": "2026-12-15T07:32:34.663069Z"
+  }
+ }
+}

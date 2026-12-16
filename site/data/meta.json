@@ -1,0 +1,30 @@
+{
+ "import": {
+  "counts": {
+   "companies": 720,
+   "legacylog": 442,
+   "news": 161,
+   "people": 341,
+   "relations": 577,
+   "sources": 398
+  },
+  "source": "Copied 15 Dec 2026 from BUILD Startup Database (757a0338), which stays frozen as the Case 4 paper record",
+  "types": [
+   "Startup",
+   "VC",
+   "Corporate VC",
+   "Angel",
+   "Accelerator",
+   "Incubator",
+   "Venture Builder",
+   "Ecosystem Builder",
+   "University",
+   "Government",
+   "Corporate",
+   "Bank",
+   "Media",
+   "Association",
+   "Other"
+  ]
+ }
+}
