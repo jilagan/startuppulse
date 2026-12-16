@@ -4,7 +4,7 @@ Open directory of startups, investors, support organisations, people and funding
 
 **Site:** https://jilagan.github.io/startuppulse/
 
-No account or sign-in is needed. The site is static: `site/index.html` reads the JSON files in `site/data/`.
+No account or sign-in is needed. The site is static: `site/index.html` (with `app.js` and `app.css`) is the directory: search, organization and people profiles, funding rounds, map and sources. It reads the JSON files in `site/data/`. The older single-page view is kept at `site/classic.html`.
 
 ## Data
 

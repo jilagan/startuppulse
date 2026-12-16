@@ -1,0 +1,1265 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="description" content="StartupPulse: an open directory of Philippine and Southeast Asian startups, investors, people and funding rounds, with a public source for every fact.">
+</head><body>
+<title>StartupPulse</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Layout: register-style tool. Fixed left index on wide screens, dense tables, one blue for actions. */
+:root{
+  --paper:#F4F6F8; --surface:#FFFFFF; --sunk:#EBEFF3; --ink:#16202B; --ink-2:#4B5867; --ink-3:#7A8696;
+  --line:#D9DFE6; --line-2:#C5CDD7; --accent:#1F4F8F; --accent-ink:#FFFFFF; --accent-soft:#E3EBF6;
+  --warn:#8A5300; --warn-bg:#FBF0DC; --bad:#A3302A; --bad-bg:#FBE7E5; --good:#2D6A3E; --good-bg:#E3F1E6;
+  --t-startup:#227A74; --t-vc:#2C5AA0; --t-cvc:#4B4FA8; --t-angel:#7A4E9C; --t-acc:#B5612A; --t-inc:#A57A12;
+  --t-vb:#7D5A3C; --t-eco:#3F7F3A; --t-uni:#8C2F45; --t-gov:#4F6475; --t-corp:#5E6670; --t-bank:#2E6650;
+  --t-media:#9A3C78; --t-assoc:#6B7230; --t-other:#7E8792;
+  --f-head:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#10161D; --surface:#17202A; --sunk:#1D2834; --ink:#E6EBF0; --ink-2:#AEB8C3; --ink-3:#7F8B98;
+  --line:#2A3644; --line-2:#3A4757; --accent:#7FA8E6; --accent-ink:#0E1620; --accent-soft:#1F3049;
+  --warn:#E8B566; --warn-bg:#3A2B12; --bad:#F09A93; --bad-bg:#3E1E1C; --good:#8FCB9C; --good-bg:#1C3324;
+  --t-startup:#5FC2B9; --t-vc:#7FA8E6; --t-cvc:#9C9FEA; --t-angel:#C29BE0; --t-acc:#E89A64; --t-inc:#E0BC56;
+  --t-vb:#C9A07E; --t-eco:#8ACB84; --t-uni:#E48AA0; --t-gov:#9DB2C4; --t-corp:#A9B1BB; --t-bank:#7CC3A5;
+  --t-media:#E58CC5; --t-assoc:#C4CB7A; --t-other:#A0A9B3; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#10161D; --surface:#17202A; --sunk:#1D2834; --ink:#E6EBF0; --ink-2:#AEB8C3; --ink-3:#7F8B98;
+  --line:#2A3644; --line-2:#3A4757; --accent:#7FA8E6; --accent-ink:#0E1620; --accent-soft:#1F3049;
+  --warn:#E8B566; --warn-bg:#3A2B12; --bad:#F09A93; --bad-bg:#3E1E1C; --good:#8FCB9C; --good-bg:#1C3324;
+  --t-startup:#5FC2B9; --t-vc:#7FA8E6; --t-cvc:#9C9FEA; --t-angel:#C29BE0; --t-acc:#E89A64; --t-inc:#E0BC56;
+  --t-vb:#C9A07E; --t-eco:#8ACB84; --t-uni:#E48AA0; --t-gov:#9DB2C4; --t-corp:#A9B1BB; --t-bank:#7CC3A5;
+  --t-media:#E58CC5; --t-assoc:#C4CB7A; --t-other:#A0A9B3; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{background:var(--paper);color:var(--ink)}
+body{font:15px/1.5 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:28px;font-weight:700;letter-spacing:-.01em}
+h2{font-size:19px;font-weight:600}
+h3{font-size:15px;font-weight:600}
+.num,.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-2)} .faint{color:var(--ink-3)} .small{font-size:13px}
+.label{font-family:var(--f-head);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+
+/* shell */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:10px;
+  display:flex;gap:var(--s-4);align-items:center}
+.brand{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.brand b{font-family:var(--f-head);font-size:18px;font-weight:700;letter-spacing:.01em}
+.brand span{font-family:var(--f-mono);font-size:11px;color:var(--ink-3)}
+.top .search{flex:1;max-width:520px;margin-left:auto}
+.shell{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:calc(100% - 56px)}
+nav.side{border-right:1px solid var(--line);padding-block:var(--s-4);padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:12px;
+  display:flex;flex-direction:column;gap:2px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 57px);align-self:start;height:calc(100vh - 57px)}
+nav.side a{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:4px;color:var(--ink-2);font-size:14px}
+nav.side a:hover{background:var(--sunk);text-decoration:none}
+nav.side a[aria-current="page"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+nav.side a .num{font-size:12px;color:var(--ink-3)}
+nav.side .sep{height:1px;background:var(--line);margin:8px 4px}
+nav.side .foot{margin-top:auto;font-size:12px;color:var(--ink-3);padding:8px 10px}
+main{min-width:0;padding-block:var(--s-5) var(--s-7);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:var(--s-5)}
+@media (max-width:860px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  nav.side{position:static;height:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding-block:6px;
+    padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  nav.side a{white-space:nowrap} nav.side .sep,nav.side .foot{display:none}
+  .top{flex-wrap:wrap} .top .search{max-width:none;flex-basis:100%;margin-left:0}
+}
+
+/* controls */
+input,select,textarea,button{font:inherit;color:inherit}
+input[type=text],input[type=search],input[type=number],input[type=url],input[type=date],select,textarea{
+  background:var(--surface);border:1px solid var(--line-2);border-radius:4px;padding:7px 9px;min-width:0;width:100%}
+textarea{min-height:90px;resize:vertical;line-height:1.45}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);background:var(--surface);border-radius:4px;padding:7px 12px;cursor:pointer;font-size:14px;white-space:nowrap}
+.btn:hover{border-color:var(--ink-3)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.btn.danger{color:var(--bad);border-color:var(--bad)}
+.btn.link{border:0;background:none;padding:0;color:var(--accent)}
+.btn.link.faint{color:var(--ink-3)} .btn.link.faint:hover{color:var(--bad)}
+.btn[disabled]{opacity:.5;cursor:default}
+.row{display:flex;gap:var(--s-2);flex-wrap:wrap;align-items:center}
+.grow{flex:1;min-width:0}
+.filters{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(4,minmax(0,1fr)) auto;gap:var(--s-2);align-items:end}
+.filters label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--ink-3)}
+@media (max-width:860px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters .wide{grid-column:1/-1}}
+.check{display:inline-flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;background:none;padding:8px 14px;border-bottom:2px solid transparent;cursor:pointer;color:var(--ink-2);white-space:nowrap}
+.tabs button[aria-selected="true"]{border-color:var(--accent);color:var(--ink);font-weight:600}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-family:var(--f-head);font-weight:600;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap;background:var(--surface);position:sticky;top:0}
+td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr.click{cursor:pointer} tbody tr.click:hover td{background:var(--sunk)}
+td.r,th.r{text-align:right;white-space:nowrap}
+th button{all:unset;cursor:pointer} th button:hover{color:var(--ink)}
+
+/* badges */
+.badges{display:inline-flex;flex-wrap:wrap;gap:4px}
+.tb{display:inline-flex;align-items:center;gap:5px;font-size:12px;line-height:1;padding:3px 6px 3px 5px;border:1px solid var(--line);border-radius:3px;white-space:nowrap;color:var(--ink-2);background:var(--surface)}
+.tb::before{content:"";width:7px;height:7px;border-radius:1px;background:var(--c,var(--t-other))}
+.chip{display:inline-block;font-size:12px;padding:2px 7px;border-radius:10px;background:var(--sunk);color:var(--ink-2);white-space:nowrap}
+.flag{display:inline-block;font-size:12px;padding:2px 7px;border-radius:3px;background:var(--warn-bg);color:var(--warn)}
+.note{padding:10px 12px;border-radius:4px;background:var(--warn-bg);color:var(--warn);font-size:14px}
+.note.info{background:var(--accent-soft);color:var(--ink)}
+.note.bad{background:var(--bad-bg);color:var(--bad)}
+.note.good{background:var(--good-bg);color:var(--good)}
+
+/* company page */
+.head{display:flex;flex-direction:column;gap:var(--s-2)}
+.head .meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-4);align-items:center;color:var(--ink-2);font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:var(--s-5)}
+@media (max-width:960px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:var(--s-4);display:flex;flex-direction:column;gap:var(--s-3);min-width:0}
+.panel > header{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2)}
+dl.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0;font-size:14px}
+dl.facts dt{color:var(--ink-3)} dl.facts dd{margin:0;overflow-wrap:anywhere}
+.prose{max-width:68ch;margin:0;white-space:pre-wrap}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ul.plain li{padding:8px 0;border-top:1px solid var(--line);display:flex;gap:var(--s-2);justify-content:space-between;align-items:baseline;min-width:0}
+ul.plain li:first-child{border-top:0;padding-top:0}
+ul.plain li > :first-child{min-width:0;overflow-wrap:anywhere}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s-3)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--f-mono);font-weight:500;font-size:16px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-3)}
+.formgrid label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink-2)}
+.formgrid .full{grid-column:1/-1}
+@media (max-width:640px){.formgrid{grid-template-columns:minmax(0,1fr)}}
+.typepick{display:flex;flex-wrap:wrap;gap:6px}
+.typepick label{flex-direction:row!important;align-items:center;gap:5px!important;border:1px solid var(--line);border-radius:3px;padding:4px 8px;color:var(--ink)!important;cursor:pointer}
+
+/* review */
+.rv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start}
+.diff{font-size:13px;display:grid;grid-template-columns:auto 110px minmax(0,1fr);gap:3px 10px;align-items:baseline}
+.diff .old{color:var(--ink-3);text-decoration:line-through}
+.drop{border:1.5px dashed var(--line-2);border-radius:6px;padding:var(--s-5);text-align:center;color:var(--ink-2);background:var(--surface)}
+.drop.over{border-color:var(--accent);background:var(--accent-soft)}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap}
+.thumbs img{height:84px;border:1px solid var(--line);border-radius:4px}
+
+/* map */
+.mapbox{position:relative;background:var(--sunk);border:1px solid var(--line);border-radius:6px;overflow:hidden;height:min(68vh,620px)}
+.mapbox svg{display:block;width:100%;height:100%;touch-action:none}
+.land{fill:var(--surface);stroke:var(--line-2);stroke-width:.5}
+.dot{stroke:var(--surface);stroke-width:1;cursor:pointer}
+.maptip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line-2);border-radius:4px;padding:6px 8px;font-size:13px;max-width:260px}
+.legend{display:flex;flex-wrap:wrap;gap:6px}
+
+.empty{padding:var(--s-6) var(--s-4);text-align:center;color:var(--ink-2);background:var(--surface);border:1px dashed var(--line-2);border-radius:6px}
+.toast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:4px;font-size:14px;z-index:20;max-width:360px}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line-2);border-top-color:var(--accent);border-radius:50%;animation:sp 1s linear infinite;vertical-align:-1px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+.bar{height:8px;background:var(--accent);border-radius:1px;min-width:2px}
+.bars td{vertical-align:middle}
+</style>
+
+<header class="top">
+  <a class="brand" href="#directory"><b>StartupPulse</b></a>
+  <input class="search" id="global-search" type="search" placeholder="Search companies, investors, people" autocomplete="off" aria-label="Search">
+</header>
+<div class="shell">
+  <nav class="side" id="nav" aria-label="Sections">
+    <a href="#directory" data-v="directory"><span>Directory</span><span class="num" id="n-companies"></span></a>
+    <a href="#people" data-v="people"><span>People</span><span class="num" id="n-people"></span></a>
+    <a href="#funding" data-v="funding"><span>Funding rounds</span><span class="num" id="n-rounds"></span></a>
+    <a href="#map" data-v="map"><span>Map</span></a>
+    <div class="sep"></div>
+    <a href="#changes" data-v="changes"><span>Change log</span></a>
+    <a href="#sources" data-v="sources"><span>Source statistics</span></a>
+    <a href="#about" data-v="about"><span>About and data</span></a>
+    <div class="foot" id="foot"></div>
+  </nav>
+  <main><div class="wrap" id="view"></div></main>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="shim.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+"use strict";
+/* ------------------------------------------------------------------ constants */
+const TYPES = ["Startup","VC","Corporate VC","Angel","Accelerator","Incubator","Venture Builder","Ecosystem Builder","University","Government","Corporate","Bank","Media","Association","Other"];
+const TYPE_VAR = {"Startup":"--t-startup","VC":"--t-vc","Corporate VC":"--t-cvc","Angel":"--t-angel","Accelerator":"--t-acc","Incubator":"--t-inc","Venture Builder":"--t-vb","Ecosystem Builder":"--t-eco","University":"--t-uni","Government":"--t-gov","Corporate":"--t-corp","Bank":"--t-bank","Media":"--t-media","Association":"--t-assoc","Other":"--t-other"};
+const INVESTOR_TYPES = new Set(["VC","Corporate VC","Angel","Accelerator","Venture Builder","Government","Bank","Corporate"]);
+const REL_TYPES = ["investment","acquisition","partnership","founding"];
+const NEWS_CATS = ["funding","acquisition","partnership","announcement","event","general"];
+const NEWS_DOMAINS = ["techcrunch.com","inquirer.net","rappler.com","bworldonline.com","philstar.com","mb.com.ph","manilatimes.net","bloomberg.com","reuters.com","e27.co","techinasia.com","dealstreetasia.com","news.abs-cbn.com","gmanetwork.com","businessmirror.com.ph","cnnphilippines.com","forbes.com","medium.com","businessinsider.com","venturebeat.com","technode.com","kr-asia.com"];
+const DEFAULT_RATES = {quick:{in:1,out:5},default:{in:3,out:15},complex:{in:5,out:25}}; // USD per million tokens, editable on the Model calls page
+
+/* ------------------------------------------------------------------ state */
+const S = {
+  db:null, sample:null, user:null, mcp:null, downloads:null, uid:null, canWrite:null,
+  companies:new Map(), people:new Map(), relations:new Map(),
+  loaded:{companies:false,people:false,relations:false}, dbState:"connecting",
+  idx:null, names:{}, rates:DEFAULT_RATES, formOpen:false, pendingRender:false,
+  dir:{q:"",type:"",sector:"",country:"",stage:"",flag:false,sort:"name",dir:1,limit:200},
+};
+
+/* ------------------------------------------------------------------ utils */
+const $ = (s, el=document) => el.querySelector(s);
+const $$ = (s, el=document) => [...el.querySelectorAll(s)];
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s||"").toLowerCase().replace(/\b(inc|incorporated|corp|corporation|co|ltd|limited|llc|pte|pty|plc|gmbh)\b\.?/g,"").replace(/[^a-z0-9]/g,"");
+const nowIso = () => new Date().toISOString();
+const uniq = a => [...new Set(a.filter(x => x !== undefined && x !== null && x !== ""))];
+const list = v => Array.isArray(v) ? v.filter(Boolean) : (v ? [v] : []);
+const safeUrl = u => (typeof u === "string" && /^https:\/\//i.test(u.trim())) ? u.trim() : null;
+const host = u => { try { return new URL(u).hostname.replace(/^www\./,""); } catch { return ""; } };
+function link(u, text){ const s = safeUrl(u); return s ? `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(text || host(s) || s)}</a>` : (u ? `<span class="muted">${esc(text||u)}</span>` : ""); }
+function badge(t){ return `<span class="tb" style="--c:var(${TYPE_VAR[t]||"--t-other"})">${esc(t)}</span>`; }
+function badges(ts){ return `<span class="badges">${list(ts).map(badge).join("")}</span>`; }
+function money(n, cur){ if (n === null || n === undefined || n === "") return ""; const v = Number(n); if (!isFinite(v)) return esc(n);
+  const c = (cur||"USD").toUpperCase(); const a = Math.abs(v);
+  const s = a >= 1e9 ? (v/1e9).toFixed(a%1e9?2:0)+"B" : a >= 1e6 ? (v/1e6).toFixed(a%1e6?1:0)+"M" : a >= 1e3 ? (v/1e3).toFixed(0)+"K" : String(v);
+  return `${c} ${s}`; }
+function fmtDate(s){ if (!s) return ""; const d = String(s).slice(0,10); return d; }
+function fmtTime(s){ if (!s) return ""; try { const d = new Date(s); return d.toISOString().slice(0,16).replace("T"," "); } catch { return String(s); } }
+function toast(msg, ms=3200){ const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, ms); }
+function isArticleUrl(u){
+  if (!u) return false; let p; try { p = new URL(/^https?:/.test(u) ? u : "https://"+u); } catch { return false; }
+  const h = p.hostname.replace(/^www\./,"").toLowerCase();
+  if (NEWS_DOMAINS.some(d => h === d || h.endsWith("."+d))) return true;
+  if (/\/(19|20)\d\d\/\d\d?\//.test(p.pathname)) return true;
+  const seg = p.pathname.split("/").filter(Boolean).pop() || ""; return seg.length > 40 && (seg.match(/-/g)||[]).length >= 4;
+}
+function looksLikeHeadline(n){ n = String(n||"").trim(); return !n || /^(a|an|the)\s+(new|leading|startup|company|platform|firm|local|filipino|philippine)\b/i.test(n) || /\b(raises|launches|announces|acquires|secures|partners with)\b/i.test(n); }
+function cleanTypes(ts){ const out = uniq(list(ts).map(t => TYPES.find(x => x.toLowerCase() === String(t).toLowerCase()) || null)); return out.length ? out : ["Other"]; }
+function parseJSON(text){
+  try { return JSON.parse(text); } catch {}
+  const f = text.match(/```(?:json)?\s*([\s\S]*?)```/); if (f) { try { return JSON.parse(f[1]); } catch {} }
+  const a = text.indexOf("{"), b = text.lastIndexOf("}"); if (a >= 0 && b > a) { try { return JSON.parse(text.slice(a,b+1)); } catch {} }
+  throw {code:"invalid_json", message:"Claude's reply was not valid JSON", text};
+}
+function debounce(fn, ms){ let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
+function hashOf(){ return (location.hash || "#directory").slice(1); }
+function go(h){ if (location.hash !== "#"+h) location.hash = h; else route(); }
+function cname(id){ return S.companies.get(id)?.name || "(removed)"; }
+function clink(id){ const c = S.companies.get(id); return c ? `<a href="#c-${esc(id)}">${esc(c.name)}</a>` : `<span class="faint">removed record</span>`; }
+function plink(id){ const p = S.people.get(id); return p ? `<a href="#p-${esc(id)}">${esc(p.name)}</a>` : `<span class="faint">removed person</span>`; }
+
+/* ------------------------------------------------------------------ indexes */
+function buildIndex(){
+  const byNorm = new Map(), investorsOf = new Map(), portfolioOf = new Map(), acqBy = new Map(), acqOf = new Map(), partners = new Map(), foundedBy = new Map(), founded = new Map(), peopleAt = new Map(), roundsAll = [];
+  const add = (m,k,v) => { if (!m.has(k)) m.set(k,[]); m.get(k).push(v); };
+  for (const [id,c] of S.companies){
+    for (const n of [c.name, ...list(c.aliases)]) { const k = norm(n); if (k) add(byNorm, k, id); }
+    for (const r of list(c.rounds)) roundsAll.push({...r, company_id:id});
+  }
+  for (const [rid,r] of S.relations){
+    if (r.type === "investment"){ add(investorsOf, r.to, {rid, id:r.from, r}); add(portfolioOf, r.from, {rid, id:r.to, r}); }
+    else if (r.type === "acquisition"){ add(acqBy, r.to, {rid, id:r.from, r}); add(acqOf, r.from, {rid, id:r.to, r}); }
+    else if (r.type === "partnership"){ add(partners, r.from, {rid, id:r.to, r}); add(partners, r.to, {rid, id:r.from, r}); }
+    else if (r.type === "founding"){ add(foundedBy, r.to, {rid, id:r.from, r}); add(founded, r.from, {rid, id:r.to, r}); }
+  }
+  for (const [pid,p] of S.people) for (const ro of list(p.roles)) add(peopleAt, ro.company_id, {pid, roles:list(ro.roles)});
+  S.idx = {byNorm, investorsOf, portfolioOf, acqBy, acqOf, partners, foundedBy, founded, peopleAt, roundsAll};
+  S.dups = findDuplicates();
+  $("#n-companies").textContent = S.companies.size || "";
+  $("#n-people").textContent = S.people.size || "";
+  $("#n-rounds").textContent = roundsAll.length || "";
+  ($("#n-dups")||{}).textContent = S.dups.length || "";
+}
+function findCompany(name){ const ids = S.idx?.byNorm.get(norm(name)); return ids && ids[0] ? ids[0] : null; }
+function findPerson(name){ const k = norm(name); for (const [id,p] of S.people) if (norm(p.name) === k || list(p.aliases).some(a => norm(a) === k)) return id; return null; }
+function findDuplicates(){
+  const groups = [], seen = new Set();
+  for (const [k, ids] of S.idx.byNorm){ const u = uniq(ids); if (u.length > 1){ const key = u.slice().sort().join("|"); if (!seen.has(key)){ seen.add(key); groups.push({ids:u, why:"same name"}); } } }
+  // prefix matches such as "Point72" and "Point72 Ventures"
+  const arr = [...S.companies].map(([id,c]) => [id, norm(c.name)]).filter(([,n]) => n.length >= 5).sort((a,b) => a[1].localeCompare(b[1]));
+  for (let i = 0; i < arr.length; i++) for (let j = i+1; j < arr.length && arr[j][1].startsWith(arr[i][1]); j++){
+    const rest = arr[j][1].slice(arr[i][1].length);
+    if (/^(ventures?|capital|capitalpartners|partners|vc|ph|philippines|technologies|tech|group|holdings|india|global|inc)?$/.test(rest)){
+      const key = [arr[i][0],arr[j][0]].sort().join("|"); if (!seen.has(key)){ seen.add(key); groups.push({ids:[arr[i][0],arr[j][0]], why:"one name extends the other"}); } }
+  }
+  return groups;
+}
+
+/* ------------------------------------------------------------------ data layer */
+async function boot(){
+  window.addEventListener("hashchange", () => route(false));
+  $("#global-search").addEventListener("input", debounce(e => { S.dir.q = e.target.value; S.dir.limit = 200; if (hashOf() !== "directory") go("directory"); else renderDirectory(true); }, 180));
+  route();
+  const [db, sample, user, mcp, downloads] = await Promise.all(["db","sample","user","mcp","downloads"].map(n => window.claude?.use ? window.claude.use(n).catch(() => null) : Promise.resolve(null)));
+  Object.assign(S, {db, sample, user, mcp, downloads});
+  scheduleRender();
+  if (user){ try { S.uid = await user.id(); S.canWrite = await user.can("data.write"); } catch {} }
+  if (!db){ S.dbState = "none"; route(); return; }
+  const timer = setTimeout(() => { if (S.dbState === "connecting"){ S.dbState = "slow"; route(); } }, 10000);
+  const sub = (col, key) => db.collection(col).onSnapshot(snap => {
+    S[key] = new Map(snap.docs.map(d => [d.id, d.data()]));
+    if (!snap.metadata.fromCache){ S.loaded[col] = true; }
+    if (Object.values(S.loaded).every(Boolean)){ S.dbState = "ready"; clearTimeout(timer); }
+    buildIndex(); scheduleRender();
+  }, err => { S.dbState = "error:" + err.code; clearTimeout(timer); scheduleRender(); });
+  sub("companies","companies"); sub("people","people"); sub("relations","relations");
+  db.doc("meta/settings").onSnapshot(s => { const d = s.data(); if (d?.rates) S.rates = d.rates; }, () => {});
+  db.doc("meta/import").onSnapshot(s => { S.importMeta = s.data() || null; scheduleRender(); }, () => {});
+}
+function scheduleRender(){
+  if (S.pendingRender) return; S.pendingRender = true;
+  requestAnimationFrame(() => { S.pendingRender = false; if (S.formOpen) { showStaleNote(); if (hashOf() === "add") refreshAddCaps(); return; } route(true); });
+}
+function showStaleNote(){ const n = $("#stale"); if (n && performance.now() - (S.formAt||0) > 2000) n.hidden = false; }
+function canWrite(){ return !!S.db && S.canWrite !== false; }
+function writeGuard(){ if (!S.db){ toast("Sign in to claude.ai to save changes."); return false; } if (S.canWrite === false){ toast("You can view this database but not change it. Ask the owner for Contributor access."); return false; } return true; }
+
+async function logChange(entity, id, name, action, summary, changes){
+  if (!S.db) return;
+  try { await S.db.collection("log").add({at:nowIso(), by:S.uid||null, entity, entity_id:id, entity_name:name||"", action, summary, changes:changes||null}); } catch (e) { console.warn("log failed", e); }
+}
+
+/* Every model call goes through here and is logged with tokens and an estimated cost. */
+async function askClaude(purpose, prompt, {images=null, tier="default", entity_id=null, signal=null} = {}){
+  if (!S.sample) throw {code:"not_granted", message:"Claude is not available in this view."};
+  const t0 = performance.now(); let res = null, err = null;
+  const opts = {modelTier:tier}; if (images && images.length) opts.images = images; if (signal) opts.signal = signal;
+  try { res = await S.sample(prompt, opts); } catch (e) { err = e; }
+  const ms = Math.round(performance.now() - t0);
+  const outText = res?.text || err?.text || "";
+  const tierApplied = res?.modelTierApplied || tier;
+  const inTok = Math.ceil(new TextEncoder().encode(prompt).length / 4) + (images ? images.length * 1600 : 0);
+  const outTok = Math.ceil(outText.length / 4);
+  const rate = S.rates[tierApplied] || DEFAULT_RATES[tierApplied] || DEFAULT_RATES.default;
+  const cost = (inTok * rate.in + outTok * rate.out) / 1e6;
+  const rec = {at:nowIso(), by:S.uid||null, purpose, entity_id, tier_requested:tier, tier_applied:tierApplied, model:res?.modelApplied||null,
+    input_chars:prompt.length, images:images ? images.length : 0, input_tokens_est:inTok, output_chars:outText.length, output_tokens_est:outTok,
+    cost_usd_est:Math.round(cost*1e5)/1e5, ms, ok:!err, error:err ? (err.code||"error") : null, truncated:!!res?.truncated};
+  if (S.db && err?.code !== "cancelled") { try { await S.db.collection("modelcalls").add(rec); } catch (e) { console.warn("call log failed", e); } }
+  if (err) throw err;
+  return {text:res.text, rec};
+}
+function claudeErr(e){
+  const m = {not_granted:"Claude is off for this page. Allow it from the page's permissions to use extraction.", rate_limited:"Too many Claude requests right now. Try again in a few minutes.",
+    invalid_json:"Claude's answer could not be read as data. Try again, or send a shorter source.", prompt_too_large:"The source is too long. Paste a shorter part.",
+    image_rejected:"That image could not be used. Try a PNG or JPEG under 20 MB.", images_unavailable:"Images cannot be sent to Claude from this view.",
+    refused:"Claude declined this source.", session_expired:"Your claude.ai session expired. Sign in again.", sampling_disabled:"Claude is not available on this account."};
+  return m[e?.code] || ("Claude call failed (" + (e?.code || "error") + "). Try again.");
+}
+
+/* ------------------------------------------------------------------ router */
+function route(fromData){
+  const h = hashOf(); const v = $("#view");
+  $$("#nav a").forEach(a => a.toggleAttribute("aria-current", false));
+  const navKey = h.startsWith("c-") ? "directory" : h.startsWith("p-") ? "people" : h;
+  const cur = $(`#nav a[data-v="${navKey}"]`); if (cur) cur.setAttribute("aria-current","page");
+  if (!fromData) { S.formOpen = false; window.scrollTo(0,0); }
+  const foot = $("#foot");
+  foot.textContent = S.dbState === "ready" ? "Public read-only copy." + (S.asOf ? " Data as of " + S.asOf + "." : "") : S.dbState === "none" ? "Not signed in: data unavailable." : S.dbState === "slow" ? "Store not answering yet." : S.dbState.startsWith("error") ? "Store error." : "Connecting…";
+  if (h === "directory") return renderDirectory(fromData);
+  if (h.startsWith("c-")) return renderCompany(h.slice(2), fromData);
+  if (h.startsWith("p-")) return renderPerson(h.slice(2), fromData);
+  if (h === "people") return renderPeople(fromData);
+  if (h === "funding") return renderFunding(fromData);
+  if (h === "map") return renderMap(fromData);
+  if (h === "changes") return renderChanges(fromData);
+  if (h === "sources") return renderSources(fromData);
+  if (h === "about") return renderAbout();
+  v.innerHTML = `<div class="empty">Page not found. <a href="#directory">Open the directory</a>.</div>`;
+}
+function statusBanner(){
+  if (S.dbState === "none") return `<div class="note">The data files could not be loaded. Reload the page to try again.</div>`;
+  if (S.dbState === "slow") return `<div class="note">The data store has not answered yet. What is shown may be incomplete.</div>`;
+  if (S.dbState.startsWith("error")) return `<div class="note bad">The data store returned an error (${esc(S.dbState.slice(6))}). Reload the page to try again.</div>`;
+  const interim = S.importMeta?.status === "interim" && hashOf() === "directory" ? `<div class="note info">${esc(S.importMeta.note || "")} Records shown now come from ${esc(S.importMeta.source || "PDF exports")}.</div>` : "";
+  if (S.canWrite === false) return interim + ``;
+  return interim;
+}
+function loadingRow(cols){ return `<tr><td colspan="${cols}" class="muted"><span class="spin"></span> Loading records…</td></tr>`; }
+
+/* ------------------------------------------------------------------ directory */
+function companyMatches(c, f){
+  if (f.type && !list(c.types).includes(f.type)) return false;
+  if (f.sector && !list(c.sectors).includes(f.sector)) return false;
+  if (f.country && (c.country||"") !== f.country) return false;
+  if (f.stage && (c.stage||"") !== f.stage) return false;
+  if (f.flag && !list(c.flags).length) return false;
+  if (f.q){ const q = f.q.toLowerCase(); const hay = [c.name, ...list(c.aliases), c.description, ...list(c.sectors), c.city, c.country].join(" ").toLowerCase(); if (!hay.includes(q)) return false; }
+  return true;
+}
+function totalFunding(c){ return list(c.rounds).reduce((s,r) => s + ((r.currency||"USD").toUpperCase() === "USD" && isFinite(r.amount) ? Number(r.amount) : 0), 0); }
+function renderDirectory(fromData){
+  const v = $("#view"), f = S.dir;
+  const all = [...S.companies];
+  const opts = (vals) => uniq(vals).sort((a,b) => a.localeCompare(b));
+  const sectors = opts(all.flatMap(([,c]) => list(c.sectors))), countries = opts(all.map(([,c]) => c.country)), stages = opts(all.map(([,c]) => c.stage));
+  let rows = all.filter(([,c]) => companyMatches(c, f));
+  const key = {name:([,c]) => c.name.toLowerCase(), founded:([,c]) => c.year_founded || 0, funding:([,c]) => totalFunding(c), updated:([,c]) => c.updated_at || c.created_at || ""}[f.sort];
+  rows.sort((a,b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * f.dir; });
+  const sel = (id, label, vals, cur) => `<label>${label}<select id="${id}"><option value="">All</option>${vals.map(x => `<option ${x===cur?"selected":""}>${esc(x)}</option>`).join("")}</select></label>`;
+  const head = !fromData || !$("#dir-table");
+  if (head){
+    v.innerHTML = `${statusBanner()}
+    <div class="row"><h1 class="grow">Directory</h1><button class="btn" id="dir-csv">Download CSV</button></div>
+    <div class="filters">
+      <label class="wide">Search<input type="search" id="f-q" value="${esc(f.q)}" placeholder="Name, alias, sector, city"></label>
+      ${sel("f-type","Type",TYPES,f.type)}${sel("f-sector","Sector",sectors,f.sector)}${sel("f-country","Country",countries,f.country)}${sel("f-stage","Stage",stages,f.stage)}
+      <label class="check" style="flex-direction:row;padding-bottom:8px"><input type="checkbox" id="f-flag" ${f.flag?"checked":""}> Needs checking</label>
+    </div>
+    <div class="row small muted"><span id="dir-count"></span></div>
+    <div class="tbl-wrap"><table id="dir-table"><thead><tr>
+      <th><button data-s="name">Name</button></th><th>Type</th><th>Sectors</th><th>Location</th><th class="r"><button data-s="founded">Founded</button></th><th class="r"><button data-s="funding">Disclosed USD</button></th><th>Links</th>
+    </tr></thead><tbody></tbody></table></div>
+    <div class="row" id="dir-more"></div>`;
+    $("#f-q").addEventListener("input", debounce(e => { f.q = e.target.value; $("#global-search").value = f.q; f.limit = 200; renderDirectory(true); }, 150));
+    for (const [id,k] of [["f-type","type"],["f-sector","sector"],["f-country","country"],["f-stage","stage"]]) $("#"+id).addEventListener("change", e => { f[k] = e.target.value; f.limit = 200; renderDirectory(true); });
+    $("#f-flag").addEventListener("change", e => { f.flag = e.target.checked; renderDirectory(true); });
+    $$("#dir-table th button").forEach(b => b.addEventListener("click", () => { if (f.sort === b.dataset.s) f.dir *= -1; else { f.sort = b.dataset.s; f.dir = b.dataset.s === "name" ? 1 : -1; } renderDirectory(true); }));
+  } else {
+    // refresh dropdown options when data changed
+    for (const [id, vals, cur] of [["f-sector",sectors,f.sector],["f-country",countries,f.country],["f-stage",stages,f.stage]]){
+      const s = $("#"+id); if (s && s.options.length - 1 !== vals.length) s.innerHTML = `<option value="">All</option>` + vals.map(x => `<option ${x===cur?"selected":""}>${esc(x)}</option>`).join("");
+    }
+  }
+  $("#dir-csv").onclick = () => downloadCsv(rows);
+  const tb = $("#dir-table tbody");
+  if (!S.loaded.companies && !S.companies.size && S.dbState !== "none"){ tb.innerHTML = loadingRow(7); $("#dir-count").textContent = ""; return; }
+  if (!S.companies.size){ tb.innerHTML = `<tr><td colspan="7"><div class="muted" style="padding:16px 0">No companies yet. Use <a href="#add">Add from source</a> to extract them from an article, PDF or screenshot.</div></td></tr>`; $("#dir-count").textContent=""; $("#dir-more").innerHTML=""; return; }
+  $("#dir-count").textContent = `${rows.length} of ${S.companies.size} records`;
+  tb.innerHTML = rows.slice(0, f.limit).map(([id,c]) => {
+    const fund = totalFunding(c);
+    return `<tr class="click" data-id="${esc(id)}"><td><a href="#c-${esc(id)}">${esc(c.name)}</a>${list(c.aliases).length ? `<div class="small faint">${esc(list(c.aliases).slice(0,3).join(", "))}</div>` : ""}${list(c.flags).length ? ` <span class="flag" title="${esc(list(c.flags).join("; "))}">check</span>` : ""}</td>
+      <td>${badges(c.types)}</td><td class="small">${esc(list(c.sectors).slice(0,3).join(", "))}</td><td class="small">${esc([c.city, c.country].filter(Boolean).join(", "))}</td>
+      <td class="r num">${esc(c.year_founded||"")}</td><td class="r num">${fund ? esc(money(fund,"USD").replace("USD ","")) : ""}</td><td class="small">${c.website ? link(c.website) : ""}</td></tr>`; }).join("") || `<tr><td colspan="7" class="muted">No records match these filters.</td></tr>`;
+  $$("tr.click", tb).forEach(tr => tr.addEventListener("click", e => { if (e.target.closest("a")) return; go("c-" + tr.dataset.id); }));
+  $("#dir-more").innerHTML = rows.length > f.limit ? `<button class="btn" id="more">Show ${Math.min(200, rows.length - f.limit)} more</button>` : "";
+  if ($("#more")) $("#more").onclick = () => { f.limit += 200; renderDirectory(true); };
+}
+async function downloadCsv(rows){
+  const cols = ["name","types","aliases","sectors","country","city","year_founded","stage","website","description"];
+  const q = v => `"${String(v ?? "").replace(/"/g,'""')}"`;
+  const csv = [cols.join(",")].concat(rows.map(([,c]) => cols.map(k => q(Array.isArray(c[k]) ? c[k].join("; ") : c[k])).join(","))).join("\n");
+  if (!S.downloads){ toast("Downloads are not available in this view."); return; }
+  try { await S.downloads.save({filename:"startup-database.csv", data:csv}); } catch (e) { if (e?.code !== "cancelled" && e?.code !== "declined") toast("Download did not start."); }
+}
+
+/* ------------------------------------------------------------------ company page */
+async function getBundle(col, id){ if (!S.db) return null; try { const s = await S.db.doc(`${col}/${id}`).get(); return s.exists ? s.data() : null; } catch { return null; } }
+function relList(items, empty){
+  if (!items?.length) return `<p class="small faint">${empty}</p>`;
+  return `<ul class="plain">${items.map(x => { const o = S.companies.get(x.id); return `<li><span>${clink(x.id)} ${o ? badges(o.types) : ""}${x.r?.date ? ` <span class="small faint num">${esc(fmtDate(x.r.date))}</span>` : ""}</span>
+    <span class="row small">${x.r?.source_url ? link(x.r.source_url,"source") : ""}${canWrite() ? `<button class="btn link small faint" data-delrel="${esc(x.rid)}" aria-label="Remove link to ${esc(cname(x.id))}">remove</button>` : ""}</span></li>`; }).join("")}</ul>`;
+}
+function renderCompany(id, fromData){
+  const v = $("#view"), c = S.companies.get(id);
+  if (!c){
+    v.innerHTML = S.loaded.companies || S.dbState === "none" ? `${statusBanner()}<div class="empty">This record does not exist. It may have been merged into another one. <a href="#directory">Back to the directory</a>.</div>` : `<div class="empty"><span class="spin"></span> Loading…</div>`;
+    return;
+  }
+  if (fromData && S.formOpen) return;
+  const ix = S.idx, inv = ix.investorsOf.get(id)||[], port = ix.portfolioOf.get(id)||[], acqBy = ix.acqBy.get(id)||[], acqOf = ix.acqOf.get(id)||[], prt = ix.partners.get(id)||[], fby = ix.foundedBy.get(id)||[], fnd = ix.founded.get(id)||[], ppl = ix.peopleAt.get(id)||[];
+  const isInv = list(c.types).some(t => INVESTOR_TYPES.has(t) && t !== "Corporate" && t !== "Government" && t !== "Bank") || port.length > 0;
+  const roundInvestors = uniq(list(c.rounds).flatMap(r => list(r.investors).map(i => i.id ? null : i.name))).filter(n => !inv.some(x => norm(cname(x.id)) === norm(n)));
+  const vs = c.vc_stats || {};
+  const fact = (k, val) => val ? `<dt>${k}</dt><dd>${val}</dd>` : "";
+  const loc = [c.address, c.city, c.region, c.country].filter(Boolean).join(", ");
+  v.innerHTML = `${statusBanner()}
+  <div class="head">
+    <div class="row small"><a href="#directory">Directory</a><span class="faint">/</span><span class="faint">${esc(c.name)}</span></div>
+    <div class="row"><h1 class="grow">${esc(c.name)}</h1>
+      ${canWrite() ? `<button class="btn" id="c-edit">Edit</button><a class="btn" href="#add" id="c-enrich">Add source about it</a>` : ""}</div>
+    <div class="meta">${badges(c.types)}${list(c.aliases).length ? `<span>Also known as ${esc(list(c.aliases).join(", "))}</span>` : ""}${c.year_founded ? `<span>Founded <span class="num">${esc(c.year_founded)}</span></span>` : ""}${loc ? `<span>${esc(loc)}</span>` : ""}</div>
+    ${list(c.flags).map(fl => `<div class="note small">${esc(fl)}</div>`).join("")}
+  </div>
+  <div class="cols">
+    <div style="display:flex;flex-direction:column;gap:var(--s-5);min-width:0">
+      <section class="panel"><header><h2>Profile</h2></header>
+        ${c.description ? `<p class="prose">${esc(c.description)}</p>` : `<p class="faint small">No description yet.</p>`}
+        <dl class="facts">
+          ${fact("Sectors", esc(list(c.sectors).join(", ")))}${fact("Stage", esc(c.stage))}${fact("Valuation", c.valuation ? esc(money(c.valuation,"USD")) : "")}
+          ${fact("Disclosed funding", totalFunding(c) ? `<span class="num">${esc(money(totalFunding(c),"USD"))}</span> <span class="faint small">USD rounds only</span>` : "")}
+          ${fact("Website", c.website ? link(c.website) : "")}${fact("Email", c.email ? `<span class="mono small">${esc(c.email)}</span>` : "")}${fact("Phone", esc(c.phone))}
+          ${fact("LinkedIn", c.linkedin ? link(c.linkedin,"LinkedIn page") : "")}${fact("Facebook", c.facebook ? link(c.facebook,"Facebook page") : "")}
+          ${fact("Coordinates", isFinite(c.lat) && isFinite(c.lng) && c.lat !== null ? `<span class="num">${Number(c.lat).toFixed(4)}, ${Number(c.lng).toFixed(4)}</span> <a href="#map">map</a>` : "")}
+        </dl>
+      </section>
+      ${provenancePanel(c)}
+      ${(c.thesis||c.mission||c.vision||c.target_market||c.financials||list(c.board).length||list(c.customers).length) ? `<section class="panel"><header><h2>Business details</h2></header><dl class="facts">
+        ${fact("Investment thesis", esc(c.thesis))}${fact("Mission", esc(c.mission))}${fact("Vision", esc(c.vision))}${fact("Target market", esc(c.target_market))}
+        ${fact("Financials", esc(typeof c.financials === "object" ? Object.entries(c.financials||{}).filter(([,x]) => x && x !== "None").map(([k,x]) => k.replace(/_/g," ")+": "+x).join("; ") : c.financials))}
+        ${fact("Board", esc(list(c.board).map(x => typeof x === "object" ? x.name||JSON.stringify(x) : x).join(", ")))}${fact("Customers", esc(list(c.customers).map(x => typeof x === "object" ? x.name||JSON.stringify(x) : x).join(", ")))}
+      </dl></section>` : ""}
+      ${Object.keys(vs).length ? `<section class="panel"><header><h2>Investor statistics</h2></header><div class="stat-grid">
+        ${[["Assets under management",vs.aum],["Fund size",vs.fund_size],["Typical check",vs.check_size],["Deals per year",vs.per_year],["Exits",vs.exits]].filter(([,x]) => x).map(([k,x]) => `<div class="stat"><span class="label">${k}</span><b>${esc(x)}</b></div>`).join("")}</div>
+        ${list(vs.stages).length ? `<div class="row small"><span class="faint">Stages</span>${list(vs.stages).map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>` : ""}
+        ${list(vs.regions).length ? `<div class="row small"><span class="faint">Regions</span>${list(vs.regions).map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>` : ""}
+        ${list(vs.notable_exits).length ? `<div class="small"><span class="faint">Notable exits:</span> ${esc(list(vs.notable_exits).map(x => typeof x === "object" ? x.name||"" : x).join(", "))}</div>` : ""}
+      </section>` : ""}
+      <section class="panel"><header><h2>Funding rounds</h2>${canWrite() ? `<button class="btn link" id="r-add">Add round</button>` : ""}</header>
+        ${list(c.rounds).length ? `<div class="tbl-wrap"><table><thead><tr><th>Round</th><th>Date</th><th class="r">Amount</th><th>Investors</th><th>Source</th>${canWrite()?"<th></th>":""}</tr></thead><tbody>
+          ${list(c.rounds).map((r,i) => `<tr><td>${esc(r.name)}</td><td class="num">${esc(fmtDate(r.date))}</td><td class="r num">${esc(money(r.amount, r.currency))}</td>
+            <td class="small">${list(r.investors).map(x => x.id && S.companies.has(x.id) ? clink(x.id) : esc(x.name)).join(", ")}</td><td class="small">${roundSource(r)}</td>${canWrite()?`<td><button class="btn link small" data-delround="${i}">remove</button></td>`:""}</tr>`).join("")}
+        </tbody></table></div>` : `<p class="small faint">No rounds recorded.</p>`}
+        <div id="r-form"></div>
+      </section>
+      <section class="panel" id="news-panel"><header><h2>News</h2><span class="small faint" id="news-count"></span></header><div id="news-body"><span class="spin"></span></div></section>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:var(--s-5);min-width:0">
+      <section class="panel"><header><h2>${isInv ? "Partners and team" : "Key people"}</h2></header>
+        ${ppl.length ? `<ul class="plain">${ppl.map(x => `<li><span>${plink(x.pid)}</span><span class="badges">${x.roles.map(r => `<span class="chip">${esc(r)}</span>`).join("")}</span></li>`).join("")}</ul>` : `<p class="small faint">No people linked.</p>`}
+      </section>
+      <section class="panel"><header><h2>Relationships</h2>${canWrite() ? `<button class="btn link" id="rel-add">Add</button>` : ""}</header>
+        <div id="rel-form"></div>
+        ${port.length || isInv ? `<div><div class="label">Portfolio (${port.length})</div>${relList(port, "No portfolio companies recorded.")}</div>` : ""}
+        <div><div class="label">Investors (${inv.length})</div>${relList(inv, "No investors recorded.")}
+          ${roundInvestors.length ? `<p class="small muted">Named in rounds but not in the database: ${esc(roundInvestors.join(", "))}</p>` : ""}</div>
+        ${acqOf.length ? `<div><div class="label">Acquired</div>${relList(acqOf,"")}</div>` : ""}
+        ${acqBy.length ? `<div><div class="label">Acquired by</div>${relList(acqBy,"")}</div>` : ""}
+        ${fby.length ? `<div><div class="label">Set up by</div>${relList(fby,"")}</div>` : ""}
+        ${fnd.length ? `<div><div class="label">Set up</div>${relList(fnd,"")}</div>` : ""}
+        <div><div class="label">Partners (${prt.length})</div>${relList(prt, "No partnerships recorded.")}</div>
+      </section>
+      <section class="panel"><header><h2>Sources</h2></header><div id="src-body"><span class="spin"></span></div></section>
+      <section class="panel"><header><h2>History</h2></header><div id="hist-body"><span class="spin"></span></div></section>
+      ${canWrite() ? `<section class="panel"><header><h2>Remove record</h2></header><p class="small muted">Deletes this record and its links. Merge it instead if it duplicates another record.</p><div class="row" id="del-area"><button class="btn danger" id="c-del">Delete ${esc(c.name)}</button></div></section>` : ""}
+    </div>
+  </div>`;
+  // lazy sections
+  loadNews(id); loadSources(id); loadHistory("company", id);
+  if (canWrite()){
+    $("#c-edit").onclick = () => editCompany(id);
+    $("#c-enrich").onclick = () => { S.addTarget = id; };
+    $("#r-add").onclick = () => roundForm(id);
+    $("#rel-add").onclick = () => relForm(id);
+    $$("[data-delrel]").forEach(b => b.onclick = () => deleteRelation(b.dataset.delrel));
+    $$("[data-delround]").forEach(b => b.onclick = () => deleteRound(id, Number(b.dataset.delround)));
+    $("#c-del").onclick = () => { $("#del-area").innerHTML = `<span class="small">This cannot be undone.</span><button class="btn danger" id="c-del2">Yes, delete</button><button class="btn" id="c-del0">Cancel</button>`; $("#c-del0").onclick = () => renderCompany(id); $("#c-del2").onclick = () => deleteCompany(id); };
+  }
+}
+async function loadNews(id){
+  const b = await getBundle("news", id); const body = $("#news-body"); if (!body) return;
+  const items = list(b?.items); $("#news-count").textContent = items.length ? `${items.length} articles` : "";
+  const cats = uniq(items.map(x => x.category));
+  let cat = "";
+  const draw = () => { const rows = items.filter(x => !cat || x.category === cat);
+    $("#news-list").innerHTML = rows.slice(0,60).map(x => `<li><span><span class="chip">${esc(x.category||"general")}</span> ${link(x.url, x.title || x.url)}${x.summary ? `<div class="small muted">${esc(x.summary)}</div>` : ""}</span><span class="small faint num" style="white-space:nowrap">${esc(fmtDate(x.published || x.added))}<br>${esc(x.source || host(x.url))}</span></li>`).join("") || `<li class="faint small">No articles in this category.</li>`; };
+  body.innerHTML = `${cats.length > 1 ? `<div class="tabs" id="news-tabs"><button aria-selected="true" data-c="">All</button>${cats.map(c => `<button data-c="${esc(c)}">${esc(c)}</button>`).join("")}</div>` : ""}
+    ${items.length ? `<ul class="plain" id="news-list"></ul>` : `<p class="small faint">No news saved. Articles added through <a href="#add">Add from source</a> appear here.</p>`}
+    ${canWrite() ? `<details><summary class="small">Add an article by hand</summary><div class="formgrid" style="margin-top:8px">
+      <label class="full">Title<input type="text" id="na-title"></label><label>Link<input type="url" id="na-url" placeholder="https://"></label>
+      <label>Category<select id="na-cat">${NEWS_CATS.map(c => `<option>${c}</option>`).join("")}</select></label><label>Published<input type="date" id="na-date"></label>
+      <label class="full">Summary<textarea id="na-sum"></textarea></label><div><button class="btn primary" id="na-save">Save article</button></div></div></details>` : ""}`;
+  if (items.length) draw();
+  $$("#news-tabs button").forEach(t => t.onclick = () => { $$("#news-tabs button").forEach(x => x.setAttribute("aria-selected","false")); t.setAttribute("aria-selected","true"); cat = t.dataset.c; draw(); });
+  if ($("#na-save")) $("#na-save").onclick = async () => {
+    if (!writeGuard()) return; const title = $("#na-title").value.trim(); if (!title){ toast("Give the article a title."); return; }
+    const item = {id:"n"+Date.now(), title, url:$("#na-url").value.trim()||null, summary:$("#na-sum").value.trim()||null, category:$("#na-cat").value, published:$("#na-date").value||null, added:nowIso(), source:host($("#na-url").value)||null};
+    await appendBundle("news", id, [item]); await logChange("company", id, cname(id), "update", `Added news article: ${title}`); toast("Article saved"); loadNews(id);
+  };
+}
+async function appendBundle(col, id, items){
+  const ref = S.db.doc(`${col}/${id}`); const s = await ref.get(); const cur = s.exists ? list(s.data().items) : [];
+  const urls = new Set(cur.map(x => x.url).filter(Boolean));
+  const add = items.filter(x => !x.url || !urls.has(x.url));
+  if (!add.length) return 0;
+  await ref.set({...(s.exists ? s.data() : {}), company_id:id, items:add.concat(cur)});
+  return add.length;
+}
+async function loadSources(id){
+  const b = await getBundle("sources", id); const body = $("#src-body"); if (!body) return;
+  const items = list(b?.items);
+  body.innerHTML = items.length ? `<ul class="plain">${items.slice(0,40).map(x => `<li><span class="small">${x.url ? link(x.url, x.title || x.url) : esc(x.title || "Pasted source")}</span><span class="small faint" style="white-space:nowrap">${esc(x.type||"")} ${esc(fmtDate(x.at))}</span></li>`).join("")}</ul>` : `<p class="small faint">No sources recorded.</p>`;
+}
+async function loadHistory(entity, id){
+  const body = $("#hist-body"); if (!body) return;
+  let recent = [], legacy = null;
+  if (S.db){ try { const q = await S.db.collection("log").where("entity_id","==",id).get(); recent = q.docs.map(d => d.data()).sort((a,b) => (b.at||"").localeCompare(a.at||"")); } catch {} legacy = await getBundle("legacylog", id); }
+  const names = await userNames(recent.map(r => r.by));
+  const old = list(legacy?.items);
+  if (!$("#hist-body")) return;
+  body.innerHTML = (recent.length ? `<ul class="plain">${recent.slice(0,40).map(r => `<li><span class="small">${esc(r.summary)}</span><span class="small faint" style="white-space:nowrap">${esc(names[r.by] || (r.by ? "Someone" : "Import"))}<br><span class="num">${esc(fmtTime(r.at))}</span></span></li>`).join("")}</ul>` : `<p class="small faint">No edits since the move from the old app.</p>`)
+   + (old.length ? `<details><summary class="small">${old.length} entries from the old app</summary><ul class="plain" style="margin-top:8px">${old.slice(0,80).map(r => `<li><span class="small">${esc(r.text)}</span><span class="small faint num" style="white-space:nowrap">${esc(fmtTime(r.at))}</span></li>`).join("")}</ul></details>` : "");
+}
+async function userNames(ids){
+  ids = uniq(ids).filter(x => !S.names[x]);
+  if (ids.length && S.user?.profiles){ try { const ps = await S.user.profiles(ids.slice(0,64)); for (const [k,p] of Object.entries(ps)) S.names[k] = p.name || "Someone"; } catch {} }
+  return S.names;
+}
+
+/* edit company */
+function fieldInput(id, label, val, type="text", cls=""){ return `<label class="${cls}">${label}<input type="${type}" id="${id}" value="${esc(val ?? "")}"></label>`; }
+function editCompany(id){
+  const c = S.companies.get(id); S.formOpen = true; S.formAt = performance.now(); const vs = c.vc_stats || {};
+  $("#view").innerHTML = `<div class="row small"><a href="#c-${esc(id)}">${esc(c.name)}</a><span class="faint">/ edit</span></div>
+  <h1>Edit ${esc(c.name)}</h1><div class="note info" id="stale" hidden>Someone else changed the data while you were editing. Your save keeps your values for the fields shown here.</div>
+  <section class="panel"><div class="formgrid">
+    ${fieldInput("e-name","Name",c.name,"text","full")}
+    <div class="full"><div class="small muted" style="margin-bottom:4px">Type (pick all that apply)</div><div class="typepick">${TYPES.map(t => `<label><input type="checkbox" value="${esc(t)}" ${list(c.types).includes(t)?"checked":""}> ${esc(t)}</label>`).join("")}</div></div>
+    ${fieldInput("e-aliases","Aliases (comma separated)",list(c.aliases).join(", "),"text","full")}
+    <label class="full">Description<textarea id="e-description">${esc(c.description||"")}</textarea></label>
+    ${fieldInput("e-sectors","Sectors (comma separated)",list(c.sectors).join(", "))}${fieldInput("e-stage","Funding stage",c.stage)}
+    ${fieldInput("e-year_founded","Year founded",c.year_founded,"number")}${fieldInput("e-valuation","Valuation (USD)",c.valuation,"number")}
+    ${fieldInput("e-website","Website (home page only)",c.website,"url")}${fieldInput("e-email","Email",c.email)}
+    ${fieldInput("e-linkedin","LinkedIn",c.linkedin,"url")}${fieldInput("e-facebook","Facebook",c.facebook,"url")}
+    ${fieldInput("e-address","Address",c.address,"text","full")}${fieldInput("e-city","City",c.city)}${fieldInput("e-region","Region",c.region)}${fieldInput("e-country","Country",c.country)}
+    <div class="row"><label class="grow">Latitude<input type="number" step="any" id="e-lat" value="${esc(c.lat??"")}"></label><label class="grow">Longitude<input type="number" step="any" id="e-lng" value="${esc(c.lng??"")}"></label></div>
+    <div class="full row"><button class="btn" id="e-geo" ${S.sample?"":"disabled"}>Suggest coordinates from the address</button><span class="small muted" id="e-geo-msg"></span></div>
+    <label class="full">Investment thesis<textarea id="e-thesis">${esc(c.thesis||"")}</textarea></label>
+    <label>Mission<textarea id="e-mission">${esc(c.mission||"")}</textarea></label><label>Vision<textarea id="e-vision">${esc(c.vision||"")}</textarea></label>
+    ${fieldInput("e-target_market","Target market",c.target_market,"text","full")}
+    ${fieldInput("v-aum","AUM",vs.aum)}${fieldInput("v-fund_size","Fund size",vs.fund_size)}${fieldInput("v-check_size","Typical check",vs.check_size)}${fieldInput("v-per_year","Deals per year",vs.per_year)}
+    ${fieldInput("v-stages","Stages invested (comma separated)",list(vs.stages).join(", "))}${fieldInput("v-regions","Regions (comma separated)",list(vs.regions).join(", "))}
+    <label class="full">Notes needing checking (one per line; clear to resolve)<textarea id="e-flags">${esc(list(c.flags).join("\n"))}</textarea></label>
+  </div>
+  <div class="row"><button class="btn primary" id="e-save">Save changes</button><a class="btn" href="#c-${esc(id)}">Cancel</a><span class="small bad" id="e-msg"></span></div></section>`;
+  $("#e-geo").onclick = async () => {
+    const addr = [$("#e-address").value, $("#e-city").value, $("#e-region").value, $("#e-country").value].filter(Boolean).join(", ");
+    if (!addr){ $("#e-geo-msg").textContent = "Enter an address, city or country first."; return; }
+    $("#e-geo-msg").innerHTML = `<span class="spin"></span> Asking Claude…`;
+    try { const {text} = await askClaude("geocode", `Give approximate coordinates for this place: "${addr}" (organisation: ${c.name}). Reply with only JSON: {"lat": number, "lng": number, "precision": "street"|"district"|"city"|"country"}. If you do not know the place, reply {"lat": null, "lng": null, "precision": null}.`, {tier:"quick", entity_id:id});
+      const g = parseJSON(text); if (g.lat === null || g.lat === undefined){ $("#e-geo-msg").textContent = "Claude did not know this place."; return; }
+      $("#e-lat").value = g.lat; $("#e-lng").value = g.lng; $("#e-geo-msg").textContent = `Filled at ${g.precision||"approximate"} level. Check before saving.`;
+    } catch (e) { $("#e-geo-msg").textContent = claudeErr(e); }
+  };
+  $("#e-save").onclick = async () => {
+    if (!writeGuard()) return;
+    const csv = s => uniq(String(s||"").split(",").map(x => x.trim()));
+    const n = v => v === "" ? null : Number(v);
+    const next = {...c,
+      name:$("#e-name").value.trim(), types:$$(".typepick input:checked").map(x => x.value), aliases:csv($("#e-aliases").value), description:$("#e-description").value.trim()||null,
+      sectors:csv($("#e-sectors").value), stage:$("#e-stage").value.trim()||null, year_founded:n($("#e-year_founded").value), valuation:n($("#e-valuation").value),
+      website:$("#e-website").value.trim()||null, email:$("#e-email").value.trim()||null, linkedin:$("#e-linkedin").value.trim()||null, facebook:$("#e-facebook").value.trim()||null,
+      address:$("#e-address").value.trim()||null, city:$("#e-city").value.trim()||null, region:$("#e-region").value.trim()||null, country:$("#e-country").value.trim()||null,
+      lat:n($("#e-lat").value), lng:n($("#e-lng").value), thesis:$("#e-thesis").value.trim()||null, mission:$("#e-mission").value.trim()||null, vision:$("#e-vision").value.trim()||null,
+      target_market:$("#e-target_market").value.trim()||null, flags:$("#e-flags").value.split("\n").map(x => x.trim()).filter(Boolean)};
+    const vs2 = {aum:$("#v-aum").value.trim(), fund_size:$("#v-fund_size").value.trim(), check_size:$("#v-check_size").value.trim(), per_year:$("#v-per_year").value.trim(), stages:csv($("#v-stages").value), regions:csv($("#v-regions").value)};
+    for (const k of Object.keys(vs2)) if (!vs2[k] || (Array.isArray(vs2[k]) && !vs2[k].length)) delete vs2[k];
+    next.vc_stats = {...(c.vc_stats||{}), ...vs2}; for (const k of ["aum","fund_size","check_size","per_year","stages","regions"]) if (!(k in vs2)) delete next.vc_stats[k];
+    if (!next.name){ $("#e-msg").textContent = "Name cannot be empty."; return; }
+    if (!next.types.length) next.types = ["Other"];
+    if (next.website && isArticleUrl(next.website)){ $("#e-msg").textContent = "The website looks like a news article. Put the company's home page there, and add the article under News."; return; }
+    if (next.year_founded !== null && !(next.year_founded > 1800 && next.year_founded < 2100)){ $("#e-msg").textContent = "Year founded must be a four-digit year."; return; }
+    const changes = {}; for (const k of new Set([...Object.keys(c), ...Object.keys(next)])) if (JSON.stringify(c[k] ?? null) !== JSON.stringify(next[k] ?? null) && k !== "updated_at") changes[k] = {from:c[k] ?? null, to:next[k] ?? null};
+    if (!Object.keys(changes).length){ go("c-"+id); return; }
+    next.updated_at = nowIso();
+    $("#e-save").disabled = true;
+    try { await S.db.doc(`companies/${id}`).set(stripUndef(next)); await logChange("company", id, next.name, "update", `Edited ${Object.keys(changes).map(k => k.replace(/_/g," ")).join(", ")}`, changes); S.formOpen = false; toast("Saved"); go("c-"+id); }
+    catch (e) { $("#e-msg").textContent = "Save failed: " + (e.code||e.message); $("#e-save").disabled = false; }
+  };
+}
+function stripUndef(o){ return JSON.parse(JSON.stringify(o, (k,v) => v === undefined ? null : v)); }
+
+/* rounds and relationships */
+function companyPicker(id, placeholder){ return `<input type="text" id="${id}" list="${id}-dl" placeholder="${esc(placeholder)}" autocomplete="off"><datalist id="${id}-dl">${[...S.companies.values()].map(c => `<option value="${esc(c.name)}">`).join("")}</datalist>`; }
+function roundForm(id){
+  S.formOpen = true;
+  $("#r-form").innerHTML = `<div class="formgrid"><label>Round name<input type="text" id="rf-name" placeholder="Seed, Series A"></label><label>Date<input type="date" id="rf-date"></label>
+    <label>Amount<input type="number" id="rf-amount" step="any"></label><label>Currency<input type="text" id="rf-cur" value="USD"></label>
+    <label class="full">Investors (comma separated; names in the database are linked)<input type="text" id="rf-inv"></label>
+    <label class="check full"><input type="checkbox" id="rf-rel" checked> Also record each known investor as an investment relationship</label>
+    <div class="row"><button class="btn primary" id="rf-save">Save round</button><button class="btn" id="rf-cancel">Cancel</button></div></div>`;
+  $("#rf-cancel").onclick = () => { S.formOpen = false; renderCompany(id); };
+  $("#rf-save").onclick = async () => {
+    if (!writeGuard()) return; const c = S.companies.get(id);
+    const invNames = uniq($("#rf-inv").value.split(",").map(x => x.trim()));
+    const r = {id:"f"+Date.now(), name:$("#rf-name").value.trim()||"Funding round", date:$("#rf-date").value||null, amount:$("#rf-amount").value === "" ? null : Number($("#rf-amount").value), currency:$("#rf-cur").value.trim().toUpperCase()||"USD", investors:invNames.map(n => ({name:n, id:findCompany(n)}))};
+    await S.db.doc(`companies/${id}`).update({rounds:[...list(c.rounds), r], updated_at:nowIso()});
+    if ($("#rf-rel").checked) for (const x of r.investors) if (x.id) await addRelation("investment", x.id, id, {date:r.date, note:r.name});
+    await logChange("company", id, c.name, "update", `Added funding round ${r.name}${r.amount ? " (" + money(r.amount, r.currency) + ")" : ""}`);
+    S.formOpen = false; toast("Round saved"); renderCompany(id);
+  };
+}
+async function deleteRound(id, i){
+  if (!writeGuard()) return; const c = S.companies.get(id); const r = list(c.rounds)[i]; if (!r) return;
+  await S.db.doc(`companies/${id}`).update({rounds:list(c.rounds).filter((_,j) => j !== i), updated_at:nowIso()});
+  await logChange("company", id, c.name, "update", `Removed funding round ${r.name}`, {round:{from:r, to:null}}); toast("Round removed");
+}
+function relForm(id){
+  S.formOpen = true; const c = S.companies.get(id);
+  $("#rel-form").innerHTML = `<div class="formgrid"><label>Relationship<select id="rl-kind">
+      <option value="inv-in">${esc(c.name)} invested in…</option><option value="inv-by">…invested in ${esc(c.name)}</option>
+      <option value="acq-of">${esc(c.name)} acquired…</option><option value="acq-by">…acquired ${esc(c.name)}</option><option value="fnd-of">${esc(c.name)} set up…</option><option value="fnd-by">…set up ${esc(c.name)}</option><option value="prt">Partnership with…</option></select></label>
+    <label>Other organisation${companyPicker("rl-other","Type a name in the database")}</label>
+    <label>Date<input type="date" id="rl-date"></label><label>Source link<input type="url" id="rl-src" placeholder="https://"></label>
+    <div class="row full"><button class="btn primary" id="rl-save">Save</button><button class="btn" id="rl-cancel">Cancel</button><span class="small bad" id="rl-msg"></span></div></div>`;
+  $("#rl-cancel").onclick = () => { S.formOpen = false; renderCompany(id); };
+  $("#rl-save").onclick = async () => {
+    if (!writeGuard()) return; const other = findCompany($("#rl-other").value);
+    if (!other){ $("#rl-msg").textContent = "Pick an organisation that is already in the database. Add it first if it is missing."; return; }
+    if (other === id){ $("#rl-msg").textContent = "An organisation cannot be linked to itself."; return; }
+    const k = $("#rl-kind").value; const [type, from, to] = k === "inv-in" ? ["investment",id,other] : k === "inv-by" ? ["investment",other,id] : k === "acq-of" ? ["acquisition",id,other] : k === "acq-by" ? ["acquisition",other,id] : k === "fnd-of" ? ["founding",id,other] : k === "fnd-by" ? ["founding",other,id] : ["partnership",id,other];
+    const ok = await addRelation(type, from, to, {date:$("#rl-date").value||null, source_url:$("#rl-src").value.trim()||null});
+    S.formOpen = false; toast(ok ? "Relationship saved" : "That relationship already exists"); renderCompany(id);
+  };
+}
+async function addRelation(type, from, to, extra={}){
+  for (const r of S.relations.values()) if (r.type === type && ((r.from === from && r.to === to) || (type === "partnership" && r.from === to && r.to === from))) return false;
+  const rec = stripUndef({type, from, to, origin:"manual", created_at:nowIso(), by:S.uid||null, ...extra});
+  const ref = await S.db.collection("relations").add(rec);
+  S.relations.set(ref.id, rec);
+  await logChange("relation", from, cname(from), "create", `${cname(from)} → ${cname(to)}: ${type}`);
+  if (to !== from) await logChange("relation", to, cname(to), "create", `${cname(from)} → ${cname(to)}: ${type}`);
+  return true;
+}
+async function deleteRelation(rid){
+  if (!writeGuard()) return; const r = S.relations.get(rid); if (!r) return;
+  await S.db.doc(`relations/${rid}`).delete();
+  await logChange("relation", r.from, cname(r.from), "delete", `Removed ${r.type}: ${cname(r.from)} → ${cname(r.to)}`);
+  await logChange("relation", r.to, cname(r.to), "delete", `Removed ${r.type}: ${cname(r.from)} → ${cname(r.to)}`);
+  toast("Relationship removed");
+}
+async function deleteCompany(id){
+  if (!writeGuard()) return; const c = S.companies.get(id);
+  for (const [rid,r] of S.relations) if (r.from === id || r.to === id) await S.db.doc(`relations/${rid}`).delete();
+  for (const [pid,p] of S.people) if (list(p.roles).some(x => x.company_id === id)) await S.db.doc(`people/${pid}`).update({roles:list(p.roles).filter(x => x.company_id !== id)});
+  await S.db.doc(`companies/${id}`).delete();
+  await logChange("company", id, c.name, "delete", `Deleted ${c.name}`, {record:{from:c, to:null}});
+  toast(`${c.name} deleted`); go("directory");
+}
+
+/* ------------------------------------------------------------------ people */
+function renderPeople(fromData){
+  const v = $("#view"); const q = (S.pq || "").toLowerCase();
+  const rows = [...S.people].filter(([,p]) => !q || [p.name, ...list(p.aliases), ...list(p.roles).map(r => cname(r.company_id))].join(" ").toLowerCase().includes(q)).sort((a,b) => a[1].name.localeCompare(b[1].name));
+  if (!fromData || !$("#ppl-table")){
+    v.innerHTML = `${statusBanner()}<div class="row"><h1 class="grow">People</h1></div>
+    <div class="filters" style="grid-template-columns:minmax(0,1fr)"><label>Search<input type="search" id="pq" value="${esc(S.pq||"")}" placeholder="Name or organisation"></label></div>
+    <div class="small muted" id="ppl-count"></div><div class="tbl-wrap"><table id="ppl-table"><thead><tr><th>Name</th><th>Roles</th><th>LinkedIn</th></tr></thead><tbody></tbody></table></div>`;
+    $("#pq").addEventListener("input", debounce(e => { S.pq = e.target.value; renderPeople(true); }, 150));
+  }
+  $("#ppl-count").textContent = S.people.size ? `${rows.length} of ${S.people.size} people` : "";
+  $("#ppl-table tbody").innerHTML = !S.people.size ? (S.loaded.people || S.dbState === "none" ? `<tr><td colspan="3" class="muted">No people yet.</td></tr>` : loadingRow(3)) :
+    rows.slice(0,400).map(([id,p]) => `<tr class="click" data-id="${esc(id)}"><td><a href="#p-${esc(id)}">${esc(p.name)}</a></td><td class="small">${list(p.roles).map(r => `${list(r.roles).join(", ") || "Linked"} at ${clink(r.company_id)}`).join("<br>")}</td><td class="small">${p.linkedin ? link(p.linkedin,"profile") : ""}</td></tr>`).join("");
+  $$("#ppl-table tr.click").forEach(tr => tr.addEventListener("click", e => { if (!e.target.closest("a")) go("p-" + tr.dataset.id); }));
+}
+function renderPerson(id, fromData){
+  const v = $("#view"), p = S.people.get(id);
+  if (!p){ v.innerHTML = S.loaded.people || S.dbState === "none" ? `<div class="empty">This person is not in the database. They may have been merged. <a href="#people">All people</a>.</div>` : `<div class="empty"><span class="spin"></span> Loading…</div>`; return; }
+  if (fromData && S.formOpen) return;
+  v.innerHTML = `${statusBanner()}<div class="row small"><a href="#people">People</a><span class="faint">/</span><span class="faint">${esc(p.name)}</span></div>
+  <div class="row"><h1 class="grow">${esc(p.name)}</h1>${canWrite() ? `<button class="btn" id="p-edit">Edit</button>` : ""}</div>
+  ${list(p.aliases).length ? `<div class="muted">Also known as ${esc(list(p.aliases).join(", "))}</div>` : ""}
+  <div class="cols"><section class="panel"><header><h2>Roles</h2></header>
+    ${list(p.roles).length ? `<ul class="plain">${list(p.roles).map(r => { const c = S.companies.get(r.company_id); return `<li><span>${clink(r.company_id)} ${c ? badges(c.types) : ""}</span><span class="badges">${list(r.roles).map(x => `<span class="chip">${esc(x)}</span>`).join("")}</span></li>`; }).join("")}</ul>` : `<p class="small faint">Not linked to any organisation.</p>`}
+    ${p.bio ? `<p class="prose">${esc(p.bio)}</p>` : ""}
+    <dl class="facts">${p.linkedin ? `<dt>LinkedIn</dt><dd>${link(p.linkedin,"profile")}</dd>` : ""}${p.title ? `<dt>Title</dt><dd>${esc(p.title)}</dd>` : ""}${p.source_url ? `<dt>Source</dt><dd>${link(p.source_url)}${p.retrieved ? ` <span class="faint">retrieved ${esc(p.retrieved)}</span>` : ""}</dd>` : ""}${p.origin ? `<dt>Origin</dt><dd>${esc(p.origin)}</dd>` : ""}</dl>
+  </section><section class="panel"><header><h2>History</h2></header><div id="hist-body"><span class="spin"></span></div></section></div>`;
+  loadHistory("person", id);
+  if (canWrite()) $("#p-edit").onclick = () => editPerson(id);
+}
+function editPerson(id){
+  const p = S.people.get(id); S.formOpen = true;
+  $("#view").innerHTML = `<div class="row small"><a href="#p-${esc(id)}">${esc(p.name)}</a><span class="faint">/ edit</span></div><h1>Edit ${esc(p.name)}</h1>
+  <section class="panel"><div class="formgrid">${fieldInput("pe-name","Name",p.name)}${fieldInput("pe-aliases","Aliases (comma separated)",list(p.aliases).join(", "))}
+    ${fieldInput("pe-linkedin","LinkedIn",p.linkedin,"url","full")}<label class="full">Bio<textarea id="pe-bio">${esc(p.bio||"")}</textarea></label>
+    <div class="full"><div class="small muted">Roles</div>${list(p.roles).map((r,i) => `<div class="row" style="margin-top:6px"><span class="grow">${esc(cname(r.company_id))}</span><input type="text" class="pe-role" data-i="${i}" value="${esc(list(r.roles).join(", "))}" style="max-width:340px"><label class="check small"><input type="checkbox" class="pe-drop" data-i="${i}"> unlink</label></div>`).join("")}</div>
+    <div class="full row"><span class="small muted">Link to</span>${companyPicker("pe-new","Organisation")}<input type="text" id="pe-newrole" placeholder="Role, e.g. CEO" style="max-width:200px"></div>
+  </div><div class="row"><button class="btn primary" id="pe-save">Save changes</button><a class="btn" href="#p-${esc(id)}">Cancel</a><span class="small bad" id="pe-msg"></span></div></section>`;
+  $("#pe-save").onclick = async () => {
+    if (!writeGuard()) return;
+    const roles = list(p.roles).map((r,i) => ({company_id:r.company_id, roles:uniq($(`.pe-role[data-i="${i}"]`).value.split(",").map(x => x.trim()))})).filter((r,i) => !$(`.pe-drop[data-i="${i}"]`).checked);
+    const nid = $("#pe-new").value.trim() ? findCompany($("#pe-new").value) : null;
+    if ($("#pe-new").value.trim() && !nid){ $("#pe-msg").textContent = "That organisation is not in the database."; return; }
+    if (nid){ const ex = roles.find(r => r.company_id === nid); const nr = uniq($("#pe-newrole").value.split(",").map(x => x.trim())); if (ex) ex.roles = uniq([...ex.roles, ...nr]); else roles.push({company_id:nid, roles:nr}); }
+    const next = {...p, name:$("#pe-name").value.trim(), aliases:uniq($("#pe-aliases").value.split(",").map(x => x.trim())), linkedin:$("#pe-linkedin").value.trim()||null, bio:$("#pe-bio").value.trim()||null, roles, updated_at:nowIso()};
+    if (!next.name){ $("#pe-msg").textContent = "Name cannot be empty."; return; }
+    const changes = {}; for (const k of ["name","aliases","linkedin","bio","roles"]) if (JSON.stringify(p[k] ?? null) !== JSON.stringify(next[k] ?? null)) changes[k] = {from:p[k] ?? null, to:next[k] ?? null};
+    await S.db.doc(`people/${id}`).set(stripUndef(next)); if (Object.keys(changes).length) await logChange("person", id, next.name, "update", `Edited ${Object.keys(changes).join(", ")}`, changes);
+    S.formOpen = false; toast("Saved"); go("p-"+id);
+  };
+}
+
+/* ------------------------------------------------------------------ funding */
+function renderFunding(){
+  const v = $("#view"); const rows = (S.idx?.roundsAll || []).slice().sort((a,b) => String(b.date||"").localeCompare(String(a.date||"")));
+  const usd = rows.filter(r => (r.currency||"USD").toUpperCase() === "USD" && isFinite(r.amount) && r.amount);
+  const byYear = {}; for (const r of usd){ const y = String(r.date||"").slice(0,4) || "Undated"; byYear[y] = (byYear[y]||0) + Number(r.amount); }
+  const years = Object.keys(byYear).sort(); const max = Math.max(1, ...Object.values(byYear));
+  v.innerHTML = `${statusBanner()}<h1>Funding rounds</h1>
+  <div class="stat-grid"><div class="stat"><span class="label">Rounds</span><b>${rows.length}</b></div><div class="stat"><span class="label">With USD amount</span><b>${usd.length}</b></div>
+    <div class="stat"><span class="label">Disclosed USD total</span><b>${esc(money(usd.reduce((s,r) => s + Number(r.amount), 0),"USD"))}</b></div><div class="stat"><span class="label">Undated rounds</span><b>${rows.filter(r => !r.date).length}</b></div></div>
+  ${years.length ? `<section class="panel"><header><h2>Disclosed USD by year</h2><span class="small faint">rounds in other currencies are left out</span></header><table class="bars"><tbody>${years.map(y => `<tr><td class="num" style="width:80px">${esc(y)}</td><td><div class="bar" style="width:${(byYear[y]/max*100).toFixed(1)}%"></div></td><td class="r num" style="width:110px">${esc(money(byYear[y],"USD").replace("USD ",""))}</td></tr>`).join("")}</tbody></table></section>` : ""}
+  <div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Company</th><th>Round</th><th class="r">Amount</th><th>Investors</th></tr></thead><tbody>
+  ${rows.length ? rows.map(r => `<tr><td class="num">${esc(fmtDate(r.date)) || `<span class="faint">undated</span>`}</td><td>${clink(r.company_id)}</td><td>${esc(r.name)}</td><td class="r num">${esc(money(r.amount, r.currency))}</td><td class="small">${list(r.investors).map(x => x.id && S.companies.has(x.id) ? clink(x.id) : esc(x.name)).join(", ")}</td></tr>`).join("") : (S.loaded.companies || S.dbState === "none" ? `<tr><td colspan="5" class="muted">No rounds recorded yet.</td></tr>` : loadingRow(5))}
+  </tbody></table></div>`;
+}
+
+/* ------------------------------------------------------------------ map */
+let WORLD = null;
+async function loadWorld(){ if (WORLD) return WORLD; const r = await fetch("countries-50m.json"); const topo = await r.json(); WORLD = topojson.feature(topo, topo.objects.countries); WORLD.features = WORLD.features.filter(f => f.id !== "010" && f.properties?.name !== "Antarctica"); return WORLD; }
+function renderMap(fromData){
+  const v = $("#view");
+  const located = [...S.companies].filter(([,c]) => c.lat !== null && c.lat !== undefined && isFinite(c.lat) && isFinite(c.lng));
+  const noCoord = [...S.companies].filter(([,c]) => !(c.lat !== null && c.lat !== undefined && isFinite(c.lat))).length;
+  if (fromData && $("#mapsvg")) { drawDots(located); $("#map-count").textContent = `${located.length} located, ${noCoord} without coordinates`; return; }
+  v.innerHTML = `${statusBanner()}<div class="row"><h1 class="grow">Map</h1><button class="btn" data-z="ph">Philippines</button><button class="btn" data-z="sea">Southeast Asia</button><button class="btn" data-z="world">World</button></div>
+  <div class="row small muted"><span id="map-count">${located.length} located, ${noCoord} without coordinates</span><span>Scroll or pinch to zoom. </span></div>
+  <div class="mapbox" id="mapbox"><svg id="mapsvg" role="img" aria-label="Map of located organisations"></svg><div class="maptip" id="maptip" hidden></div></div>
+  <div class="legend" id="legend"></div>
+  <section class="panel"><header><h2>Located organisations</h2></header><div id="map-list" class="small"></div></section>`;
+  const svg = d3.select("#mapsvg"), box = $("#mapbox");
+  const W = box.clientWidth, H = box.clientHeight;
+  const proj = d3.geoMercator(); const path = d3.geoPath(proj);
+  const g = svg.append("g"), gl = g.append("g"), gd = g.append("g").attr("id","dots");
+  S.map = {svg, g, gl, gd, proj, path, W, H, k:1};
+  const zoom = d3.zoom().scaleExtent([1, 80]).on("zoom", e => { g.attr("transform", e.transform); S.map.k = e.transform.k; gd.selectAll("circle").attr("r", 4.5 / e.transform.k).attr("stroke-width", 1 / e.transform.k); gl.selectAll("path").attr("stroke-width", .5 / e.transform.k); });
+  svg.call(zoom); S.map.zoom = zoom;
+  const fit = (bbox) => { proj.fitExtent([[10,10],[W-10,H-10]], {type:"Feature", geometry:{type:"Polygon", coordinates:[[[bbox[0],bbox[1]],[bbox[2],bbox[1]],[bbox[2],bbox[3]],[bbox[0],bbox[3]],[bbox[0],bbox[1]]]]}}); };
+  const views = {ph:[116.5,4.5,127,21.2], sea:[92,-11,141,24], world:[-168,-50,190,75]};
+  const draw = () => { gl.selectAll("path").attr("d", path); drawDots(located); };
+  $$("[data-z]").forEach(b => b.onclick = () => { fit(views[b.dataset.z]); svg.call(zoom.transform, d3.zoomIdentity); draw(); });
+  const phShare = located.filter(([,c]) => c.lng > 116 && c.lng < 127 && c.lat > 4 && c.lat < 22).length;
+  fit(located.length && phShare / located.length < .6 ? views.world : views.ph);
+  loadWorld().then(w => { gl.selectAll("path").data(w.features).join("path").attr("class","land").attr("d", path); drawDots(located); })
+    .catch(() => { $("#map-count").textContent += " (country outlines failed to load)"; drawDots(located); });
+  const types = uniq(located.flatMap(([,c]) => list(c.types).slice(0,1)));
+  $("#legend").innerHTML = types.map(badge).join("");
+  $("#map-list").innerHTML = located.length ? located.sort((a,b) => a[1].name.localeCompare(b[1].name)).map(([id,c]) => `${clink(id)} <span class="faint">${esc([c.city,c.country].filter(Boolean).join(", "))}</span>`).join(" · ") : `<span class="faint">No organisation has coordinates yet.</span>`;
+}
+function drawDots(located){
+  const m = S.map; if (!m) return; const tip = $("#maptip");
+  m.gd.selectAll("circle").data(located, d => d[0]).join("circle").attr("class","dot")
+    .attr("cx", d => m.proj([d[1].lng, d[1].lat])[0]).attr("cy", d => m.proj([d[1].lng, d[1].lat])[1]).attr("r", 4.5 / m.k).attr("stroke-width", 1/m.k)
+    .attr("fill", d => getComputedStyle(document.documentElement).getPropertyValue(TYPE_VAR[list(d[1].types)[0]] || "--t-other").trim() || "#777")
+    .on("mousemove", (e,d) => { const r = $("#mapbox").getBoundingClientRect(); tip.hidden = false; tip.style.left = Math.min(e.clientX - r.left + 12, r.width - 270) + "px"; tip.style.top = (e.clientY - r.top + 12) + "px"; tip.innerHTML = `<b>${esc(d[1].name)}</b><br>${esc(list(d[1].types).join(", "))}<br><span class="faint">${esc([d[1].city,d[1].country].filter(Boolean).join(", "))}</span>`; })
+    .on("mouseleave", () => tip.hidden = true).on("click", (e,d) => go("c-" + d[0]));
+}
+
+/* ------------------------------------------------------------------ add from source */
+const ADD = {mode:"text", images:[], pdfName:null, pdfText:"", url:"", result:null};
+function renderAdd(){
+  S.formOpen = true;
+  const v = $("#view"); const target = S.addTarget && S.companies.get(S.addTarget);
+  const browserOk = !!S.mcp;
+  v.innerHTML = `${statusBanner()}<h1>Add from source</h1>
+  <p class="muted" style="max-width:70ch;margin:0">Claude reads the source and proposes companies, people, funding rounds and relationships. Nothing is saved until you tick what to keep. Each Claude call is logged on the <a href="#calls">Model calls</a> page.</p>
+  <section class="panel">
+    <div class="tabs" role="tablist">${[["text","Pasted text"],["image","Screenshot"],["pdf","PDF"],["url","Web page"]].map(([k,l]) => `<button role="tab" data-m="${k}" aria-selected="${ADD.mode===k}">${l}</button>`).join("")}</div>
+    <div id="add-input"></div>
+    <div class="formgrid"><label>About which record (optional)${companyPicker("add-target","Leave empty if new")}</label>
+      <label>Source link (for the record)<input type="url" id="add-srcurl" placeholder="https://" value="${esc(ADD.url)}"></label></div>
+    <div class="row"><button class="btn primary" id="add-run" ${S.sample ? "" : "disabled"}>Extract with Claude</button><button class="btn" id="add-stop" hidden>Stop</button><span class="small muted" id="add-msg">${S.sample ? "" : "Claude is not available in this view, so extraction is off."}</span></div>
+  </section>
+  <div id="add-review"></div>`;
+  if (target) $("#add-target").value = target.name;
+  const drawInput = () => {
+    const box = $("#add-input");
+    if (ADD.mode === "text") box.innerHTML = `<label class="small muted" style="display:flex;flex-direction:column;gap:4px">Article, press release, portfolio page or notes<textarea id="add-text" style="min-height:220px" placeholder="Paste the text here">${esc(ADD.text||"")}</textarea></label>`;
+    if (ADD.mode === "image") { box.innerHTML = `<div class="drop" id="drop">Paste a screenshot (Ctrl or Cmd + V), drop image files here, or <label class="btn link" style="display:inline"><input type="file" id="img-file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>choose files</label>.</div><div class="thumbs" id="thumbs"></div>`; drawThumbs(); wireDrop("image"); }
+    if (ADD.mode === "pdf") { box.innerHTML = `<div class="drop" id="drop">Drop a PDF here or <label class="btn link" style="display:inline"><input type="file" id="pdf-file" accept="application/pdf" hidden>choose a file</label>. Text PDFs are read in the page; scanned pages are sent to Claude as images.</div><div class="small muted" id="pdf-info">${ADD.pdfName ? esc(ADD.pdfName) + ": " + ADD.pdfText.length.toLocaleString() + " characters read" + (ADD.images.length ? `, ${ADD.images.length} page images` : "") : ""}</div>`; wireDrop("pdf"); }
+    if (ADD.mode === "url") box.innerHTML = `<div class="formgrid"><label class="full">Page address<input type="url" id="add-url" placeholder="https://" value="${esc(ADD.url)}"></label></div>
+      <p class="small muted" style="margin:0">${browserOk ? "The page is opened in the Claude desktop app's browser and its text is read from there. If the site blocks it, copy the text and use Pasted text." : "Reading web pages needs this page opened in the Claude desktop app. Elsewhere, copy the article text and use Pasted text."}</p>`;
+    $("#add-text")?.addEventListener("input", e => ADD.text = e.target.value);
+    $("#add-url")?.addEventListener("input", e => { ADD.url = e.target.value; $("#add-srcurl").value = e.target.value; });
+  };
+  $$(".tabs [data-m]").forEach(b => b.onclick = () => { ADD.mode = b.dataset.m; $$(".tabs [data-m]").forEach(x => x.setAttribute("aria-selected", String(x === b))); if (ADD.mode !== "pdf" && ADD.mode !== "image") ADD.images = []; drawInput(); });
+  drawInput();
+  document.onpaste = e => { if (hashOf() !== "add" || ADD.mode !== "image") return; const files = [...e.clipboardData.items].filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()); if (files.length){ ADD.images.push(...files); drawThumbs(); } };
+  $("#add-run").onclick = runExtraction;
+}
+function refreshAddCaps(){ const b = $("#add-run"), stop = $("#add-stop"); if (b && S.sample && b.disabled && stop && stop.hidden){ b.disabled = false; $("#add-msg").textContent = ""; } }
+function drawThumbs(){ const t = $("#thumbs"); if (!t) return; t.innerHTML = ""; ADD.images.forEach((f,i) => { const img = document.createElement("img"); img.src = URL.createObjectURL(f); img.alt = "Screenshot " + (i+1); t.append(img); });
+  if (ADD.images.length){ const b = document.createElement("button"); b.className = "btn link small"; b.textContent = "Clear images"; b.onclick = () => { ADD.images = []; drawThumbs(); }; t.append(b); } }
+function wireDrop(kind){
+  const d = $("#drop"); const take = async files => {
+    if (kind === "image"){ ADD.images.push(...[...files].filter(f => f.type.startsWith("image/"))); drawThumbs(); }
+    else { const f = [...files].find(f => f.type === "application/pdf" || /\.pdf$/i.test(f.name)); if (f) await readPdf(f); }
+  };
+  d.addEventListener("dragover", e => { e.preventDefault(); d.classList.add("over"); });
+  d.addEventListener("dragleave", () => d.classList.remove("over"));
+  d.addEventListener("drop", e => { e.preventDefault(); d.classList.remove("over"); take(e.dataTransfer.files); });
+  $("#img-file")?.addEventListener("change", e => take(e.target.files));
+  $("#pdf-file")?.addEventListener("change", e => take(e.target.files));
+}
+function loadScript(src){ return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.append(s); }); }
+async function readPdf(file){
+  const info = $("#pdf-info"); info.innerHTML = `<span class="spin"></span> Reading ${esc(file.name)}…`;
+  try {
+    if (!window.pdfjsLib){ await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"); await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"); }
+    const pdf = await window.pdfjsLib.getDocument({data: await file.arrayBuffer(), isEvalSupported:false}).promise;
+    let text = ""; const imgs = []; const maxPages = Math.min(pdf.numPages, 40);
+    for (let i = 1; i <= maxPages; i++){
+      const page = await pdf.getPage(i); const tc = await page.getTextContent(); const t = tc.items.map(x => x.str).join(" ").replace(/\s+/g," ").trim();
+      text += `\n\n[Page ${i}]\n` + t;
+      if (t.length < 40 && imgs.length < 5){ const vp = page.getViewport({scale:1.6}); const cv = document.createElement("canvas"); cv.width = vp.width; cv.height = vp.height; await page.render({canvasContext:cv.getContext("2d"), viewport:vp}).promise; imgs.push(await new Promise(r => cv.toBlob(r, "image/png"))); }
+    }
+    ADD.pdfName = file.name; ADD.pdfText = text.trim(); ADD.images = imgs;
+    info.textContent = `${file.name}: ${pdf.numPages} pages, ${ADD.pdfText.length.toLocaleString()} characters read${imgs.length ? `, ${imgs.length} scanned pages as images` : ""}${pdf.numPages > maxPages ? `; only the first ${maxPages} pages are used` : ""}.`;
+  } catch (e) { info.textContent = "This PDF could not be read. Try a screenshot of the pages instead."; console.warn(e); }
+}
+async function fetchPageText(url){
+  const s = "host:claude_browser";
+  await S.mcp.callTool(s, "navigate", {url});
+  await new Promise(r => setTimeout(r, 2500));
+  const res = await S.mcp.callTool(s, "get_page_text", {max_chars:60000});
+  const t = typeof res.payload === "string" ? res.payload : (res.content || []).filter(b => b.type === "text").map(b => b.text).join("\n");
+  return t || "";
+}
+function extractionPrompt(doc, srcKind, targetName){
+  const nd = norm(doc);
+  const known = [...S.companies.values()].filter(c => [c.name, ...list(c.aliases)].some(n => { const k = norm(n); return k.length >= 3 && nd.includes(k); })).slice(0,300).map(c => `${c.name} [${list(c.types).join("/")}]`);
+  return `You extract facts about startups, investors and other ecosystem organisations from one source for a research database used by university students.
+Source type: ${srcKind}.${targetName ? ` The user says the source is about: ${targetName}.` : ""}
+Reply with only one JSON object of this shape (use null or [] when the source does not say):
+{"title": string, "published": "YYYY-MM-DD" or null, "primary_company": string or null, "category": one of ${JSON.stringify(NEWS_CATS)}, "summary": "two plain sentences on what the source reports",
+ "companies": [{"name": string, "aliases": [], "types": [subset of ${JSON.stringify(TYPES)}], "description": string or null, "sectors": [], "country": string or null, "city": string or null, "address": string or null,
+   "website": "the organisation's own home page, never a news article link" or null, "year_founded": integer or null, "stage": string or null, "linkedin": string or null, "email": string or null,
+   "mission": null, "vision": null, "target_market": null, "thesis": "investment thesis, investors only" or null, "board": [], "customers": [],
+   "vc_stats": {"aum": null, "fund_size": null, "check_size": null, "stages": [], "regions": [], "per_year": null, "exits": null, "notable_exits": []}}],
+ "people": [{"name": string, "company": "organisation name as in companies", "roles": ["e.g. Co-Founder", "CEO"], "linkedin": null}],
+ "rounds": [{"company": string, "name": "e.g. Seed, Series A", "amount": number or null, "currency": "ISO code", "date": "YYYY-MM-DD" or null, "investors": [names]}],
+ "relationships": [{"type": "investment" | "acquisition" | "partnership" | "founding", "from": "investor, acquirer or founding organisation", "to": "company invested in, acquired or set up", "date": null, "evidence": "short quote"}]}
+Rules:
+- Include only facts the source states. Do not fill gaps from memory.
+- Every organisation named in people, rounds or relationships must also appear in companies.
+- Types: Startup only for a young company building a scalable product. A newspaper or news site is Media, a bank is Bank, a listed or large established company is Corporate, a coalition or industry group is Association, a corporate venture arm is Corporate VC. An organisation can have more than one type.
+- Do not treat a headline or a phrase ("a new search engine") as a company name.
+- Write amounts as plain numbers in units (USD 5 million = 5000000).
+${known.length ? `- These organisations are already in the database; use these exact names when the source means them:\n${known.join("; ")}` : ""}
+Source:
+<<<
+${doc.slice(0, 90000)}
+>>>`;
+}
+async function runExtraction(){
+  const msg = $("#add-msg"); const btn = $("#add-run"); const stop = $("#add-stop");
+  let doc = "", kind = "", images = null, srcLabel = "";
+  try {
+    if (ADD.mode === "text"){ doc = (ADD.text||"").trim(); kind = "pasted text"; srcLabel = "Pasted text"; if (doc.length < 40){ msg.textContent = "Paste at least a paragraph."; return; } }
+    if (ADD.mode === "image"){ if (!ADD.images.length){ msg.textContent = "Add at least one screenshot."; return; } images = ADD.images.slice(0,5); doc = "(The source is the attached screenshot(s). Read the text in them.)"; kind = "screenshot"; srcLabel = "Screenshot"; }
+    if (ADD.mode === "pdf"){ if (!ADD.pdfName){ msg.textContent = "Choose a PDF first."; return; } doc = ADD.pdfText || "(The source is the attached page images of a scanned PDF.)"; images = ADD.images.length ? ADD.images : null; kind = "PDF document " + ADD.pdfName; srcLabel = ADD.pdfName; }
+    if (ADD.mode === "url"){
+      const u = (ADD.url||"").trim(); if (!/^https?:\/\//.test(u)){ msg.textContent = "Enter a full address starting with https://"; return; }
+      if (!S.mcp){ msg.textContent = "Open this page in the Claude desktop app to read web pages, or paste the text instead."; return; }
+      msg.innerHTML = `<span class="spin"></span> Opening the page…`;
+      try { doc = await fetchPageText(u); } catch (e) { msg.textContent = e?.code === "server_not_connected" || e?.code === "not_in_manifest" ? "The desktop browser is not reachable from here. Paste the text instead." : "The page could not be read (" + (e?.code||"error") + "). Paste the text instead."; return; }
+      if (doc.length < 200){ msg.textContent = "The page returned almost no text, which usually means a paywall or a block. Paste the text instead."; return; }
+      kind = "web page " + u; srcLabel = u;
+    }
+  } catch (e) { msg.textContent = "Could not prepare the source."; return; }
+  const targetName = $("#add-target").value.trim();
+  const ctl = new AbortController(); stop.hidden = false; stop.onclick = () => ctl.abort(); btn.disabled = true;
+  msg.innerHTML = `<span class="spin"></span> Claude is reading the source. This usually takes 20 to 90 seconds.`;
+  try {
+    const {text} = await askClaude("extract:" + ADD.mode, extractionPrompt(doc, kind, targetName), {images, tier:"default", entity_id:findCompany(targetName), signal:ctl.signal});
+    const data = parseJSON(text);
+    ADD.result = {data, srcKind:ADD.mode, srcUrl:$("#add-srcurl").value.trim() || (ADD.mode === "url" ? ADD.url : null), srcLabel, targetId:findCompany(targetName)};
+    msg.textContent = ""; renderReview();
+  } catch (e) { msg.textContent = e?.code === "cancelled" ? "Stopped." : claudeErr(e); }
+  finally { btn.disabled = false; stop.hidden = true; }
+}
+
+/* review proposed changes */
+const COMPANY_FIELDS = ["description","sectors","country","city","address","website","year_founded","stage","linkedin","email","mission","vision","target_market","thesis","board","customers","aliases"];
+function renderReview(){
+  S.formAt = performance.now();
+  const R = ADD.result, d = R.data; const box = $("#add-review");
+  const comps = list(d.companies).filter(c => c && c.name).map((c,i) => {
+    const match = findCompany(c.name) || list(c.aliases).map(findCompany).find(Boolean) || null;
+    c.types = cleanTypes(c.types);
+    const warn = [];
+    if (c.website && isArticleUrl(c.website)){ warn.push("Website was a news article link and was dropped."); c.website = null; }
+    if (looksLikeHeadline(c.name)) warn.push("The name looks like a phrase from a headline.");
+    return {i, c, match, warn};
+  });
+  ADD.comps = comps;
+  const fieldRows = (x) => {
+    if (!x.match) return "";
+    const cur = S.companies.get(x.match); const rows = [];
+    for (const f of COMPANY_FIELDS){
+      let nv = x.c[f]; if (nv === null || nv === undefined || nv === "" || (Array.isArray(nv) && !nv.length)) continue;
+      const ov = cur[f];
+      if (Array.isArray(nv)){ const add = nv.filter(y => typeof y === "string" && !list(ov).map(norm).includes(norm(y))); if (!add.length) continue; rows.push({f, ov:list(ov).join(", "), nv:"+ " + add.join(", "), def:true, val:uniq([...list(ov), ...add])}); continue; }
+      if (String(ov ?? "") === String(nv)) continue;
+      rows.push({f, ov: ov ?? "", nv, def: ov === null || ov === undefined || ov === "", val:nv});
+    }
+    const newTypes = x.c.types.filter(t => t !== "Other" && !list(cur.types).includes(t)); if (newTypes.length) rows.push({f:"types", ov:list(cur.types).join(", "), nv:"+ " + newTypes.join(", "), def:false, val:uniq([...list(cur.types), ...newTypes])});
+    x.rows = rows;
+    return rows.length ? `<div class="diff" style="margin-top:6px">${rows.map((r,j) => `<input type="checkbox" class="fx" data-i="${x.i}" data-j="${j}" ${r.def?"checked":""} aria-label="Apply ${esc(r.f)}"><span class="faint">${esc(r.f.replace(/_/g," "))}</span><span>${r.ov ? `<span class="old">${esc(String(r.ov).slice(0,160))}</span><br>` : ""}${esc(String(r.nv).slice(0,300))}</span>`).join("")}</div>` : `<div class="small faint">Nothing new for this record.</div>`;
+  };
+  const resolveName = n => findCompany(n) || (comps.find(x => norm(x.c.name) === norm(n)) ? "new:" + norm(n) : null);
+  const people = list(d.people).filter(p => p && p.name).map((p,i) => ({i, p, match:findPerson(p.name), co:resolveName(p.company)}));
+  const rounds = list(d.rounds).filter(r => r && r.company).map((r,i) => ({i, r, co:resolveName(r.company)}));
+  const rels = list(d.relationships).filter(r => r && r.from && r.to && REL_TYPES.includes(r.type)).map((r,i) => ({i, r, a:resolveName(r.from), b:resolveName(r.to)}));
+  Object.assign(ADD, {people, rounds, rels});
+  const label = id => !id ? `<span class="bad">not found</span>` : id.startsWith("new:") ? `<span class="chip">new</span> ${esc(comps.find(x => "new:"+norm(x.c.name) === id)?.c.name)}` : clink(id);
+  const primary = d.primary_company ? resolveName(d.primary_company) : R.targetId;
+  ADD.primary = primary || R.targetId;
+  box.innerHTML = `<section class="panel"><header><h2>Review what Claude found</h2><span class="small faint">${esc(d.title || "")}</span></header>
+    ${d.summary ? `<p class="prose small muted">${esc(d.summary)}</p>` : ""}
+    <div class="note info" id="stale" hidden>The database changed while you were reviewing. Matches below were worked out before that change.</div>
+    <h3>Organisations (${comps.length})</h3>
+    ${comps.length ? comps.map(x => `<div class="rv" style="padding:8px 0;border-top:1px solid var(--line)"><input type="checkbox" class="cx" data-i="${x.i}" ${(x.match ? (x.rows===undefined||true) : !x.warn.length) ? "checked" : ""} aria-label="Keep ${esc(x.c.name)}">
+      <div><div class="row"><b>${esc(x.c.name)}</b> ${badges(x.c.types)} ${x.match ? `<span class="small">updates ${clink(x.match)}</span>` : `<span class="chip">new record</span>`}</div>
+      ${x.warn.map(w => `<div class="flag" style="margin-top:4px">${esc(w)}</div>`).join("")}
+      ${x.match ? fieldRows(x) : `<div class="small muted">${esc([x.c.description, list(x.c.sectors).join(", "), [x.c.city, x.c.country].filter(Boolean).join(", "), x.c.website].filter(Boolean).join(" · ")) || "Name only."}</div>`}</div></div>`).join("") : `<p class="small faint">No organisations found.</p>`}
+    <h3>People (${people.length})</h3>
+    ${people.length ? people.map(x => `<label class="check" style="display:flex;padding:6px 0;border-top:1px solid var(--line)"><input type="checkbox" class="px" data-i="${x.i}" ${x.co ? "checked" : ""}> <span><b>${esc(x.p.name)}</b> ${list(x.p.roles).map(r => `<span class="chip">${esc(r)}</span>`).join(" ")} at ${label(x.co)} ${x.match ? `<span class="small faint">(already in the database)</span>` : ""}</span></label>`).join("") : `<p class="small faint">No people found.</p>`}
+    <h3>Funding rounds (${rounds.length})</h3>
+    ${rounds.length ? rounds.map(x => `<label class="check" style="display:flex;padding:6px 0;border-top:1px solid var(--line)"><input type="checkbox" class="fr" data-i="${x.i}" ${x.co ? "checked" : ""}> <span>${label(x.co)}: ${esc(x.r.name||"round")} ${esc(money(x.r.amount, x.r.currency))} ${esc(x.r.date||"")} ${list(x.r.investors).length ? `<span class="small muted">from ${esc(list(x.r.investors).join(", "))}</span>` : ""}</span></label>`).join("") : `<p class="small faint">No rounds found.</p>`}
+    <h3>Relationships (${rels.length})</h3>
+    ${rels.length ? rels.map(x => `<label class="check" style="display:flex;padding:6px 0;border-top:1px solid var(--line)"><input type="checkbox" class="rx" data-i="${x.i}" ${x.a && x.b && x.a !== x.b ? "checked" : "disabled"}> <span>${label(x.a)} <span class="chip">${esc(x.r.type)}</span> ${label(x.b)} ${x.r.evidence ? `<span class="small faint">“${esc(String(x.r.evidence).slice(0,140))}”</span>` : ""}</span></label>`).join("") : `<p class="small faint">No relationships found.</p>`}
+    <h3>Source</h3>
+    <label class="check"><input type="checkbox" id="keep-news" ${ADD.primary && R.srcKind !== "image" ? "checked" : ""} ${ADD.primary ? "" : "disabled"}> Save as a news item on ${ADD.primary ? label(ADD.primary) : "the main organisation (none found)"} <span class="chip">${esc(d.category || "general")}</span></label>
+    <p class="small muted" style="margin:0">Every record touched gets a source entry: ${esc(R.srcUrl || R.srcLabel)}.</p>
+    <div class="row"><button class="btn primary" id="rv-save">Save selected</button><button class="btn" id="rv-discard">Discard</button><span class="small" id="rv-msg"></span></div>
+  </section>`;
+  $("#rv-discard").onclick = () => { ADD.result = null; box.innerHTML = ""; };
+  $("#rv-save").onclick = saveReview;
+}
+async function saveReview(){
+  if (!writeGuard()) return; const R = ADD.result, d = R.data, msg = $("#rv-msg"); $("#rv-save").disabled = true; msg.innerHTML = `<span class="spin"></span> Saving…`;
+  const idFor = {}; const touched = new Set(); const at = nowIso(); let nNew = 0, nUpd = 0;
+  const src = {url:R.srcUrl || null, title:d.title || R.srcLabel, type:R.srcKind, by:S.uid||null, at};
+  try {
+    for (const x of ADD.comps){
+      if (!$(`.cx[data-i="${x.i}"]`).checked) continue;
+      if (x.match){
+        idFor["new:"+norm(x.c.name)] = x.match;
+        const upd = {}; (x.rows||[]).forEach((r,j) => { if ($(`.fx[data-i="${x.i}"][data-j="${j}"]`)?.checked) upd[r.f] = r.val; });
+        if (x.c.vc_stats && Object.values(x.c.vc_stats).some(v => v && (!Array.isArray(v) || v.length))){ const cur = S.companies.get(x.match).vc_stats || {}; const m = {...cur}; for (const [k,v] of Object.entries(x.c.vc_stats)) if ((v && !Array.isArray(v)) || (Array.isArray(v) && v.length)) if (!m[k] || (Array.isArray(m[k]) && !m[k].length)) m[k] = v; if (JSON.stringify(m) !== JSON.stringify(cur)) upd.vc_stats = m; }
+        if (Object.keys(upd).length){ const cur = S.companies.get(x.match); await S.db.doc(`companies/${x.match}`).update(stripUndef({...upd, updated_at:at}));
+          await logChange("company", x.match, cur.name, "extract", `Updated ${Object.keys(upd).join(", ")} from ${R.srcKind}`, Object.fromEntries(Object.keys(upd).map(k => [k, {from:cur[k] ?? null, to:upd[k]}]))); nUpd++; }
+        touched.add(x.match);
+      } else {
+        const c = x.c; const rec = stripUndef({name:c.name.trim(), types:c.types, aliases:list(c.aliases), description:c.description||null, sectors:list(c.sectors), country:c.country||null, city:c.city||null, address:c.address||null,
+          website:c.website||null, year_founded:Number.isInteger(c.year_founded) ? c.year_founded : null, stage:c.stage||null, linkedin:c.linkedin||null, email:c.email||null, mission:c.mission||null, vision:c.vision||null,
+          target_market:c.target_market||null, thesis:c.thesis||null, board:list(c.board), customers:list(c.customers), vc_stats:Object.fromEntries(Object.entries(c.vc_stats||{}).filter(([,v]) => v && (!Array.isArray(v) || v.length))),
+          rounds:[], flags:x.warn.length ? x.warn : [], origin:"extraction:" + R.srcKind, created_at:at, updated_at:at});
+        const ref = await S.db.collection("companies").add(rec); S.companies.set(ref.id, rec); idFor["new:"+norm(c.name)] = ref.id; touched.add(ref.id); nNew++;
+        await logChange("company", ref.id, rec.name, "create", `Created from ${R.srcKind}${R.srcUrl ? " " + R.srcUrl : ""}`);
+      }
+    }
+    buildIndex();
+    const res = id => !id ? null : id.startsWith("new:") ? (idFor[id] || null) : id;
+    for (const x of ADD.people){
+      if (!$(`.px[data-i="${x.i}"]`)?.checked) continue; const co = res(x.co); if (!co) continue;
+      const roles = uniq(list(x.p.roles));
+      if (x.match){ const p = S.people.get(x.match); const rs = list(p.roles).map(r => ({...r})); const ex = rs.find(r => r.company_id === co); if (ex) ex.roles = uniq([...list(ex.roles), ...roles]); else rs.push({company_id:co, roles});
+        await S.db.doc(`people/${x.match}`).update(stripUndef({roles:rs, linkedin:p.linkedin || x.p.linkedin || null, updated_at:at})); await logChange("person", x.match, p.name, "extract", `Linked to ${cname(co)} as ${roles.join(", ") || "member"}`); }
+      else { const rec = stripUndef({name:x.p.name.trim(), roles:[{company_id:co, roles}], linkedin:x.p.linkedin||null, origin:"extraction:" + R.srcKind, created_at:at});
+        const ref = await S.db.collection("people").add(rec); await logChange("person", ref.id, rec.name, "create", `Created as ${roles.join(", ") || "member"} at ${cname(co)}`); }
+      touched.add(co);
+    }
+    const roundsBy = {};
+    for (const x of ADD.rounds){ if (!$(`.fr[data-i="${x.i}"]`)?.checked) continue; const co = res(x.co); if (!co) continue;
+      (roundsBy[co] ||= []).push({id:"f"+Date.now()+x.i, name:x.r.name||"Funding round", amount:isFinite(x.r.amount) && x.r.amount !== null ? Number(x.r.amount) : null, currency:(x.r.currency||"USD").toUpperCase(), date:x.r.date||null, investors:list(x.r.investors).map(n => ({name:n, id:findCompany(n) || idFor["new:"+norm(n)] || null}))}); }
+    for (const [co, rs] of Object.entries(roundsBy)){
+      const cur = await S.db.doc(`companies/${co}`).get(); const existing = list(cur.data()?.rounds);
+      const add = rs.filter(r => !existing.some(e => norm(e.name) === norm(r.name) && (e.date||"") === (r.date||"") ));
+      if (add.length){ await S.db.doc(`companies/${co}`).update({rounds:[...existing, ...add], updated_at:at}); await logChange("company", co, cname(co), "extract", `Added ${add.length} funding round(s) from ${R.srcKind}`); }
+      touched.add(co);
+    }
+    let nRel = 0;
+    for (const x of ADD.rels){ if (!$(`.rx[data-i="${x.i}"]`)?.checked) continue; const a = res(x.a), b = res(x.b); if (!a || !b || a === b) continue;
+      if (await addRelation(x.r.type, a, b, {date:x.r.date||null, source_url:R.srcUrl||null, note:x.r.evidence ? String(x.r.evidence).slice(0,300) : null})) nRel++; touched.add(a); touched.add(b); }
+    const primary = res(ADD.primary);
+    if ($("#keep-news")?.checked && primary){ await appendBundle("news", primary, [{id:"n"+Date.now(), title:d.title || R.srcLabel, url:R.srcUrl||null, summary:d.summary||null, category:NEWS_CATS.includes(d.category) ? d.category : "general", published:d.published||null, added:at, source:R.srcUrl ? host(R.srcUrl) : R.srcKind}]); touched.add(primary); }
+    for (const id of touched) await appendBundle("sources", id, [src]).catch(() => {});
+    S.formOpen = false; ADD.result = null; ADD.text = ""; ADD.images = []; ADD.pdfName = null; ADD.pdfText = "";
+    $("#add-review").innerHTML = `<div class="note good">Saved: ${nNew} new, ${nUpd} updated, ${nRel} relationships. ${[...touched].slice(0,8).map(clink).join(", ")}</div>`;
+    S.formOpen = true;
+  } catch (e) { msg.textContent = "Save stopped part-way: " + (e.code || e.message) + ". What was saved is in the change log."; $("#rv-save").disabled = false; }
+}
+
+/* ------------------------------------------------------------------ merge */
+function renderMerge(fromData){
+  if (fromData && S.formOpen) return;
+  const v = $("#view"); const dups = S.dups || [];
+  v.innerHTML = `${statusBanner()}<h1>Merge duplicates</h1>
+  <p class="muted" style="margin:0;max-width:70ch">The record you keep takes empty fields, aliases, rounds, people, relationships, news and sources from the one you remove. The removed name becomes an alias so it is not added again.</p>
+  <div class="tabs" id="mtabs"><button aria-selected="${S.mtab!=="people"}" data-t="companies">Companies</button><button aria-selected="${S.mtab==="people"}" data-t="people">People</button></div>
+  <div id="mbody"></div>`;
+  $$("#mtabs button").forEach(b => b.onclick = () => { S.mtab = b.dataset.t; renderMerge(); });
+  const body = $("#mbody");
+  if (S.mtab === "people"){
+    const groups = []; const by = new Map(); for (const [id,p] of S.people){ const k = norm(p.name); if (!by.has(k)) by.set(k,[]); by.get(k).push(id); } for (const ids of by.values()) if (ids.length > 1) groups.push(ids);
+    body.innerHTML = `<section class="panel"><header><h2>Suggested (${groups.length})</h2></header>${groups.length ? `<ul class="plain">${groups.map(ids => `<li><span>${ids.map(plink).join(" · ")}</span><button class="btn small" data-pm="${esc(ids.join("|"))}">Merge</button></li>`).join("")}</ul>` : `<p class="small faint">No people share a name.</p>`}</section>
+    <section class="panel"><header><h2>Pick two people</h2></header><div class="formgrid"><label>Keep<input type="text" id="pm-a" list="pm-dl"></label><label>Remove<input type="text" id="pm-b" list="pm-dl"></label></div><datalist id="pm-dl">${[...S.people.values()].map(p => `<option value="${esc(p.name)}">`).join("")}</datalist>
+      <div class="row"><button class="btn primary" id="pm-go">Merge</button><span class="small" id="pm-msg"></span></div></section>`;
+    $$("[data-pm]").forEach(b => b.onclick = () => { const [a, ...rest] = b.dataset.pm.split("|"); mergePeople(a, rest[0]); });
+    $("#pm-go").onclick = () => { const a = findPerson($("#pm-a").value), b = findPerson($("#pm-b").value); if (!a || !b || a === b){ $("#pm-msg").textContent = "Pick two different people from the list."; return; } mergePeople(a, b); };
+    return;
+  }
+  body.innerHTML = `<section class="panel"><header><h2>Suggested (${dups.length})</h2><span class="small faint">same name, or one name extends the other</span></header>
+    ${dups.length ? `<ul class="plain">${dups.map(g => `<li><span>${g.ids.map(id => `${clink(id)} ${badges(S.companies.get(id)?.types)}`).join(" <span class='faint'>and</span> ")} <span class="small faint">${esc(g.why)}</span></span><button class="btn small" data-cm="${esc(g.ids.join("|"))}">Compare</button></li>`).join("")}</ul>` : `<p class="small faint">${S.companies.size ? "No likely duplicates." : "No records yet."}</p>`}</section>
+  <section class="panel"><header><h2>Pick two records</h2></header><div class="formgrid"><label>Keep${companyPicker("cm-a","Record to keep")}</label><label>Remove${companyPicker("cm-b","Record to fold in")}</label></div>
+    <div class="row"><button class="btn" id="cm-go">Compare</button><span class="small" id="cm-msg"></span></div></section><div id="cm-preview"></div>`;
+  $$("[data-cm]").forEach(b => b.onclick = () => { const ids = b.dataset.cm.split("|").sort((x,y) => richness(S.companies.get(y)) - richness(S.companies.get(x))); comparePreview(ids[0], ids[1]); });
+  $("#cm-go").onclick = () => { const a = findCompany($("#cm-a").value), b = findCompany($("#cm-b").value); if (!a || !b || a === b){ $("#cm-msg").textContent = "Pick two different records from the list."; return; } comparePreview(a, b); };
+}
+function richness(c){ return c ? Object.values(c).filter(v => v !== null && v !== "" && !(Array.isArray(v) && !v.length)).length : 0; }
+function comparePreview(a, b){
+  S.formOpen = true; const A = S.companies.get(a), B = S.companies.get(b);
+  const fields = ["types","aliases","description","sectors","website","country","city","year_founded","stage","email","linkedin"];
+  const relCount = id => [...S.relations.values()].filter(r => r.from === id || r.to === id).length;
+  $("#cm-preview").innerHTML = `<section class="panel"><header><h2>Keep ${esc(A.name)}, remove ${esc(B.name)}</h2><button class="btn link" id="cm-swap">Swap</button></header>
+    <div class="tbl-wrap"><table><thead><tr><th>Field</th><th>Keep: ${esc(A.name)}</th><th>Remove: ${esc(B.name)}</th></tr></thead><tbody>
+    ${fields.map(f => `<tr><td class="faint">${f.replace(/_/g," ")}</td><td class="small">${esc(Array.isArray(A[f]) ? A[f].join(", ") : A[f] ?? "")}</td><td class="small">${esc(Array.isArray(B[f]) ? B[f].join(", ") : B[f] ?? "")}</td></tr>`).join("")}
+    <tr><td class="faint">rounds</td><td>${list(A.rounds).length}</td><td>${list(B.rounds).length}</td></tr><tr><td class="faint">relationships</td><td>${relCount(a)}</td><td>${relCount(b)}</td></tr>
+    <tr><td class="faint">people</td><td>${(S.idx.peopleAt.get(a)||[]).length}</td><td>${(S.idx.peopleAt.get(b)||[]).length}</td></tr></tbody></table></div>
+    <label class="check"><input type="checkbox" id="cm-types" checked> Combine types (untick to keep only ${esc(list(A.types).join(", "))})</label>
+    <div class="row"><button class="btn primary" id="cm-do">Merge into ${esc(A.name)}</button><button class="btn" id="cm-cancel">Cancel</button><span class="small" id="cm-msg2"></span></div></section>`;
+  $("#cm-swap").onclick = () => comparePreview(b, a);
+  $("#cm-cancel").onclick = () => { S.formOpen = false; $("#cm-preview").innerHTML = ""; };
+  $("#cm-do").onclick = async () => { $("#cm-do").disabled = true; $("#cm-msg2").innerHTML = `<span class="spin"></span> Merging…`; try { await mergeCompanies(a, b, $("#cm-types").checked); S.formOpen = false; toast(`Merged into ${A.name}`); go("c-" + a); } catch (e) { $("#cm-msg2").textContent = "Merge stopped: " + (e.code||e.message); } };
+}
+async function mergeCompanies(a, b, combineTypes){
+  if (!writeGuard()) throw {message:"no write access"};
+  const A = S.companies.get(a), B = S.companies.get(b); const next = {...A};
+  for (const [k,v] of Object.entries(B)){
+    if (["created_at","updated_at","legacy_id"].includes(k)) continue;
+    if (Array.isArray(v)){ if (k === "types" && !combineTypes) continue; if (k === "rounds"){ next.rounds = [...list(A.rounds), ...v.filter(r => !list(A.rounds).some(x => norm(x.name) === norm(r.name) && (x.date||"") === (r.date||"")))]; continue; }
+      next[k] = k === "flags" ? uniq([...list(A[k]), ...v]) : (typeof v[0] === "string" || !v.length ? uniq([...list(A[k]), ...v]) : [...list(A[k]), ...v]); continue; }
+    if (k === "vc_stats"){ next.vc_stats = {...(v||{}), ...(A.vc_stats||{})}; continue; }
+    if (next[k] === null || next[k] === undefined || next[k] === "") next[k] = v;
+  }
+  next.aliases = uniq([...list(next.aliases), ...(norm(B.name) !== norm(A.name) || B.name !== A.name ? [B.name] : [])]).filter(x => x !== A.name);
+  next.merged_from = uniq([...list(A.merged_from), b, ...list(B.merged_from)]);
+  next.updated_at = nowIso();
+  if (list(next.types).length > 1) next.types = next.types.filter(t => t !== "Other");
+  await S.db.doc(`companies/${a}`).set(stripUndef(next));
+  // relationships
+  const seen = new Set([...S.relations.values()].filter(r => r.from !== b && r.to !== b).map(r => `${r.type}|${r.from}|${r.to}`));
+  for (const [rid,r] of [...S.relations]){
+    if (r.from !== b && r.to !== b) continue;
+    const nr = {...r, from:r.from === b ? a : r.from, to:r.to === b ? a : r.to};
+    const key = `${nr.type}|${nr.from}|${nr.to}`, rkey = `${nr.type}|${nr.to}|${nr.from}`;
+    if (nr.from === nr.to || seen.has(key) || (nr.type === "partnership" && seen.has(rkey))) await S.db.doc(`relations/${rid}`).delete();
+    else { await S.db.doc(`relations/${rid}`).set(stripUndef(nr)); seen.add(key); }
+  }
+  // people
+  for (const [pid,p] of S.people){
+    if (!list(p.roles).some(r => r.company_id === b)) continue;
+    const m = {}; for (const r of list(p.roles)){ const cid = r.company_id === b ? a : r.company_id; m[cid] = uniq([...(m[cid]||[]), ...list(r.roles)]); }
+    await S.db.doc(`people/${pid}`).update({roles:Object.entries(m).map(([company_id, roles]) => ({company_id, roles}))});
+  }
+  // investor ids inside other companies' rounds
+  for (const [cid,c] of S.companies){ if (cid === b) continue; const src = cid === a ? next : c; if (!list(src.rounds).some(r => list(r.investors).some(i => i.id === b))) continue;
+    await S.db.doc(`companies/${cid}`).update({rounds:list(src.rounds).map(r => ({...r, investors:list(r.investors).map(i => i.id === b ? {...i, id:a} : i)}))}); }
+  // bundles
+  for (const col of ["news","sources","legacylog"]){
+    const bb = await getBundle(col, b); if (!bb) continue;
+    const ab = await getBundle(col, a); const items = [...list(ab?.items), ...list(bb.items)];
+    await S.db.doc(`${col}/${a}`).set({...(ab||{}), ...(col === "legacylog" ? {entity_id:a} : {company_id:a}), items});
+    await S.db.doc(`${col}/${b}`).delete();
+  }
+  await S.db.doc(`companies/${b}`).delete();
+  await logChange("company", a, A.name, "merge", `Merged ${B.name} into ${A.name}`, {removed:{from:B, to:null}});
+  await logChange("company", b, B.name, "merge", `Merged into ${A.name}`);
+}
+async function mergePeople(a, b){
+  if (!writeGuard()) return; const A = S.people.get(a), B = S.people.get(b);
+  const m = {}; for (const r of [...list(A.roles), ...list(B.roles)]) m[r.company_id] = uniq([...(m[r.company_id]||[]), ...list(r.roles)]);
+  const next = {...A, roles:Object.entries(m).map(([company_id, roles]) => ({company_id, roles})), aliases:uniq([...list(A.aliases), ...list(B.aliases), B.name !== A.name ? B.name : null]), bio:A.bio || B.bio || null, linkedin:A.linkedin || B.linkedin || null, updated_at:nowIso()};
+  await S.db.doc(`people/${a}`).set(stripUndef(next));
+  const lb = await getBundle("legacylog", b); if (lb){ const la = await getBundle("legacylog", a); await S.db.doc(`legacylog/${a}`).set({entity_id:a, items:[...list(la?.items), ...list(lb.items)]}); await S.db.doc(`legacylog/${b}`).delete(); }
+  await S.db.doc(`people/${b}`).delete();
+  await logChange("person", a, A.name, "merge", `Merged ${B.name} into ${A.name}`, {removed:{from:B, to:null}});
+  toast(`Merged into ${A.name}`); go("p-" + a);
+}
+
+/* ------------------------------------------------------------------ change log */
+async function renderChanges(fromData){
+  if (fromData) return;
+  const v = $("#view"); v.innerHTML = `${statusBanner()}<h1>Change log</h1><div class="row"><label class="small muted">Show <select id="cl-kind" style="width:auto"><option value="">all changes</option><option value="company">companies</option><option value="person">people</option><option value="relation">relationships</option></select></label></div><div id="cl-body"><span class="spin"></span> Loading…</div>`;
+  let rows = [];
+  if (S.db){ try { const q = await S.db.collection("log").orderBy("at","desc").limit(500).get(); rows = q.docs.map(d => d.data()); } catch (e) { $("#cl-body").innerHTML = `<div class="note bad">Could not read the change log (${esc(e.code||"error")}).</div>`; return; } }
+  const names = await userNames(rows.map(r => r.by));
+  const draw = () => { const k = $("#cl-kind").value; const rs = rows.filter(r => !k || r.entity === k);
+    $("#cl-body").innerHTML = rs.length ? `<div class="tbl-wrap"><table><thead><tr><th>When</th><th>Who</th><th>Record</th><th>What changed</th></tr></thead><tbody>${rs.map(r => `<tr><td class="num small" style="white-space:nowrap">${esc(fmtTime(r.at))}</td><td class="small">${esc(names[r.by] || (r.by ? "Someone" : "Import"))}</td>
+      <td>${r.entity === "person" ? (S.people.has(r.entity_id) ? plink(r.entity_id) : esc(r.entity_name)) : (S.companies.has(r.entity_id) ? clink(r.entity_id) : esc(r.entity_name))}</td><td class="small">${esc(r.summary)}</td></tr>`).join("")}</tbody></table></div>`
+      : `<div class="empty">No changes recorded yet. Every edit, merge, deletion and extraction is listed here. Entries from the old app are on each company's page under History.</div>`; };
+  $("#cl-kind").onchange = draw; draw();
+}
+
+/* ------------------------------------------------------------------ source statistics */
+async function renderSources(fromData){
+  if (fromData && $("#ss-body")) return;
+  const v = $("#view"); v.innerHTML = `${statusBanner()}<h1>Source statistics</h1><div id="ss-body"><span class="spin"></span> Counting sources…</div>`;
+  let news = [], srcs = [];
+  if (S.db){ try { const [n, s] = await Promise.all([S.db.collection("news").get(), S.db.collection("sources").get()]); news = n.docs.map(d => d.data()); srcs = s.docs.map(d => d.data()); } catch (e) { $("#ss-body").innerHTML = `<div class="note bad">Could not read sources (${esc(e.code||"error")}).</div>`; return; } }
+  const count = (arr, f) => { const m = {}; for (const x of arr){ const k = f(x) || "unknown"; m[k] = (m[k]||0) + 1; } return Object.entries(m).sort((a,b) => b[1]-a[1]); };
+  const items = news.flatMap(b => list(b.items).map(x => ({...x, cid:b.company_id})));
+  const sitems = srcs.flatMap(b => list(b.items).map(x => ({...x, cid:b.company_id})));
+  const byNewsSrc = count(items, x => x.source || host(x.url)), byCat = count(items, x => x.category), bySrcDomain = count(sitems, x => x.url ? host(x.url) : (x.type || "pasted")), byMethod = count(sitems, x => x.type);
+  const coPerDomain = Object.entries(sitems.reduce((m,x) => { const k = x.url ? host(x.url) : (x.type||"pasted"); (m[k] ||= new Set()).add(x.cid); return m; }, {})).map(([k,s]) => [k, s.size]).sort((a,b) => b[1]-a[1]);
+  const origins = count([...S.companies.values()], c => (c.origin||"").replace(/^VC: .*/,"hard-coded portfolio list").replace(/^extraction:/,"extraction: "));
+  const barTable = (title, rows, note) => { const max = Math.max(1, ...rows.map(r => r[1])); return `<section class="panel"><header><h2>${title}</h2>${note ? `<span class="small faint">${note}</span>` : ""}</header>${rows.length ? `<table class="bars"><tbody>${rows.slice(0,15).map(([k,n]) => `<tr><td class="small" style="width:40%;overflow-wrap:anywhere">${esc(k)}</td><td><div class="bar" style="width:${(n/max*100).toFixed(1)}%"></div></td><td class="r num" style="width:60px">${n}</td></tr>`).join("")}</tbody></table>${rows.length > 15 ? `<p class="small faint">${rows.length - 15} more not shown</p>` : ""}` : `<p class="small faint">Nothing yet.</p>`}</section>`; };
+  const withSrc = new Set(sitems.map(x => x.cid)).size;
+  $("#ss-body").innerHTML = `<div class="stat-grid"><div class="stat"><span class="label">News articles</span><b>${items.length}</b></div><div class="stat"><span class="label">Extraction sources</span><b>${sitems.length}</b></div>
+    <div class="stat"><span class="label">Records with a source</span><b>${withSrc} of ${S.companies.size}</b></div><div class="stat"><span class="label">Records without one</span><b>${Math.max(0, S.companies.size - withSrc)}</b></div></div>
+    <div class="cols">${barTable("News by outlet", byNewsSrc)}${barTable("News by category", byCat)}</div>
+    <div class="cols">${barTable("Companies per source site", coPerDomain, "how many records each site fed")}${barTable("Extraction method", byMethod)}</div>
+    <div class="cols">${barTable("How records were first added", origins)}${barTable("All source entries by site", bySrcDomain)}</div>`;
+}
+
+/* ------------------------------------------------------------------ model calls */
+async function renderCalls(fromData){
+  if (fromData && $("#mc-body")) return;
+  const v = $("#view"); v.innerHTML = `${statusBanner()}<h1>Model calls</h1>
+  <p class="muted" style="margin:0;max-width:72ch">Every Claude call made from this page is logged here. Claude does not report token counts to pages, so tokens are estimated from text length (4 characters per token, about 1,600 tokens per image). Cost is an estimate at the API list prices below; the calls actually count against the signed-in person's Claude plan.</p>
+  <div id="mc-body"><span class="spin"></span> Loading…</div>`;
+  let rows = []; if (S.db){ try { const q = await S.db.collection("modelcalls").orderBy("at","desc").limit(1000).get(); rows = q.docs.map(d => d.data()); } catch {} }
+  const names = await userNames(rows.map(r => r.by));
+  const sum = (k) => rows.reduce((s,r) => s + (Number(r[k])||0), 0);
+  const byPurpose = {}; for (const r of rows){ const k = String(r.purpose||"").split(":")[0]; const o = byPurpose[k] ||= {n:0,inT:0,outT:0,cost:0}; o.n++; o.inT += r.input_tokens_est||0; o.outT += r.output_tokens_est||0; o.cost += r.cost_usd_est||0; }
+  const rt = S.rates;
+  $("#mc-body").innerHTML = `<div class="stat-grid"><div class="stat"><span class="label">Calls</span><b>${rows.length}</b></div><div class="stat"><span class="label">Failed</span><b>${rows.filter(r => !r.ok).length}</b></div>
+    <div class="stat"><span class="label">Input tokens (est.)</span><b>${sum("input_tokens_est").toLocaleString()}</b></div><div class="stat"><span class="label">Output tokens (est.)</span><b>${sum("output_tokens_est").toLocaleString()}</b></div>
+    <div class="stat"><span class="label">Cost at list price (est.)</span><b>USD ${sum("cost_usd_est").toFixed(2)}</b></div></div>
+  ${Object.keys(byPurpose).length ? `<section class="panel"><header><h2>By purpose</h2></header><div class="tbl-wrap"><table><thead><tr><th>Purpose</th><th class="r">Calls</th><th class="r">In tokens</th><th class="r">Out tokens</th><th class="r">USD est.</th></tr></thead><tbody>${Object.entries(byPurpose).map(([k,o]) => `<tr><td>${esc(k)}</td><td class="r num">${o.n}</td><td class="r num">${o.inT.toLocaleString()}</td><td class="r num">${o.outT.toLocaleString()}</td><td class="r num">${o.cost.toFixed(3)}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+  <div class="tbl-wrap"><table><thead><tr><th>When</th><th>Who</th><th>Purpose</th><th>Model</th><th class="r">In</th><th class="r">Out</th><th class="r">Images</th><th class="r">Seconds</th><th class="r">USD est.</th><th>Result</th></tr></thead><tbody>
+  ${rows.length ? rows.map(r => `<tr><td class="num small" style="white-space:nowrap">${esc(fmtTime(r.at))}</td><td class="small">${esc(names[r.by] || "Someone")}</td><td class="small">${esc(r.purpose)}${r.entity_id && S.companies.has(r.entity_id) ? "<br>" + clink(r.entity_id) : ""}</td>
+    <td class="small">${esc(r.model || r.tier_applied)}${r.tier_applied !== r.tier_requested ? ` <span class="faint">(asked ${esc(r.tier_requested)})</span>` : ""}</td><td class="r num">${(r.input_tokens_est||0).toLocaleString()}</td><td class="r num">${(r.output_tokens_est||0).toLocaleString()}</td><td class="r num">${r.images||0}</td>
+    <td class="r num">${((r.ms||0)/1000).toFixed(1)}</td><td class="r num">${(r.cost_usd_est||0).toFixed(4)}</td><td class="small">${r.ok ? (r.truncated ? "cut short" : "ok") : `<span class="bad">${esc(r.error)}</span>`}</td></tr>`).join("") : `<tr><td colspan="10" class="muted">No calls yet. Extraction and coordinate lookups will appear here.</td></tr>`}
+  </tbody></table></div>
+  <section class="panel"><header><h2>List prices used for the estimate</h2><span class="small faint">USD per million tokens</span></header>
+    <div class="tbl-wrap"><table><thead><tr><th>Tier</th><th>Input</th><th>Output</th></tr></thead><tbody>${["quick","default","complex"].map(t => `<tr><td>${t}</td><td><input type="number" step="any" class="rate" data-t="${t}" data-k="in" value="${esc(rt[t]?.in)}" style="max-width:120px"></td><td><input type="number" step="any" class="rate" data-t="${t}" data-k="out" value="${esc(rt[t]?.out)}" style="max-width:120px"></td></tr>`).join("")}</tbody></table></div>
+    ${canWrite() ? `<div class="row"><button class="btn" id="rate-save">Save prices</button><span class="small muted">Applies to calls made after saving.</span></div>` : ""}</section>`;
+  if ($("#rate-save")) $("#rate-save").onclick = async () => { if (!writeGuard()) return; const r = JSON.parse(JSON.stringify(S.rates)); $$(".rate").forEach(i => { r[i.dataset.t] ||= {}; r[i.dataset.t][i.dataset.k] = Number(i.value) || 0; }); await S.db.doc("meta/settings").set({rates:r}); S.rates = r; toast("Prices saved"); };
+}
+
+/* ------------------------------------------------------------------ public-site additions */
+function roundSource(r){
+  const out = [];
+  for (const [u, d] of [[r.source || r.source_url, r.source_retrieved || r.retrieved], [r.source_2, r.source_2_retrieved]]){
+    if (!u) continue;
+    out.push(`${safeUrl(u) ? link(u) : esc(u)}${d ? ` <span class="faint">${esc(fmtDate(d))}</span>` : ""}`);
+  }
+  if (r.archive && safeUrl(r.archive)) out.push(link(r.archive, "archived copy"));
+  return out.join("<br>") || `<span class="faint">none recorded</span>`;
+}
+function provenancePanel(c){
+  const rows = [], dd = (k, v) => v ? rows.push(`<dt>${k}</dt><dd>${v}</dd>`) : 0;
+  const when = d => d ? ` <span class="faint">retrieved ${esc(fmtDate(d))}</span>` : "";
+  dd("Record origin", esc(c.origin || ""));
+  for (const p of list(c.provenance)) dd(esc(list(p.fields).join(", ") || "Fields"), `${safeUrl(p.url) ? link(p.url) : esc(p.url||"")}${when(p.retrieved)}`);
+  const a = c.address_source; if (a) dd("Address", `${safeUrl(a.url) ? link(a.url, a.kind || null) : esc(a.kind || a.url || "")}${when(a.retrieved)}${a.archive && safeUrl(a.archive) ? " " + link(a.archive, "archived") : ""}`);
+  const g = c.geo; if (g) dd("Coordinates", `${esc(g.precision || "")} precision via ${esc(g.geocoder || "geocoder")}${g.source_url && safeUrl(g.source_url) ? " (" + link(g.source_url) + ")" : ""}${g.license ? ` <span class="faint">${esc(g.license)}</span>` : ""}${g.geocoded_at ? ` <span class="faint">${esc(g.geocoded_at)}</span>` : ""}`);
+  const x = c.extra || {}; for (const [k, v] of Object.entries(x)) if (/_source$/.test(k) && v) dd(esc(k.replace(/_source$/, "").replace(/_/g, " ")), esc(v));
+  dd("Last updated", esc(fmtTime(c.updated_at) || ""));
+  return rows.length ? `<section class="panel"><header><h2>Provenance</h2></header><dl class="facts">${rows.join("")}</dl></section>` : "";
+}
+async function renderAbout(){
+  const m = await window.SP_MANIFEST; const v = $("#view"); const cols = m?.collections || {};
+  const files = Object.entries(cols).map(([k, x]) => `<tr><td><a href="data/${esc(k)}.json" download>${esc(k)}.json</a></td><td class="r num">${esc(x.count)}</td><td class="num small">${esc(fmtTime(x.last_updated))}</td></tr>`).join("");
+  v.innerHTML = `<h1>About StartupPulse</h1>
+  <section class="panel"><p class="prose">StartupPulse is an open directory of startups, investors, support organisations, people and funding rounds, focused on the Philippines and Southeast Asia. It is free to use and needs no account.</p>
+  <p class="prose">Every fact should trace to a public source. Company pages list the source of each funding round, address and coordinate, with the date it was retrieved. Notes marked AUDIT, UNVERIFIED, AMBIGUOUS or SINGLE SOURCE show where a fact is still being checked.</p>
+  <p class="prose">The site is a read-only copy of the working database. It is refreshed after each weekly crawl and audit.${m?.exported_at ? ` This copy was exported ${esc(fmtTime(m.exported_at))} UTC.` : ""}</p></section>
+  <section class="panel"><header><h2>Download the data</h2></header><div class="tbl-wrap"><table><thead><tr><th>File</th><th class="r">Records</th><th>Last change</th></tr></thead><tbody>${files}</tbody></table></div>
+  <p class="small muted">JSON, one object per file keyed by record id. The Directory page also exports a CSV.</p></section>`;
+  const cur = $(`#nav a[data-v="about"]`); if (cur) cur.setAttribute("aria-current", "page");
+}
+window.SP_MANIFEST.then(m => { if (m?.exported_at){ S.asOf = m.exported_at.slice(0, 10); } });
+
+boot();
+</script>
+
+</body></html>

@@ -10,7 +10,7 @@ Run after every weekly crawl and every audit pass:
    Check that the counts add up to `db_usage` documents.
 2. `python3 -I tools/export.py site/data companies=FILE people=FILE ...` (one `col=file` per collection).
 3. If the artifact page changed (`list_files` sha256 of index.html differs from `tools/artifact_index.sha256`),
-   save it as `src/index.orig.html` and run `python3 -I tools/build_site.py src/index.orig.html site/index.html`.
+   save it as `src/index.orig.html` and run `python3 -I tools/build_site.py src/index.orig.html site/classic.html`. The directory home page (`site/index.html`, `app.js`, `app.css`) reads the same `site/data/*.json` and needs no rebuild.
    Each patch must match once, so a changed page fails loudly instead of shipping an editable page.
 4. Smoke test: serve `site/` locally and open `#directory`, `#c-c1`, `#about`.
 5. Commit `site/` with message `data: sync YYYY-MM-DD (N companies, M people)` and push to `main`.

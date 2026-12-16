@@ -1,10 +1,10 @@
 {
- "exported_at": "2026-12-16T08:54:41+00:00",
+ "exported_at": "2026-12-16T09:59:47+00:00",
  "source": "StartupPulse live artifact 67d53ad8-71d6-4d7a-bbcf-4f0d121d0722",
  "collections": {
   "companies": {
-   "count": 1407,
-   "last_updated": "2026-12-16T08:54:30.119228Z"
+   "count": 1450,
+   "last_updated": "2026-12-16T09:57:11.021461Z"
   },
   "people": {
    "count": 347,
