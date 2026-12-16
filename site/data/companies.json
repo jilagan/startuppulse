@@ -418,7 +418,8 @@
   "description": "AHG Lab is a venture studio that empowers entrepreneurs and enriches ecosystems through collaborative innovation, support, and investment in high-potential startups.",
   "flags": [
    "unverified: added from a hard-coded Foxmont Capital Partners portfolio list",
-   "AUDIT 2026-12-15: removed 1 round(s) [f145 Pre-Series A 4000000 USD]: duplicate of f74. USD 4M amount only in CB Insights (aggregator, partly paywalled); it labels the round Seed II, not Pre-Series A. No press release found: WEAK PROVENANCE."
+   "AUDIT 2026-12-15: removed 1 round(s) [f145 Pre-Series A 4000000 USD]: duplicate of f74. USD 4M amount only in CB Insights (aggregator, partly paywalled); it labels the round Seed II, not Pre-Series A. No press release found: WEAK PROVENANCE.",
+   "COMPLIANCE 2026-12-16: round f74 source moved from a commercial database page to The Manila Times (29 Aug 2023), which calls it a USD 4M Pre-Series A; TechNode reports the same figure. Name and date updated to match."
   ],
   "geo": {
    "geocoded_at": "2026-12-15",
@@ -449,12 +450,12 @@
    {
     "amount": 4000000,
     "currency": "USD",
-    "date": "2023-08-11",
+    "date": "2023-08-29",
     "id": "f74",
     "investors": [],
-    "name": "Seed II",
-    "source": "https://www.cbinsights.com/company/ahg-lab/financials",
-    "source_retrieved": "2026-12-15"
+    "name": "Pre-Series A",
+    "source": "https://manilatimes.net/2023/08/29/public-square/ahg-lab-raises-4m-to-empower-startup-ecosystem/1907467/amp",
+    "source_retrieved": "2026-12-16"
    }
   ],
   "sectors": [
@@ -466,7 +467,7 @@
   "types": [
    "Startup"
   ],
-  "updated_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "https://ahglab.com"
  },
  "c110": {
@@ -1794,7 +1795,8 @@
   "description": "Booky is a startup offering a subscription service, Booky Prime, that provides exclusive restaurant discounts, Buy 1 Get 1 deals, and cash giveaways, helping users save on dining experiences.",
   "flags": [
    "unverified: added from a hard-coded Foxmont Capital Partners portfolio list",
-   "AUDIT 2026-12-15: Seed USD 250K appears only in aggregators (CB Insights 2016; BounceWatch says 2019): AMBIGUOUS date. f18 USD 1.38M round: no public source found, UNVERIFIED."
+   "AUDIT 2026-12-15: Seed USD 250K appears only in aggregators (CB Insights 2016; BounceWatch says 2019): AMBIGUOUS date. f18 USD 1.38M round: no public source found, UNVERIFIED.",
+   "COMPLIANCE 2026-12-16: UNVERIFIED round f17: its only source was a commercial database page, now removed. No public news or press release found."
   ],
   "geo": {
    "geocoded_at": "2026-12-15",
@@ -1838,8 +1840,8 @@
      }
     ],
     "name": "Seed",
-    "source": "https://www.cbinsights.com/company/scrambled-eggs-pte-ltd/financials",
-    "source_retrieved": "2026-12-15"
+    "source": null,
+    "source_retrieved": null
    },
    {
     "amount": 1380000,
@@ -1873,7 +1875,7 @@
   "types": [
    "Startup"
   ],
-  "updated_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "https://booky.ph"
  },
  "c150": {
@@ -8938,7 +8940,8 @@
   "facebook": "https://www.facebook.com/coins.ph",
   "flags": [
    "unverified: added from a hard-coded Kickstart Ventures portfolio list",
-   "AUDIT 2026-12-15: f36 'USD 40M from Naspers, Innovation Endeavors and 15 others' was total funding to date; replaced with the May 2017 USD 5M Naspers-led Series A extension. Removed duplicate f278. Valuation USD 72M removed: it matches the 2019 Gojek acquisition price, not a valuation (UNVERIFIED, needs a source); 2022 reports put the value near USD 190-200M. Sources: https://techcrunch.com/2017/05/24/naspers-coins-ph-unbanked-bitcoin-fintech/amp , https://www.cbinsights.com/company/coinsph/financials"
+   "AUDIT 2026-12-15: f36 'USD 40M from Naspers, Innovation Endeavors and 15 others' was total funding to date; replaced with the May 2017 USD 5M Naspers-led Series A extension. Removed duplicate f278. Valuation USD 72M removed: it matches the 2019 Gojek acquisition price, not a valuation (UNVERIFIED, needs a source); 2022 reports put the value near USD 190-200M. Sources: https://techcrunch.com/2017/05/24/naspers-coins-ph-unbanked-bitcoin-fintech/amp , https://www.cbinsights.com/company/coinsph/financials",
+   "COMPLIANCE 2026-12-16: round f37 source moved from a commercial database page to the Coins.ph blog announcement (Series C, USD 30M, led by Ribbit Capital, May 2022). Also: prnewswire.com/news-releases/joffre-capital-announces-successful-fundraise-at-portfolio-company-coinsph-301551169.html"
   ],
   "geo": {
    "geocoded_at": "2026-12-15",
@@ -9011,8 +9014,8 @@
     "id": "f37",
     "investors": [],
     "name": "Series C",
-    "source": "https://www.cbinsights.com/company/coinsph/financials",
-    "source_retrieved": "2026-12-15"
+    "source": "https://coins.ph/blog/coinsph-series-c-ribbit-capital",
+    "source_retrieved": "2026-12-16"
    }
   ],
   "sectors": [
@@ -9022,7 +9025,7 @@
   "types": [
    "Startup"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "https://coins.ph"
  },
  "c380": {
@@ -13078,7 +13081,8 @@
   },
   "flags": [
    "unverified: added from a hard-coded Manila Angel Investors Network (MAIN) portfolio list",
-   "AUDIT 2026-12-15: removed 1 round(s) [f51 Pre-Series A None USD]: f51 duplicated f152. Nov 2021 round amount undisclosed; stage label disputed. Not recorded: a 2019 USD 1.5M seed (e27, https://e27.co/expanding-in-vietnam-this-is-how-flowerstore-blooms-through-a-pandemic-20200922/)."
+   "AUDIT 2026-12-15: removed 1 round(s) [f51 Pre-Series A None USD]: f51 duplicated f152. Nov 2021 round amount undisclosed; stage label disputed. Not recorded: a 2019 USD 1.5M seed (e27, https://e27.co/expanding-in-vietnam-this-is-how-flowerstore-blooms-through-a-pandemic-20200922/).",
+   "COMPLIANCE 2026-12-16: UNVERIFIED round f152: its only sources were commercial databases, now removed. No public announcement found."
   ],
   "geo": {
    "geocoded_at": "2026-12-15",
@@ -13136,9 +13140,9 @@
       "name": "IdeaSpace Ventures"
      }
     ],
-    "name": "Funding round (Seed per CB Insights, Series A per PitchBook)",
-    "source": "https://www.cbinsights.com/company/flowerstore/financials",
-    "source_retrieved": "2026-12-15"
+    "name": "Funding round (stage unconfirmed)",
+    "source": null,
+    "source_retrieved": null
    }
   ],
   "sectors": [
@@ -13149,7 +13153,7 @@
   "types": [
    "Startup"
   ],
-  "updated_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "https://flowerstore.ph"
  },
  "c491": {
@@ -20115,7 +20119,8 @@
   "created_at": "2025-10-11T06:41:51Z",
   "description": "B2B ERP platform and fintech for Philippine sari-sari stores | From website: Packworks empowers Filipino sari-sari entrepreneurs through scalable, digital technology, enhancing their operations and financial literacy to drive community-based micro-retail growth.",
   "flags": [
-   "AUDIT 2026-12-15: removed 3 round(s) [f240 Seed 2000000 USD; f276 Funding round 3500000 PHP; f277 Funding round 60000 USD]: f240 duplicated the USD 2M seed; f277 duplicated the USD 60K grant; f276 PHP 3.5M was the peso conversion of that grant. USD 2M round was labelled Series A; press calls it a seed."
+   "AUDIT 2026-12-15: removed 3 round(s) [f240 Seed 2000000 USD; f276 Funding round 3500000 PHP; f277 Funding round 60000 USD]: f240 duplicated the USD 2M seed; f277 duplicated the USD 60K grant; f276 PHP 3.5M was the peso conversion of that grant. USD 2M round was labelled Series A; press calls it a seed.",
+   "COMPLIANCE 2026-12-16: round f19 source moved from a commercial database page to Manila Bulletin (10 Jul 2024), DOST-PCIEERD Startup Grant Fund. Philstar (13 Jul 2024) gives PHP 3.5M total."
   ],
   "legacy_id": 70,
   "legacy_types": [
@@ -20171,8 +20176,8 @@
      }
     ],
     "name": "Government grant",
-    "source": "https://www.cbinsights.com/company/the-pack-2/financials",
-    "source_retrieved": "2026-12-15"
+    "source": "https://mb.com.ph/2024/7/10/dost-packworks-partner-for-ai-powered-sari-sari-stores",
+    "source_retrieved": "2026-12-16"
    }
   ],
   "sectors": [
@@ -20181,7 +20186,7 @@
   "types": [
    "Startup"
   ],
-  "updated_at": "2026-12-15T08:00:30Z",
+  "updated_at": "2026-12-16",
   "website": "https://packworks.io",
   "year_founded": 2018
  },
@@ -45871,41 +45876,44 @@
   "website": "fluor.com"
  },
  "tf-for-women-foundation": {
-  "address": "World Plaza Tower, Taguig, 1630, Philippines",
+  "address": "Taguig City",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026. No unit/floor given. SGPGrid gives WORLD PLAZA TOWER; TAGUIG, NCR 1630. First search found nothing; found with second query on 'FTW Foundation'.",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/ftw-foundation"
+   "kind": "none",
+   "method": null,
+   "note": "Street address removed 16 Dec 2026: its only source was a commercial database. City from the industry association member list.",
+   "retrieved": null,
+   "url": null
   },
   "aliases": [],
   "city": "Taguig",
   "country": "Philippines",
   "created_at": "2026-12-16T00:00:00Z",
   "description": "",
-  "flags": [],
+  "flags": [
+   "COMPLIANCE 2026-12-16: street address removed (only source was a commercial database). City-level only until a public source is found.",
+   "GEO: city centroid only (no street or building match)"
+  ],
   "geo": {
-   "geocoded_at": "2026-12-15",
-   "geocoder": "Photon (Komoot), OpenStreetMap data",
-   "lat": 14.553195,
-   "license": "ODbL",
-   "lng": 121.047758,
-   "matched": "World Plaza, 30th Street, Taguig District 2, Taguig, Metro Manila",
-   "osm": "way/32487609",
-   "osm_class": "building/office",
-   "place_rank": null,
-   "precision": "building",
-   "query": "World Plaza Tower, Taguig, 1630, Philippines"
+   "geocoded_at": "2026-12-16",
+   "geocoder": "centroid of 2023 city/municipality boundary",
+   "lat": 14.513534,
+   "license": "CC BY-IGO",
+   "lng": 121.060587,
+   "matched": "City of Taguig",
+   "osm": null,
+   "precision": "city",
+   "psgc": 1381500000,
+   "query": "Taguig"
   },
-  "lat": 14.553195,
+  "lat": 14.513534,
   "links": [
    {
     "db": "phdc-tech-firms",
     "id": "org:for-women-foundation"
    }
   ],
-  "lng": 121.047758,
+  "lng": 121.060587,
   "memberships": [
    {
     "association": "AAP",
@@ -45935,7 +45943,7 @@
   "types": [
    "Association"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "ftwfoundation.org"
  },
  "tf-fpt-software": {
@@ -52551,13 +52559,14 @@
   "website": "ixlph.com"
  },
  "tf-ja-philippines": {
-  "address": "Unit 606, 6th floor Metropolitan Condo, Sacred Heart Street corner Metropolitan Avenue and Kamagong Street, San Antonio Village, Makati City",
+  "address": "Makati City",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026. Third-party profile (CB Insights); not confirmed on official site.",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/ja-philippines"
+   "kind": "none",
+   "method": null,
+   "note": "Street address removed 16 Dec 2026: its only source was a commercial database. City from the industry association member list.",
+   "retrieved": null,
+   "url": null
   },
   "aliases": [],
   "city": "City of Makati",
@@ -52566,10 +52575,11 @@
   "description": "",
   "flags": [
    "GEO: point is the centre of the city or municipality, not the office",
-   "GEO: city centroid only (no street or building match)"
+   "GEO: city centroid only (no street or building match)",
+   "COMPLIANCE 2026-12-16: street address removed (only source was a commercial database). City-level only until a public source is found."
   ],
   "geo": {
-   "geocoded_at": "2026-12-15",
+   "geocoded_at": "2026-12-16",
    "geocoder": "centroid of 2023 city/municipality boundary",
    "lat": 14.553754,
    "license": "CC BY-IGO",
@@ -52578,8 +52588,7 @@
    "osm": null,
    "precision": "city",
    "psgc": 1380300000,
-   "query": "Makati",
-   "source": "https://github.com/faeldon/philippines-json-maps/releases/tag/2023-4q (OCHA COD-AB, NAMRIA and PSA)"
+   "query": "Makati"
   },
   "lat": 14.553754,
   "links": [
@@ -52618,7 +52627,7 @@
   "types": [
    "Association"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "japhilippines.org"
  },
  "tf-jbwmsc": {
@@ -52807,10 +52816,11 @@
   "address": "19th Floor Nex Tower 6786 Ayala Avenue, Makati City",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026. JLL 2019 newsroom release confirms move to NEX Tower, Ayala Ave (jll.com/en-sea/newsroom/jll-ph-moves-to-new-hq-anticipates-growth-in-ph-property-sector); Kalibrr lists a Paseo de Roxas, Makati address",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/jones-lang-lasalle-philippines"
+   "kind": "company website",
+   "method": "news release",
+   "note": "JLL news release (29 Aug 2019) confirms the office at NEX Tower, Ayala Avenue. The floor is not confirmed by a public source.",
+   "retrieved": "2026-12-16",
+   "url": "https://www.jll.com/en-sea/newsroom/jll-ph-moves-to-new-hq-anticipates-growth-in-ph-property-sector"
   },
   "aliases": [
    "Jones Lang LaSalle SSC (Philippines), Inc."
@@ -52820,7 +52830,8 @@
   "created_at": "2026-12-16T00:00:00Z",
   "description": "",
   "flags": [
-   "GEO: point is the centre of the city or municipality, not the office"
+   "GEO: point is the centre of the city or municipality, not the office",
+   "COMPLIANCE 2026-12-16: address source moved from a commercial database page to JLL's own news release."
   ],
   "geo": {
    "geocoded_at": "2026-12-16",
@@ -52893,7 +52904,7 @@
   "types": [
    "Corporate"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "jll.com"
  },
  "tf-jose-rizal-memorial-state-university": {
@@ -61460,10 +61471,11 @@
   "address": "6th Floor Glass Tower Building, 115 C. Palanca St., Legaspi Village, Makati City, Metro Manila, Philippines",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026. Summary did not tie the wording to a specific directory; picked the most likely (CB Insights; Kalibrr also listed). SGP Grid gives Rada Street, Legaspi Village, Makati.",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/philippine-business-for-education"
+   "kind": "job board",
+   "method": "web search",
+   "note": "Kalibrr company page gives 6/F 115 Glass Tower, C. Palanca Jr. St., Legaspi Village, Makati.",
+   "retrieved": "2026-12-16",
+   "url": "https://www.kalibrr.com/id-ID/c/philippines-business-for-education/jobs"
   },
   "aliases": [],
   "city": "City of Makati",
@@ -61472,7 +61484,8 @@
   "description": "",
   "flags": [
    "GEO: point is the centre of the city or municipality, not the office",
-   "GEO: city centroid only (no street or building match)"
+   "GEO: city centroid only (no street or building match)",
+   "COMPLIANCE 2026-12-16: address source moved from a commercial database page to the public Kalibrr company page."
   ],
   "geo": {
    "geocoded_at": "2026-12-15",
@@ -61524,7 +61537,7 @@
   "types": [
    "Association"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "pbed.ph"
  },
  "tf-philippine-chamber-of-commerce-and-industry": {
@@ -67851,13 +67864,14 @@
   "updated_at": "2026-12-16T00:00:00Z"
  },
  "tf-singlife-philippines": {
-  "address": "12th Floor, Udenna Tower, Rizal Drive corner 4th Avenue, Bonifacio Global City, Taguig 1634",
+  "address": "12/F Net Quad Bldg., 4th Ave. cor. 21st St., Bonifacio Global City, Taguig",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026. Insurance Commission actuary lists (2022-2023) give older address 12/F Net Quad Bldg., 4th Ave. cor. 21st St., BGC.",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/singlife-philippines"
+   "kind": "government registry",
+   "method": "web search",
+   "note": "Insurance Commission list of accredited actuaries (31 Oct 2023). May be out of date.",
+   "retrieved": "2026-12-16",
+   "url": "https://www.insurance.gov.ph/wp-content/uploads/2023/11/List-of-Accredited-Insurance-Actuaries-as-of-31-October-2023.pdf"
   },
   "aliases": [],
   "city": "Taguig",
@@ -67865,30 +67879,29 @@
   "created_at": "2026-12-16T00:00:00Z",
   "description": "",
   "flags": [
-   "GEO: point is a mapped place on the named street, not the building",
-   "GEO: full address not found; matched shorter query \"Rizal Drive corner 4th Avenue, Bonifacio Global City, Taguig 1634, Philippines\""
+   "COMPLIANCE 2026-12-16: the Udenna Tower address came only from a commercial database and was removed. Address now from the Insurance Commission (Oct 2023); map point at city level until re-geocoded.",
+   "GEO: city centroid only (no street or building match)"
   ],
   "geo": {
-   "geocoded_at": "2026-12-15",
-   "geocoder": "Photon (Komoot), OpenStreetMap data",
-   "lat": 14.555228,
-   "license": "ODbL",
-   "lng": 121.048049,
-   "matched": "Market on 5th Avenue, Rizal Drive, Taguig District 2, Taguig, Metro Manila",
-   "osm": "node/2639211889",
-   "osm_class": "amenity/restaurant",
-   "place_rank": null,
-   "precision": "street",
-   "query": "Rizal Drive corner 4th Avenue, Bonifacio Global City, Taguig 1634, Philippines"
+   "geocoded_at": "2026-12-16",
+   "geocoder": "centroid of 2023 city/municipality boundary",
+   "lat": 14.513534,
+   "license": "CC BY-IGO",
+   "lng": 121.060587,
+   "matched": "City of Taguig",
+   "osm": null,
+   "precision": "city",
+   "psgc": 1381500000,
+   "query": "Taguig"
   },
-  "lat": 14.555228,
+  "lat": 14.513534,
   "links": [
    {
     "db": "phdc-tech-firms",
     "id": "org:singlife-philippines"
    }
   ],
-  "lng": 121.048049,
+  "lng": 121.060587,
   "memberships": [
    {
     "association": "IBPAP",
@@ -67918,7 +67931,7 @@
   "types": [
    "Corporate"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "singlife.com.ph"
  },
  "tf-six-eleven-global-services-and-solution": {
@@ -74582,13 +74595,14 @@
   "website": "vertiv.com"
  },
  "tf-verto-network-solutions": {
-  "address": "32 Flr. One San Miguel Avenue Bldg., No. 1 San Miguel Avenue, Pasig City 1605",
+  "address": "Pasig City",
   "address_source": {
    "archive": null,
-   "kind": "directory",
-   "note": "Found by web search on 15 Dec 2026.",
-   "retrieved": "2026-12-15",
-   "url": "https://www.cbinsights.com/company/verto-1"
+   "kind": "none",
+   "method": null,
+   "note": "Street address removed 16 Dec 2026: its only source was a commercial database. City from the industry association member list.",
+   "retrieved": null,
+   "url": null
   },
   "aliases": [],
   "city": "Pasig",
@@ -74596,30 +74610,29 @@
   "created_at": "2026-12-16T00:00:00Z",
   "description": "",
   "flags": [
-   "GEO: point is a mapped place on the named street, not the building",
-   "GEO: full address not found; matched shorter query \"No. 1 San Miguel Avenue, Pasig City 1605, Philippines\""
+   "COMPLIANCE 2026-12-16: street address removed (only source was a commercial database). City-level only until a public source is found.",
+   "GEO: city centroid only (no street or building match)"
   ],
   "geo": {
-   "geocoded_at": "2026-12-15",
-   "geocoder": "Photon (Komoot), OpenStreetMap data",
-   "lat": 14.578269,
-   "license": "ODbL",
-   "lng": 121.057635,
-   "matched": "Uncle John's, 1 San Miguel Avenue, Pasig First District, Pasig, Metro Manila",
-   "osm": "node/255067057",
-   "osm_class": "shop/convenience",
-   "place_rank": null,
-   "precision": "street",
-   "query": "No. 1 San Miguel Avenue, Pasig City 1605, Philippines"
+   "geocoded_at": "2026-12-16",
+   "geocoder": "centroid of 2023 city/municipality boundary",
+   "lat": 14.600595,
+   "license": "CC BY-IGO",
+   "lng": 121.075235,
+   "matched": "City of Pasig",
+   "osm": null,
+   "precision": "city",
+   "psgc": 1381200000,
+   "query": "Pasig"
   },
-  "lat": 14.578269,
+  "lat": 14.600595,
   "links": [
    {
     "db": "phdc-tech-firms",
     "id": "org:verto-network-solutions"
    }
   ],
-  "lng": 121.057635,
+  "lng": 121.075235,
   "memberships": [
    {
     "association": "IBPAP",
@@ -74649,7 +74662,7 @@
   "types": [
    "Corporate"
   ],
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16",
   "website": "vertocommunications.com"
  },
  "tf-virtual-staffing-solutions": {

@@ -3,7 +3,8 @@ Usage: python3 -I export.py OUT_DIR col1=file1 col2=file2 ...
 Writes OUT_DIR/<col>.json as {id: data} plus OUT_DIR/manifest.json."""
 import json, sys, os, re, datetime
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-DROP = {"log": {"by"}}           # claude.ai user ids of editors: private
+DROP = {"log": {"by"},           # claude.ai user ids of editors: private
+        "people": {"linkedin", "email", "phone", "mobile", "personal_email"}}  # Data Privacy Act: public business roles only
 UID = re.compile(r"^user_[A-Za-z0-9]+$")
 def scrub(v):
     if isinstance(v, dict): return {k: scrub(x) for k, x in v.items()}

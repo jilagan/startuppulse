@@ -41,7 +41,7 @@
 
   /* ---------- state in the hash: #/orgs?g=startups&q=..&sector=.. ---------- */
   function parse() {
-    const h = location.hash.replace(/^#\/?/, "");
+    const h = location.hash.replace(/^#\/?/, "").split("#")[0];
     const [path, qs] = h.split("?");
     return { parts: path.split("/").filter(Boolean).map(decodeURIComponent), q: Object.fromEntries(new URLSearchParams(qs || "")) };
   }
@@ -235,11 +235,12 @@
     const p = P[id]; if (!p) { app.innerHTML = `<p class="empty">Person not found.</p>`; return; }
     app.innerHTML = `<div class="card"><div class="phead"><div class="logo big">${initial(p.name)}</div><div><h1>${esc(p.name)}</h1></div></div>
       <div class="sec"><h3>Organizations</h3><table><thead><tr><th>Organization</th><th>Role</th></tr></thead><tbody>${(p.roles || []).map(r => `<tr><td>${C[r.company_id] ? `<a href="#/org/${encodeURIComponent(r.company_id)}">${esc(C[r.company_id].name)}</a>` : "—"}</td><td>${esc((r.roles || []).join(", "))}</td></tr>`).join("")}</tbody></table></div>
-      <div class="sec"><details class="src"><summary>Sources</summary><ul><li>Collected ${esc((p.created_at || "").slice(0, 10))}${p.provenance ? " · " + (p.provenance || []).map(x => x.url ? link(x.url) : "").join(" ") : ""}</li></ul></details></div></div>`;
+      <div class="sec"><details class="src"><summary>Sources</summary><ul><li>Collected ${esc((p.created_at || "").slice(0, 10))}${p.provenance ? " · " + (p.provenance || []).map(x => x.url ? link(x.url) : "").join(" ") : ""}${p.source_url ? " · " + link(p.source_url) : ""}</li></ul></details>
+      <p style="color:var(--muted);font-size:13px">Listed in a public business role only. To correct or remove this record, email <a href="mailto:build.jgsom@ateneo.edu">build.jgsom@ateneo.edu</a>. <a href="#/about#privacy">Privacy notice</a>.</p></div></div>`;
   }
 
   /* ---------- map ---------- */
-  function tiles(m) { L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(m); }
+  function tiles(m) { L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: 'Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) · Geocoding: <a href="https://photon.komoot.io" target="_blank" rel="noopener">Photon</a>, <a href="https://nominatim.org" target="_blank" rel="noopener">Nominatim</a> · <a href="#/about">Data credits</a>' }).addTo(m); }
   function mapPage(q) {
     const g = q.g || "startups"; const list = filterOrgs(q).filter(o => o.d.lat != null);
     app.innerHTML = `<div class="card"><div class="bar"><span><b style="color:var(--ink)">${list.length}</b> ${GROUP_LABEL[g].toLowerCase()} with a map point · <a href="#/orgs?${new URLSearchParams(q).toString()}">Back to list</a></span>
@@ -261,13 +262,28 @@
   /* ---------- about ---------- */
   function about() {
     const M = cache.__manifest || {};
+    const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
     app.innerHTML = `<div class="card"><div class="sec"><h3>About StartupPulse</h3>
       <p>StartupPulse is an open directory of Philippine startups, the investors that fund them, and the wider tech, IT-BPM and data industry. It is maintained by Ateneo BUILD for students and researchers as a free alternative to commercial startup databases.</p>
       <p>Startups are shown by default. Companies, universities and associations from the IBPAP, AAP and PSIA member lists can be shown with the <a href="#/orgs?g=others">Companies & institutions</a> filter.</p></div>
-      <div class="sec"><h3>Sources and provenance</h3><p>Every profile has a <b>Sources</b> tab listing where each fact came from: the public page URL and the date it was read. Addresses carry their source and the OpenStreetMap match used for the map point. Funding figures were audited against public reporting in December 2026; corrections are noted on each profile.</p>
-      <p>Map data © OpenStreetMap contributors (ODbL). Wikidata facts are CC0.</p></div>
-      <div class="sec"><h3>Data</h3><p>Data last exported ${esc((M.exported_at || "").slice(0, 10))}. Download the JSON files: ${["companies", "people", "relations", "news", "sources"].map(c => `<a href="data/${c}.json">${c}</a>`).join(" · ")}.</p>
-      <p>The December 2025 snapshot used in published research is archived separately (Zenodo, DOI 10.5281/zenodo.25122958) and is not changed by this site. <a href="classic.html">Open the classic view</a>.</p></div></div>`;
+      <div class="sec" id="credits"><h3>Data sources and licences</h3>
+      <p>Facts come only from public pages that anyone can open without signing in. Every profile has a <b>Sources</b> tab with the page URL and the date it was read. Commercial databases that need an account or restrict reuse are not used as sources; where one was found earlier, it was replaced with a public source or the fact is marked unverified.</p>
+      <ul>
+        <li><b>Map and geocoded coordinates:</b> © ${ext("https://www.openstreetmap.org/copyright", "OpenStreetMap contributors")}, available under the ${ext("https://opendatacommons.org/licenses/odbl/", "Open Database License (ODbL)")}. Coordinates matched to OpenStreetMap features are derived from that data and are shared under the ODbL. Geocoding was done with ${ext("https://photon.komoot.io", "Photon")} by Komoot (main geocoder) and ${ext("https://nominatim.org", "Nominatim")} (light use, within its usage policy). Map tiles are served by the OpenStreetMap Foundation.</li>
+        <li><b>City-centre points:</b> computed from 2023 Philippine city and municipality boundaries (OCHA COD-AB from PSA and NAMRIA, via ${ext("https://github.com/faeldon/philippines-json-maps/releases/tag/2023-4q", "philippines-json-maps 2023-4q")}), licensed ${ext("https://creativecommons.org/licenses/by/3.0/igo/", "CC BY-IGO 3.0")}. These are shown as hollow pins.</li>
+        <li><b>Wikidata:</b> some company facts and coordinates come from ${ext("https://www.wikidata.org", "Wikidata")}, released under ${ext("https://creativecommons.org/publicdomain/zero/1.0/", "CC0")}.</li>
+        <li><b>Listed-company financials:</b> summarised from public disclosures on ${ext("https://edge.pse.com.ph", "PSE EDGE")} (The Philippine Stock Exchange). Figures are facts restated with a link to each filing; the filings themselves are not copied.</li>
+        <li><b>Industry association members:</b> public member directories of ${ext("https://www.ibpap.org", "IBPAP")}, ${ext("https://aap.ph", "AAP")} and ${ext("https://psia.org.ph", "PSIA")}.</li>
+        <li><b>Programmes and events:</b> public announcements from IGNITE / Startup World Cup Philippines, StartUp QC (Quezon City Government), Philippine Startup Week (DICT), QBO and IdeaSpace.</li>
+        <li><b>Funding rounds and news:</b> public news articles and press releases, linked on each round. Headlines and short summaries only; read the full story at the source.</li>
+      </ul>
+      <p>Map data © OpenStreetMap contributors (ODbL). Wikidata facts are CC0. Other facts are compiled from the public sources listed on each profile.</p></div>
+      <div class="sec" id="privacy"><h3>Privacy notice</h3>
+      <p>StartupPulse lists people only in their public business roles (for example founder, CEO or partner) as stated in news reports, company websites, and programme or association announcements. Each person's profile links to those sources. We do not collect or publish personal contact details, home addresses, personal social media profiles, or sensitive personal information. Records are processed for research and education under the Philippine Data Privacy Act of 2012 (Republic Act No. 10173).</p>
+      <p>If you are listed and want a record corrected or removed, or want to ask about how your information is used, email <a href="mailto:build.jgsom@ateneo.edu">build.jgsom@ateneo.edu</a> with the page link. We act on requests promptly and record the change.</p></div>
+      <div class="sec"><h3>Data</h3><p>Data last exported ${esc((M.exported_at || "").slice(0, 10))}. Download the JSON files: ${["companies", "people", "relations", "news", "sources"].map(c => `<a href="data/${c}.json">${c}</a>`).join(" · ")}. If you reuse the map coordinates, keep the OpenStreetMap credit and share them under the ODbL.</p>
+      <p>The snapshot used in published research is archived separately (Zenodo, DOI 10.5281/zenodo.25122958) and is not changed by this site. <a href="classic.html">Open the classic view</a>.</p></div></div>`;
+    const h = location.hash.split("#")[2]; if (h) document.getElementById(h)?.scrollIntoView();
   }
 
   $("#topsearch").onsubmit = e => { e.preventDefault(); go("orgs", { g: "all", q: $("#q").value.trim() }); };

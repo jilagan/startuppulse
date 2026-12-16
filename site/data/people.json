@@ -2,7 +2,6 @@
  "p1": {
   "created_at": "2025-10-11T07:44:50Z",
   "legacy_id": 1,
-  "linkedin": "https://www.linkedin.com/in/bing-tan-1a727a/",
   "name": "Bing Tan",
   "roles": [
    {
@@ -119,7 +118,6 @@
  "p113": {
   "created_at": "2025-10-11T13:11:59Z",
   "legacy_id": 113,
-  "linkedin": "https://www.linkedin.com/in/lisa-gokongwei-cheng-37a04b46/",
   "name": "Lisa Gokongwei-Cheng",
   "origin": "Extracted from Kaya Founders news articles",
   "roles": [
@@ -134,7 +132,6 @@
  "p114": {
   "created_at": "2025-10-11T13:11:59Z",
   "legacy_id": 114,
-  "linkedin": "https://www.linkedin.com/in/constantin-robertz-299a288/",
   "name": "Constantin Robertz",
   "origin": "Extracted from Kaya Founders news articles",
   "roles": [
@@ -331,7 +328,6 @@
  "p128": {
   "created_at": "2025-10-11T13:52:20Z",
   "legacy_id": 128,
-  "linkedin": "https://www.linkedin.com/in/dennis-velasco/",
   "name": "Dennis Velasco",
   "origin": "Extracted from Prosperna news articles",
   "roles": [
@@ -664,7 +660,6 @@
  "p151": {
   "created_at": "2025-10-11T16:16:26Z",
   "legacy_id": 151,
-  "linkedin": "https://sg.linkedin.com/in/vicknesh-r-pillay",
   "name": "Vicknesh R Pillay",
   "origin": "Extracted from TNB Aura news articles",
   "roles": [
@@ -798,7 +793,6 @@
  "p161": {
   "created_at": "2025-10-12T00:43:05Z",
   "legacy_id": 161,
-  "linkedin": "https://www.linkedin.com/in/nix-nolledo-84491211/",
   "name": "Nix Nolledo",
   "origin": "Extracted from Xurpas news articles",
   "roles": [
@@ -1089,7 +1083,6 @@
  "p183": {
   "created_at": "2025-10-12T03:13:20Z",
   "legacy_id": 183,
-  "linkedin": "https://www.linkedin.com/in/joanyao/",
   "name": "Joan Yao",
   "origin": "Extracted from Kickstart Ventures news articles",
   "roles": [
@@ -1324,7 +1317,6 @@
  "p2": {
   "created_at": "2025-10-11T07:44:50Z",
   "legacy_id": 2,
-  "linkedin": "https://www.linkedin.com/in/hubert-yap-9b613589/",
   "name": "Hubert Yap",
   "roles": [
    {
@@ -1627,7 +1619,6 @@
  "p219": {
   "created_at": "2025-10-12T03:39:40Z",
   "legacy_id": 219,
-  "linkedin": "https://www.linkedin.com/in/francovarona/",
   "name": "Franco Varona",
   "origin": "Extracted from article: https://sandbox.saascon.ph/",
   "roles": [
@@ -2624,7 +2615,6 @@
   ],
   "created_at": "2025-10-12T10:32:12Z",
   "legacy_id": 296,
-  "linkedin": "https://sg.linkedin.com/in/rolanmarcogarcia",
   "name": "Rolan Marco Garcia",
   "origin": "Extracted from article: https://embiggengroup.com/embiggen-v/",
   "roles": [
@@ -2936,7 +2926,6 @@
  "p315": {
   "created_at": "2025-10-12T12:37:42Z",
   "legacy_id": 315,
-  "linkedin": "https://www.linkedin.com/in/claireongcangco/",
   "name": "Claire Ongcangco",
   "origin": "Extracted from article: https://www.tatlerasia.com/power-purpose/wealth/parlon-founder-kristine-claire-ongcangco",
   "roles": [
@@ -2958,7 +2947,6 @@
  "p316": {
   "created_at": "2025-10-12T12:37:42Z",
   "legacy_id": 316,
-  "linkedin": "https://www.linkedin.com/in/mccornejo/",
   "name": "Miko Cornejo",
   "origin": "Extracted from article: https://www.tatlerasia.com/power-purpose/wealth/parlon-founder-kristine-claire-ongcangco",
   "roles": [
@@ -2980,7 +2968,6 @@
  "p317": {
   "created_at": "2025-10-12T13:43:05Z",
   "legacy_id": 317,
-  "linkedin": "https://www.linkedin.com/in/jessdemesa/",
   "name": "Jessica de Mesa-Lim",
   "origin": "Text Extraction",
   "roles": [
@@ -2995,7 +2982,6 @@
  "p318": {
   "created_at": "2025-10-12T13:43:05Z",
   "legacy_id": 318,
-  "linkedin": "https://ph.linkedin.com/in/victorslim",
   "name": "Victor Seunglee Lim",
   "origin": "Text Extraction",
   "roles": [
@@ -3081,7 +3067,6 @@
  "p323": {
   "created_at": "2025-10-12T14:03:53Z",
   "legacy_id": 323,
-  "linkedin": "https://www.linkedin.com/in/danielsommer/",
   "name": "Dan Sommer",
   "origin": "Extracted from EDGE Tutor news articles",
   "roles": [
@@ -3097,7 +3082,6 @@
  "p324": {
   "created_at": "2025-10-12T14:03:53Z",
   "legacy_id": 324,
-  "linkedin": "https://www.linkedin.com/in/david-berger-bcre-pro-5a9784266/",
   "name": "David Berger",
   "origin": "Extracted from EDGE Tutor news articles",
   "roles": [
@@ -3154,7 +3138,6 @@
  "p328": {
   "created_at": "2025-10-12T14:07:57Z",
   "legacy_id": 328,
-  "linkedin": "https://ph.linkedin.com/in/cecilia-calvo-lewis-3291bb2b",
   "name": "Cecilia Calvo-Lewis",
   "origin": "Extracted from article: https://www.edgetutor.co/about",
   "roles": [
@@ -3310,7 +3293,6 @@
  "p338": {
   "created_at": "2025-10-12T14:17:48Z",
   "legacy_id": 338,
-  "linkedin": "https://nz.linkedin.com/in/siddharthakongara/?_l=en",
   "name": "Siddhartha Kongara",
   "origin": "Extracted from Growsari news articles",
   "roles": [
@@ -3375,7 +3357,6 @@
  "p342": {
   "created_at": "2025-10-12T14:32:57Z",
   "legacy_id": 342,
-  "linkedin": "https://ph.linkedin.com/in/manny-ayala",
   "name": "Manny Ayala",
   "origin": "Text Extraction",
   "roles": [
@@ -3390,7 +3371,6 @@
  "p343": {
   "created_at": "2025-10-12T14:32:57Z",
   "legacy_id": 343,
-  "linkedin": "https://www.linkedin.com/in/mellissa-limcaoco-617244/",
   "name": "Mellissa Limcaoco",
   "origin": "Text Extraction",
   "roles": [
@@ -3437,7 +3417,6 @@
  "p346": {
   "created_at": "2025-10-12T14:34:01Z",
   "legacy_id": 346,
-  "linkedin": "https://ph.linkedin.com/in/lance-gokongwei-609357251",
   "name": "Lance Gokongwei",
   "origin": "Extracted from GoTyme news articles",
   "roles": [
@@ -3468,7 +3447,6 @@
  "p348": {
   "created_at": "2025-10-12T14:34:01Z",
   "legacy_id": 348,
-  "linkedin": "https://www.linkedin.com/in/albertofgotymebank/",
   "name": "Albert Tinio",
   "origin": "Extracted from GoTyme news articles",
   "roles": [
@@ -3633,7 +3611,6 @@
  "p358": {
   "created_at": "2025-10-12T14:49:12Z",
   "legacy_id": 358,
-  "linkedin": "https://in.linkedin.com/in/chaitanyapeddi",
   "name": "Chaitanya Peddi",
   "origin": "Extracted from Darwinbox news articles",
   "roles": [
@@ -3689,7 +3666,6 @@
  "p361": {
   "created_at": "2025-10-12T15:25:27Z",
   "legacy_id": 361,
-  "linkedin": "https://ph.linkedin.com/in/lvillacin",
   "name": "Lance Villacin",
   "origin": "Extracted from article: https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
   "roles": [
@@ -3705,7 +3681,6 @@
  "p362": {
   "created_at": "2025-10-12T15:25:27Z",
   "legacy_id": 362,
-  "linkedin": "https://www.linkedin.com/in/kirsten-marini-sy-078a0830a/",
   "name": "Kirsten Marini Sy",
   "origin": "Extracted from article: https://www.esquiremag.ph/money/industry/meetbit-scheduling-startup-filipino-time-a00304-20220816-lfrm",
   "roles": [
@@ -3721,7 +3696,6 @@
  "p363": {
   "created_at": "2025-10-13T00:30:14Z",
   "legacy_id": 363,
-  "linkedin": "https://www.linkedin.com/in/dagondon/",
   "name": "Niel Dagondon",
   "origin": "Extracted from Edusuite news articles",
   "roles": [
@@ -3737,7 +3711,6 @@
  "p364": {
   "created_at": "2025-10-13T00:30:14Z",
   "legacy_id": 364,
-  "linkedin": "https://www.linkedin.com/in/calenlegaspi/",
   "name": "Calen Legaspi",
   "origin": "Extracted from Edusuite news articles",
   "roles": [
@@ -3752,7 +3725,6 @@
  "p365": {
   "created_at": "2025-10-13T00:32:47Z",
   "legacy_id": 365,
-  "linkedin": "https://www.linkedin.com/in/wdamarillo/",
   "name": "Winston Damarillo",
   "origin": "Extracted from Talino news articles",
   "roles": [
@@ -3783,7 +3755,6 @@
  "p366": {
   "created_at": "2025-10-13T00:52:49Z",
   "legacy_id": 366,
-  "linkedin": "https://www.linkedin.com/in/vice-catudio-35368339/",
   "name": "Vice Catudio",
   "origin": "Extracted from Higala news articles",
   "roles": [
@@ -3827,7 +3798,6 @@
  "p369": {
   "created_at": "2025-10-13T05:34:29Z",
   "legacy_id": 369,
-  "linkedin": "https://sg.linkedin.com/in/guillem-segarra",
   "name": "Guillem Segarra",
   "origin": "PDF Extraction",
   "roles": [
@@ -3980,7 +3950,6 @@
  "p380": {
   "created_at": "2025-10-13T15:04:33Z",
   "legacy_id": 380,
-  "linkedin": "https://www.linkedin.com/in/beamantecon/",
   "name": "Bea Mantecon",
   "origin": "Screenshot Extraction",
   "roles": [
@@ -4031,7 +4000,6 @@
  "p390": {
   "created_at": "2025-10-14T05:23:43Z",
   "legacy_id": 390,
-  "linkedin": "https://www.linkedin.com/in/ericmanlunas/",
   "name": "Eric Manlunas",
   "origin": "Extracted from BayaniPay news articles",
   "roles": [
@@ -4047,7 +4015,6 @@
  "p391": {
   "created_at": "2025-10-14T05:29:30Z",
   "legacy_id": 391,
-  "linkedin": "https://www.linkedin.com/in/ronbaetiong/",
   "name": "Ron Baetiong",
   "origin": "Extracted from Podcast Network Asia news articles",
   "roles": [
@@ -4433,7 +4400,6 @@
  "p42": {
   "created_at": "2025-10-11T10:17:09Z",
   "legacy_id": 42,
-  "linkedin": "https://www.linkedin.com/in/gingerarboleda/",
   "name": "Ginger Arboleda",
   "roles": [
    {
@@ -4473,7 +4439,6 @@
  "p43": {
   "created_at": "2025-10-11T10:18:39Z",
   "legacy_id": 43,
-  "linkedin": "https://www.linkedin.com/in/paulo-campos-7030a660/",
   "name": "Paulo Campos",
   "roles": [
    {
@@ -4508,7 +4473,6 @@
  "p45": {
   "created_at": "2025-10-11T10:33:51Z",
   "legacy_id": 45,
-  "linkedin": "https://ph.linkedin.com/in/minettenavarrete",
   "name": "Minette Navarrete",
   "roles": [
    {
@@ -4523,7 +4487,6 @@
  "p53": {
   "created_at": "2025-10-11T10:46:18Z",
   "legacy_id": 53,
-  "linkedin": "https://www.linkedin.com/in/renecuartero/",
   "name": "Rene Cuartero",
   "roles": [
    {
@@ -4655,7 +4618,6 @@
  "p72": {
   "created_at": "2025-10-11T11:58:57Z",
   "legacy_id": 72,
-  "linkedin": "https://www.linkedin.com/in/gregkrasnov/",
   "name": "Greg Krasnov",
   "origin": "Extracted from Tonik Financial news articles",
   "roles": [
