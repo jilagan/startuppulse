@@ -236,7 +236,7 @@
     app.innerHTML = `<div class="card"><div class="phead"><div class="logo big">${initial(p.name)}</div><div><h1>${esc(p.name)}</h1></div></div>
       <div class="sec"><h3>Organizations</h3><table><thead><tr><th>Organization</th><th>Role</th></tr></thead><tbody>${(p.roles || []).map(r => `<tr><td>${C[r.company_id] ? `<a href="#/org/${encodeURIComponent(r.company_id)}">${esc(C[r.company_id].name)}</a>` : "—"}</td><td>${esc((r.roles || []).join(", "))}</td></tr>`).join("")}</tbody></table></div>
       <div class="sec"><details class="src"><summary>Sources</summary><ul><li>Collected ${esc((p.created_at || "").slice(0, 10))}${p.provenance ? " · " + (p.provenance || []).map(x => x.url ? link(x.url) : "").join(" ") : ""}${p.source_url ? " · " + link(p.source_url) : ""}</li></ul></details>
-      <p style="color:var(--muted);font-size:13px">Listed in a public business role only. To correct or remove this record, email <a href="mailto:build.jgsom@ateneo.edu">build.jgsom@ateneo.edu</a>. <a href="#/about#privacy">Privacy notice</a>.</p></div></div>`;
+      <p style="color:var(--muted);font-size:13px">Listed in a public business role only. To correct or remove this record, email <a href="mailto:joben.ilagan@gmail.com">joben.ilagan@gmail.com</a>. <a href="#/about#privacy">Privacy notice</a>.</p></div></div>`;
   }
 
   /* ---------- map ---------- */
@@ -280,7 +280,7 @@
       <p>Map data © OpenStreetMap contributors (ODbL). Wikidata facts are CC0. Other facts are compiled from the public sources listed on each profile.</p></div>
       <div class="sec" id="privacy"><h3>Privacy notice</h3>
       <p>StartupPulse lists people only in their public business roles (for example founder, CEO or partner) as stated in news reports, company websites, and programme or association announcements. Each person's profile links to those sources. We do not collect or publish personal contact details, home addresses, personal social media profiles, or sensitive personal information. Records are processed for research and education under the Philippine Data Privacy Act of 2012 (Republic Act No. 10173).</p>
-      <p>If you are listed and want a record corrected or removed, or want to ask about how your information is used, email <a href="mailto:build.jgsom@ateneo.edu">build.jgsom@ateneo.edu</a> with the page link. We act on requests promptly and record the change.</p></div>
+      <p>If you are listed and want a record corrected or removed, or want to ask about how your information is used, email <a href="mailto:joben.ilagan@gmail.com">joben.ilagan@gmail.com</a> with the page link. We act on requests promptly and record the change.</p></div>
       <div class="sec"><h3>Data</h3><p>Data last exported ${esc((M.exported_at || "").slice(0, 10))}. Download the JSON files: ${["companies", "people", "relations", "news", "sources"].map(c => `<a href="data/${c}.json">${c}</a>`).join(" · ")}. If you reuse the map coordinates, keep the OpenStreetMap credit and share them under the ODbL.</p>
       <p>The snapshot used in published research is archived separately (Zenodo, DOI 10.5281/zenodo.25122958) and is not changed by this site. <a href="classic.html">Open the classic view</a>.</p></div></div>`;
     const h = location.hash.split("#")[2]; if (h) document.getElementById(h)?.scrollIntoView();
